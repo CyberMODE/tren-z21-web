@@ -612,6 +612,9 @@ nav.pages a[aria-current]{color:var(--text)}
           </div>
           <details id="log">
             <summary>Avisos desde que se encendió</summary>
+            <button type="button" id="diagnosis">Descargar diagnóstico</button>
+            <p class="hint">Un archivo de texto con el registro de la microSD y el estado de la placa y de la Z21. No lleva claves ni el nombre de la WiFi.</p>
+            <p class="hint" id="diagnosisText" role="status"></p>
             <p class="hint" id="logPeaks"></p>
             <ul class="hint" id="logList"></ul>
           </details>
@@ -1678,6 +1681,49 @@ $("log").addEventListener("toggle",async()=>{
       item.textContent=new Date(start+a.s*1000).toLocaleString("es-ES",{weekday:"short",hour:"2-digit",minute:"2-digit",second:"2-digit"})+" · "+a.texto;
       return item}));
   }catch(error){$("logPeaks").textContent=error instanceof ApiError?error.message:"No se han podido leer los avisos."}
+});
+
+// El registro va a trozos: cada petición para un momento los mandos.
+async function readLog(previous){
+  const parts=[];
+  let from=0,size=0;
+  do{
+    const answer=await fetch("/api/registro/archivo?anterior="+previous+"&desde="+from,{cache:"no-store",credentials:"same-origin",signal:AbortSignal.timeout(15000)});
+    if(answer.status===404) return null;
+    if(!answer.ok) throw new ApiError("La placa no ha dado el registro. Entra como «cybermode» y repite.");
+    const bytes=await answer.arrayBuffer();
+    size=Number(answer.headers.get("X-Largo"))||0;
+    if(!bytes.byteLength) break;
+    parts.push(bytes);from+=bytes.byteLength;
+  }while(from<size&&from<400000);
+  return new Blob(parts).text();
+}
+
+$("diagnosis").addEventListener("click",async()=>{
+  $("diagnosis").disabled=true;
+  $("diagnosisText").textContent="Leyendo…";
+  try{
+    const state=await api("/api/estado"),recent=await api("/api/registro");
+    const before=await readLog(1),now=before===null?null:await readLog(0);
+    const extra=async path=>{try{return await api(path)}catch(error){return error instanceof ApiError?error.message:"sin respuesta"}};
+    const detectors=await extra("/api/detectores");
+    // Fuera lo que identifica: red, direcciones físicas y número de serie.
+    for(const [a,b] of [["wifi","ssid"],["puntoAcceso","ssid"],["cable","mac"],["wifi","mac"],["z21","serie"]]) if(state[a]) delete state[a][b];
+    const start=Date.now()-recent.ahoraS*1000,when=new Date();
+    const text=["DIAGNÓSTICO DE TREN","Hecho el "+when.toLocaleString("es-ES")+" · versión "+(state.version||"—")+" del "+(state.fecha||"—"),navigator.userAgent,
+      "","== ESTADO ==",JSON.stringify(state,null,1),"","== DETECTORES ==",JSON.stringify(detectors,null,1),
+      "","== DESDE QUE SE ENCENDIÓ ==","Máximos: "+recent.corrienteMaximaA+" A, "+recent.temperaturaMaximaC+" °C en la Z21, "+recent.atascoMaximoMs+" ms sin atender la web",
+      ...recent.avisos.map(a=>new Date(start+a.s*1000).toLocaleString("es-ES")+" · "+a.texto).reverse(),
+      "","== REGISTRO DE LA MICROSD ==",now===null?"No hay una microSD que se pueda leer.":(before+now)||"Vacío.",""].join("\n");
+    const link=document.createElement("a");
+    link.href=URL.createObjectURL(new Blob([text],{type:"text/plain;charset=utf-8"}));
+    link.download="tren-diagnostico-"+when.toLocaleString("sv-SE").replace(/[: ]/g,"-")+".txt";
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+    $("diagnosisText").textContent=now===null?"Descargado, sin el registro: no hay una microSD que se pueda leer.":"Descargado.";
+  }catch(error){
+    $("diagnosisText").textContent=error instanceof ApiError?error.message:"No se ha podido hacer el diagnóstico.";
+  }finally{$("diagnosis").disabled=false}
 });
 
 $("programPick").addEventListener("click",()=>$("programFile").click());

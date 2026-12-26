@@ -59,3 +59,5 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 - `GET /api/desvios?d=1,2,7`: posición de cada uno (salida 0 o 1; si falta, no se sabe), `pendientes`, `enMarcha`, `via`
 - `POST /api/desvios` con `{"ordenes":[{"d":7,"s":1}],"conTrenes":false}`: hasta 24, en ese orden. 409 si hay trenes en marcha y no se pide `conTrenes`, sin vía encendida o en una demo
 - `GET /api/registro` (cybermode): avisos desde que se encendió y máximos
+- `GET /api/registro/archivo?anterior=0&desde=0` (cybermode): el registro de la microSD, en texto y a trozos de 8 KB; `X-Largo` es el tamaño total. 404 sin microSD
+- La placa no tiene reloj: la cabecera `X-Hora` (segundos desde 1970, en hora local) de cualquier petición con clave se la pone

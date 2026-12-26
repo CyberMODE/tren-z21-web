@@ -58,7 +58,7 @@
     if(pidiendo || document.hidden) return;
     pidiendo = true;
     try{
-      const r = await fetch("/api/estado",{headers:{"X-Tren":"1"},cache:"no-store",credentials:"same-origin",signal:AbortSignal.timeout(5000)});
+      const r = await fetch("/api/estado",{headers:{"X-Tren":"1","X-Hora":String(Math.floor(Date.now() / 1000) - new Date().getTimezoneOffset() * 60)},cache:"no-store",credentials:"same-origin",signal:AbortSignal.timeout(5000)});
       if(r.status === 401) clearInterval(reloj);      // no insistir: volvería a pedir la clave
       if(r.ok) pinta(await r.json());
       pie.style.opacity = r.ok ? "" : ".5";

@@ -26,4 +26,9 @@ const char* terminarFoto();
 void abandonarFoto();
 bool borrarFoto(const String& nombre);
 
+// Registro de la placa: /registro/registro.txt y, al llenarse, /registro/anterior.txt.
+constexpr size_t maximoRegistro = 128 * 1024;
+bool anadirRegistro(const char* texto, size_t largo);
+File abrirRegistro(bool anterior);
+
 } // namespace tarjeta

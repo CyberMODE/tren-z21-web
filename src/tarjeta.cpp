@@ -23,6 +23,9 @@ constexpr size_t maximoLista = 60;
 
 constexpr char carpeta[] = "/fotos";
 constexpr char nuevaFoto[] = "/fotos/nueva.tmp";
+constexpr char carpetaRegistro[] = "/registro";
+constexpr char registroActual[] = "/registro/registro.txt";
+constexpr char registroAnterior[] = "/registro/anterior.txt";
 
 SPIClass bus(HSPI);
 File obra;
@@ -273,6 +276,39 @@ void abandonarFoto() {
 
 bool borrarFoto(const String& nombre) {
     return montada && nombreValido(nombre) && SD.exists(ruta(nombre)) && SD.remove(ruta(nombre));
+}
+
+bool anadirRegistro(const char* texto, size_t largo) {
+    if (!montada) {
+        return false;
+    }
+
+    if (!SD.exists(carpetaRegistro)) {
+        SD.mkdir(carpetaRegistro);
+    }
+
+    File f = SD.open(registroActual, FILE_APPEND);
+
+    if (f && f.size() + largo > maximoRegistro) {
+        f.close();
+        SD.remove(registroAnterior);
+        SD.rename(registroActual, registroAnterior);
+        f = SD.open(registroActual, FILE_APPEND);
+    }
+
+    const bool bien = f && f.write(reinterpret_cast<const uint8_t*>(texto), largo) == largo;
+    f.close();
+
+    if (!bien) {
+        montada = false;   // quizá la han sacado: no insistir, que cada intento para la web
+    }
+
+    return bien;
+}
+
+File abrirRegistro(bool anterior) {
+    const char* archivo = anterior ? registroAnterior : registroActual;
+    return montada && SD.exists(archivo) ? SD.open(archivo) : File();
 }
 
 } // namespace tarjeta

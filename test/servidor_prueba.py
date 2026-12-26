@@ -241,6 +241,19 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, {'tarjeta': PLACA['tarjeta']['lista'], 'fotos': list(FOTOS)})
         if self.path.startswith('/fotos/') and (WEB / 'fotos' / pathlib.Path(self.path).name).is_file():
             return self.responde(200, (WEB / 'fotos' / pathlib.Path(self.path).name).read_bytes(), 'image/jpeg')
+        if self.path.startswith('/api/registro/archivo'):
+            from urllib.parse import urlparse, parse_qs
+            q = parse_qs(urlparse(self.path).query)
+            if not PLACA['tarjeta']['lista']:
+                return self.responde(404, {'error': 'No hay una microSD que se pueda leer.'})
+            linea = '2026-12-2%s 21:30:05  +%d s  Vía sin corriente, señal ñ€\n'
+            datos = ''.join(linea % ('5' if q['anterior'] == ['1'] else '6', i) for i in range(400)).encode()
+            trozo = datos[int(q['desde'][0]):][:8192]
+            self.send_response(200)
+            for c, v in (('Content-Type', 'text/plain; charset=utf-8'), ('Content-Length', len(trozo)), ('X-Largo', len(datos))):
+                self.send_header(c, str(v))
+            self.end_headers()
+            return self.wfile.write(trozo)
         if self.path in ('/icono.svg', '/apple-touch-icon.png'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'image/svg+xml' if self.path.endswith('svg') else 'image/png')
         if self.path in ('/estilo.css', '/letra-titulos.woff2', '/letra-texto.woff2'):

@@ -1,9 +1,9 @@
 {
- "version": "0.6.2",
- "fecha": "2026-12-26 21:01",
- "archivo": "tren-0.6.2.zip",
+ "version": "0.7.0",
+ "fecha": "2026-12-26 21:08",
+ "archivo": "tren-0.7.0.zip",
  "novedades": [
-  "El icono del tren, arriba a la izquierda",
-  "Menú más limpio, con la página activa subrayada"
+  "La placa guarda su registro en la microSD, también tras un cuelgue",
+  "Descargar un diagnóstico desde Ajustes"
  ]
 }

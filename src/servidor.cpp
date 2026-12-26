@@ -93,7 +93,8 @@ const char* cabeceras[] = {
     "Transfer-Encoding",
     "Host",
     "If-None-Match",
-    "X-Foto"
+    "X-Foto",
+    "X-Hora"
 };
 
 // WebServer escucha en todas las direcciones locales. Cada conexión TCP
@@ -355,6 +356,10 @@ bool comprobarPeticion(bool publica = false, size_t maximo = maximoCuerpo,
                        bool administra = false) {
     if (!publica && !autenticar(administra)) {
         return false;
+    }
+
+    if (!publica && web.hasHeader("X-Hora")) {
+        registro::ponerHora(strtoul(web.header("X-Hora").c_str(), nullptr, 10));
     }
 
     size_t longitud = 0;
@@ -1151,6 +1156,31 @@ void verRegistro() {
     responder(200, documento);
 }
 
+// El registro de la microSD, a trozos para no parar los mandos: ?anterior=1&desde=N.
+void verArchivoRegistro() {
+    if (!comprobarAdministrador()) {
+        return;
+    }
+
+    constexpr size_t trozo = 8 * 1024;
+    static uint8_t datos[trozo];
+    registro::guardar();
+
+    if (!tarjeta::lista()) {
+        error(404, "No hay una microSD que se pueda leer.");
+        return;
+    }
+
+    File f = tarjeta::abrirRegistro(web.arg("anterior") == "1");
+    const size_t desde = strtoul(web.arg("desde").c_str(), nullptr, 10);
+    const size_t largo = f ? f.size() : 0;
+    const size_t leidos = desde < largo && f.seek(desde) ? f.read(datos, trozo) : 0;
+
+    cabecerasComunes();
+    web.sendHeader("X-Largo", String(largo));
+    web.send_P(200, "text/plain; charset=utf-8", reinterpret_cast<const char*>(datos), min(leidos, trozo));
+}
+
 void verDesvios() {
     if (!comprobarPeticion()) {
         return;
@@ -1727,6 +1757,7 @@ void iniciar() {
     web.on("/api/demo/acabar", HTTP_POST, acabarDemo);
     web.on(UriBraces("/fotos/{}"), HTTP_GET, enviarFoto);
     web.on("/api/registro", HTTP_GET, verRegistro);
+    web.on("/api/registro/archivo", HTTP_GET, verArchivoRegistro);
     web.on("/api/desvios", HTTP_GET, verDesvios);
     web.on("/api/desvios", HTTP_POST, moverDesvios);
     web.on("/api/detectores", HTTP_GET, verDetectores);
