@@ -20,19 +20,18 @@
 body{font-family:"Open Sans",system-ui,sans-serif;background:linear-gradient(var(--reja) 1px,transparent 1px) 0 0/100% 8px,linear-gradient(90deg,var(--reja) 1px,transparent 1px) 0 0/8px 100%,var(--bg)}
 h1,h2,h3{font-family:var(--titulos);letter-spacing:-.015em}
 
-/* Cabecera: la barra oscura, y debajo el logotipo, el nombre de la página y el menú. */
+/* Cabecera: la barra oscura, y debajo el icono de Tren, el nombre de la página y el menú. */
 header::before{content:"A Industriosa · Tren";display:block;background:var(--chapa);color:#efe9db;font:700 .78rem/26px var(--titulos);letter-spacing:.02em;padding-inline:max(clamp(10px,2vw,24px),calc((100% - 1440px)/2 + 24px))}
 header .top{display:flex;gap:4px 14px;padding-block:7px;min-height:0;justify-content:flex-start}
 .marca{display:flex;align-items:center;gap:12px;flex:none;color:var(--text);text-decoration:none}
-.marca svg{display:block;width:71px;height:40px;flex:none;fill:#4c4e52;stroke:none;cursor:pointer}
-.marca svg g{fill:#b28c50}
+.marca img{display:block;width:44px;height:44px;flex:none;border-radius:9px}
 header h1{font-size:1.3rem;font-weight:700;line-height:1.1}
 header .brand>div:last-child small{font:.72rem/1.3 var(--cifras);color:var(--muted)}
-header nav.pages{margin-left:auto}
-nav.pages a{border-radius:6px;color:var(--text);font-weight:600}
-nav.pages a:hover{background:var(--tint);color:var(--green);text-decoration:none}
-nav.pages a[aria-current]{background:var(--tint);color:var(--green);box-shadow:inset 0 -2px var(--bronce)}
-@media(prefers-color-scheme:dark){.marca svg{fill:#e7e4dc}}
+/* El menú ocupa todo el alto y tapa el filete de abajo, para que la raya quede en el borde. */
+header nav.pages{align-self:stretch;gap:20px;margin:-7px 0 -8px auto}
+nav.pages a{padding:3px 2px;border-radius:0;color:var(--text);font-weight:600}
+nav.pages a:hover{color:var(--green);text-decoration:none}
+nav.pages a[aria-current]{padding-bottom:0;border-bottom:3px solid var(--bronce);color:var(--green)}
 
 /* Tarjetas, con el filete de bronce arriba. */
 .card{position:relative;border-radius:10px;box-shadow:var(--shadow)}
@@ -57,11 +56,12 @@ button.primary,.principal:not(:disabled),.boton.principal,.functions button.pres
 
 @media(max-width:720px){
   header::before{line-height:20px;font-size:.7rem}
-  header .top{flex-wrap:wrap;padding-block:6px 2px;gap:4px 10px}
+  header .top{flex-wrap:wrap;padding-block:6px 0;gap:4px 10px}
   main .heading{gap:8px}main .heading>h2{font-size:1rem;gap:7px}.heading .inline button{padding-inline:12px}
-  .marca svg{width:57px;height:32px}
+  .marca img{width:34px;height:34px;border-radius:7px}
   header h1{font-size:1.1rem}
-  header nav.pages{flex:1 0 100%;margin:0 -7px;justify-content:space-between}
+  header nav.pages{flex:1 0 100%;gap:2px;margin:0 -7px -1px;justify-content:space-between}
   nav.pages a,nav.pages a[aria-current]{display:inline-flex;padding-inline:8px;font-size:.88rem;min-height:40px}
+  nav.pages a:focus-visible{outline-offset:-3px}
 }
 @media(max-height:480px){header::before{display:none}}
