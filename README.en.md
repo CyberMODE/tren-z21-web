@@ -19,6 +19,9 @@ This is a project by [A Industriosa](https://aindustriosa.org), a non-profit ass
 - **Programas (Programmes).** Simulates train movements, including signals and a turntable. It cannot run real trains yet.
 - **Demo.** Up to 4 trains run automatically, either in turn or at the same time.
 - **Decodificadores (Decoders).** Reads CVs and adjusts the volume on sound-equipped locomotives.
+- **Pantalla para la tele (TV display).** Shows the running train full screen, with its photo and speed (`/tele`).
+- **Three languages.** Galician, Spanish and English, with a light or dark background. Each device remembers its own choice.
+- **Registro (Log).** Keeps a log on the microSD card and lets you download a diagnostic file.
 - **Actualizaciones (Updates).** The web interface lets you know when a new version is available and installs it over WiFi. If the new version fails to start properly, the board automatically reverts to the previous one.
 
 ## What's been tested

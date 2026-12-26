@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Tren · Listado</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><script src="/idioma.js"></script><title>Tren · Listado</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/tren.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tren">
 <style>
 :root{color-scheme:light dark;--bg:#f3f6f4;--surface:#fff;--soft:#f5f8f6;--text:#192b22;--muted:#586960;--line:#dce5df;--green:#126b46;--tint:#e6f4eb;--warning:#805000;--warning-bg:#fff5da}
 @media(prefers-color-scheme:dark){:root{--bg:#101713;--surface:#19231e;--soft:#202e26;--text:#edf5ef;--muted:#afc2b5;--line:#35483d;--green:#83dfac;--tint:#203e2e;--warning:#f5cf83;--warning-bg:#3e321d}}
@@ -116,7 +116,7 @@ function retrato(t){
     for(let i=0;i<30;i++){await espera(200);const d=await(await fetch("/api/cv/via",{headers:cab,cache:"no-store"})).json();
       if(d.loco!==t.direccion||d.cv!==v.cv)break;if(d.leyendo)continue;
       if(Number.isInteger(d.valor)){t.cvs.find(c=>c.cv===v.cv).leido=d.valor;t.enVivo=true;const n=volumen(t);
-        for(const f of document.querySelectorAll(`[data-direccion="${t.direccion}"] tr`))if(f.cells[0].textContent==="Volumen total")f.cells[1].textContent="CV "+n.cv+" = "+n.valor+" de "+n.maximo+" ("+n.parte+")";
+        for(const f of document.querySelectorAll(`[data-direccion="${t.direccion}"] tr`))if(["Volumen total",Idioma.traduce("Volumen total")].includes(f.cells[0].textContent))f.cells[1].textContent="CV "+n.cv+" = "+n.valor+" de "+n.maximo+" ("+n.parte+")";
         document.getElementById("volumenes").replaceWith(comparar(trenes))}
       break}}catch{}}})();
 }catch{lista.replaceChildren(crea("p","No se ha podido leer el listado. Recarga la página.","aviso"))}})();

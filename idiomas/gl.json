@@ -1,0 +1,6357 @@
+[
+ {
+  "id": "e2e2a0ea",
+  "de": "mandos.html",
+  "texto": "Tren. Ir aos mandos"
+ },
+ {
+  "id": "d6c077d2",
+  "de": "mandos.html",
+  "texto": "Tensión"
+ },
+ {
+  "id": "454e1c5e",
+  "de": "mandos.html",
+  "texto": "Corrente"
+ },
+ {
+  "id": "351ec3c0",
+  "de": "mandos.html",
+  "texto": "Páxinas"
+ },
+ {
+  "id": "b18b39fe",
+  "de": "mandos.html",
+  "texto": "Ordenar"
+ },
+ {
+  "id": "4b0816bb",
+  "de": "mandos.html",
+  "texto": "Pechar"
+ },
+ {
+  "id": "c24f54b3",
+  "de": "mandos.html",
+  "texto": "Por exemplo, Talgo"
+ },
+ {
+  "id": "52085f37",
+  "de": "mandos.html",
+  "texto": "STOP. Parada de emerxencia de todas as locomotoras"
+ },
+ {
+  "id": "a301df0c",
+  "de": "mandos.html",
+  "texto": "Reducir velocidade"
+ },
+ {
+  "id": "6a9275ed",
+  "de": "mandos.html",
+  "texto": "Aumentar velocidade"
+ },
+ {
+  "id": "6b693949",
+  "de": "mandos.html",
+  "texto": "Sentido da marcha"
+ },
+ {
+  "id": "f9db5e8b",
+  "de": "mandos.html",
+  "texto": "Funcións principais"
+ },
+ {
+  "id": "8e0022f4",
+  "de": "mandos.html",
+  "texto": "Máis funcións"
+ },
+ {
+  "id": "5b6bf4c7",
+  "de": "mandos.html",
+  "texto": "Mandos · Tren"
+ },
+ {
+  "id": "13e2ffa9",
+  "de": "mandos.html",
+  "texto": "Mandos"
+ },
+ {
+  "id": "63c138d3",
+  "de": "mandos.html",
+  "texto": "da maqueta"
+ },
+ {
+  "id": "dc8abc3e",
+  "de": "mandos.html",
+  "texto": "Conectando…"
+ },
+ {
+  "id": "82eb87e2",
+  "de": "mandos.html",
+  "texto": "Listaxe"
+ },
+ {
+  "id": "3dd1a4d1",
+  "de": "mandos.html",
+  "texto": "Tracks"
+ },
+ {
+  "id": "e52c854d",
+  "de": "mandos.html",
+  "texto": "Demo"
+ },
+ {
+  "id": "9751f876",
+  "de": "mandos.html",
+  "texto": "Axustes"
+ },
+ {
+  "id": "c2981fc1",
+  "de": "mandos.html",
+  "texto": "Sen conexión coa placa: os trens en marcha paran sós"
+ },
+ {
+  "id": "e266ee76",
+  "de": "mandos.html",
+  "texto": "Debes volver identificarte."
+ },
+ {
+  "id": "af97d7ef",
+  "de": "mandos.html",
+  "texto": "Recarga a páxina"
+ },
+ {
+  "id": "41df4757",
+  "de": "mandos.html",
+  "texto": "Locomotoras"
+ },
+ {
+  "id": "41261d09",
+  "de": "mandos.html",
+  "texto": "Engadir"
+ },
+ {
+  "id": "286f0064",
+  "de": "mandos.html",
+  "texto": "Engade a túa primeira locomotora"
+ },
+ {
+  "id": "f5e039dc",
+  "de": "mandos.html",
+  "texto": "Escribe o seu nome e o seu enderezo dixital. As locomotoras novas adoitan traer o enderezo"
+ },
+ {
+  "id": "33baaeb1",
+  "de": "mandos.html",
+  "texto": "Engadir locomotora"
+ },
+ {
+  "id": "c1a869dc",
+  "de": "mandos.html",
+  "texto": "Cortar a corrente"
+ },
+ {
+  "id": "e68491e9",
+  "de": "mandos.html",
+  "texto": "Nome"
+ },
+ {
+  "id": "04f478b2",
+  "de": "mandos.html",
+  "texto": "Enderezo"
+ },
+ {
+  "id": "4061a410",
+  "de": "mandos.html",
+  "texto": "De 1 a 9999. De fábrica adoita ser o 3."
+ },
+ {
+  "id": "b2a227cf",
+  "de": "mandos.html",
+  "texto": "Velocidade máxima (%)"
+ },
+ {
+  "id": "4977679c",
+  "de": "mandos.html",
+  "texto": "De 10 a 100 %. Por defecto, 40 %."
+ },
+ {
+  "id": "c111e0ab",
+  "de": "mandos.html",
+  "texto": "Cancelar"
+ },
+ {
+  "id": "cb6b79e4",
+  "de": "mandos.html",
+  "texto": "Non está na vía"
+ },
+ {
+  "id": "523e4e0e",
+  "de": "mandos.html",
+  "texto": "Apaga e reduce o tamaño da súa tarxeta. Tócaa para volver acendela."
+ },
+ {
+  "id": "9f33b5ec",
+  "de": "mandos.html",
+  "texto": "Quitar locomotora"
+ },
+ {
+  "id": "10a16242",
+  "de": "mandos.html",
+  "texto": "Ordenar tarxetas"
+ },
+ {
+  "id": "493a617a",
+  "de": "mandos.html",
+  "texto": "As que non están na vía aparecen sempre ao final. A orde gárdase neste dispositivo."
+ },
+ {
+  "id": "5b9db7fe",
+  "de": "mandos.html",
+  "texto": "Feito"
+ },
+ {
+  "id": "3eb70c0b",
+  "de": "mandos.html",
+  "texto": "Retomar"
+ },
+ {
+  "id": "4f381804",
+  "de": "mandos.html",
+  "texto": "Ao retomar, todas as locomotoras quedan paradas."
+ },
+ {
+  "id": "3259ad67",
+  "de": "mandos.html",
+  "texto": "STOP"
+ },
+ {
+  "id": "72acb3ba",
+  "de": "mandos.html",
+  "texto": "End."
+ },
+ {
+  "id": "2b5f2343",
+  "de": "mandos.html",
+  "texto": "Editar"
+ },
+ {
+  "id": "58cc48ab",
+  "de": "mandos.html",
+  "texto": "Máxima"
+ },
+ {
+  "id": "af45a0df",
+  "de": "mandos.html",
+  "texto": "Parar"
+ },
+ {
+  "id": "f75ff190",
+  "de": "mandos.html",
+  "texto": "Sentido"
+ },
+ {
+  "id": "1fb62766",
+  "de": "mandos.html",
+  "texto": "◀ Atrás"
+ },
+ {
+  "id": "8df5df43",
+  "de": "mandos.html",
+  "texto": "Adiante ▶"
+ },
+ {
+  "id": "1f49791d",
+  "de": "mandos.html",
+  "texto": "Funcións"
+ },
+ {
+  "id": "44369e3a",
+  "de": "mandos.html",
+  "texto": "Medir velocidade"
+ },
+ {
+  "id": "1863e2ce",
+  "de": "mandos.html",
+  "texto": "Lonxitude do circuíto"
+ },
+ {
+  "id": "e283e1df",
+  "de": "mandos.html",
+  "texto": "cm"
+ },
+ {
+  "id": "33787671",
+  "de": "mandos.html",
+  "texto": "Volta"
+ },
+ {
+  "id": "d7b82b21",
+  "de": "mandos.html",
+  "texto": "Borrar"
+ },
+ {
+  "id": "53e07a32",
+  "de": "mandos.html",
+  "texto": "use strict"
+ },
+ {
+  "id": "3d6e04dd",
+  "de": "mandos.html",
+  "texto": "Recarga a páxina para volver identificarte."
+ },
+ {
+  "id": "a6b61cf8",
+  "de": "mandos.html",
+  "texto": "A placa tardou demasiado en responder."
+ },
+ {
+  "id": "d26ec50f",
+  "de": "mandos.html",
+  "texto": "Non se puido contactar coa placa."
+ },
+ {
+  "id": "e3539db7",
+  "de": "mandos.html",
+  "texto": "Recarga a páxina."
+ },
+ {
+  "id": "44145d5c",
+  "de": "mandos.html",
+  "texto": "A placa enviou unha resposta non válida."
+ },
+ {
+  "id": "c3796eef",
+  "de": "mandos.html",
+  "texto": "A placa non aceptou a petición."
+ },
+ {
+  "id": "579cb61b",
+  "de": "mandos.html",
+  "texto": "Tempo esgotado"
+ },
+ {
+  "id": "ef75f409",
+  "de": "mandos.html",
+  "texto": "Non se puideron ler as túas locomotoras gardadas neste dispositivo."
+ },
+ {
+  "id": "136be4ad",
+  "de": "mandos.html",
+  "texto": "Non se puideron gardar os cambios. Só estarán dispoñibles mentres manteñas esta páxina aberta."
+ },
+ {
+  "id": "f536dff3",
+  "de": "mandos.html",
+  "texto": "Velocidade de {0}"
+ },
+ {
+  "id": "2070b182",
+  "de": "mandos.html",
+  "texto": "Editar {0}"
+ },
+ {
+  "id": "a359579d",
+  "de": "mandos.html",
+  "texto": "{0} non está na vía. Acender a súa tarxeta"
+ },
+ {
+  "id": "9bffd333",
+  "de": "mandos.html",
+  "texto": "Non está na vía. Toca para acender a tarxeta"
+ },
+ {
+  "id": "3968c166",
+  "de": "mandos.html",
+  "texto": "Parar {0}"
+ },
+ {
+  "id": "b6fd5a94",
+  "de": "mandos.html",
+  "texto": "Reducir a velocidade de {0}"
+ },
+ {
+  "id": "d2ae2adb",
+  "de": "mandos.html",
+  "texto": "Aumentar a velocidade de {0}"
+ },
+ {
+  "id": "ae11220a",
+  "de": "mandos.html",
+  "texto": "Para a locomotora antes de cambiar de sentido."
+ },
+ {
+  "id": "d8fd4447",
+  "de": "mandos.html",
+  "texto": "Agardando a que pare."
+ },
+ {
+  "id": "671173f2",
+  "de": "mandos.html",
+  "texto": "Agardando polo estado da locomotora."
+ },
+ {
+  "id": "26a72857",
+  "de": "mandos.html",
+  "texto": "Agardando pola confirmación da central."
+ },
+ {
+  "id": "feeec869",
+  "de": "mandos.html",
+  "texto": "Lévaa outro mando. Non podes conducila desde aquí."
+ },
+ {
+  "id": "6aa7f00a",
+  "de": "mandos.html",
+  "texto": "{0}A central aínda non confirmou o último cambio."
+ },
+ {
+  "id": "62895460",
+  "de": "mandos.html",
+  "texto": "Central: {0} %"
+ },
+ {
+  "id": "614d798f",
+  "de": "mandos.html",
+  "texto": "Xa tes oito locomotoras."
+ },
+ {
+  "id": "33b7e702",
+  "de": "mandos.html",
+  "texto": "Sen conexión"
+ },
+ {
+  "id": "e162bfbc",
+  "de": "mandos.html",
+  "texto": "Enviando STOP…"
+ },
+ {
+  "id": "f835d2b2",
+  "de": "mandos.html",
+  "texto": "A Z21 non responde"
+ },
+ {
+  "id": "183f92cc",
+  "de": "mandos.html",
+  "texto": "Curtocircuíto"
+ },
+ {
+  "id": "3604a51e",
+  "de": "mandos.html",
+  "texto": "Corrixe o curtocircuíto antes de continuar."
+ },
+ {
+  "id": "fb5d4971",
+  "de": "mandos.html",
+  "texto": "Sen corrente"
+ },
+ {
+  "id": "22b418bb",
+  "de": "mandos.html",
+  "texto": "Vía en programación"
+ },
+ {
+  "id": "11f2cec6",
+  "de": "mandos.html",
+  "texto": "Remata a programación para volver conducir."
+ },
+ {
+  "id": "1db10967",
+  "de": "mandos.html",
+  "texto": "Vía parada"
+ },
+ {
+  "id": "a7a96b8c",
+  "de": "mandos.html",
+  "texto": "Vía acesa"
+ },
+ {
+  "id": "c6f97c6a",
+  "de": "mandos.html",
+  "texto": "Estado descoñecido"
+ },
+ {
+  "id": "e68506d9",
+  "de": "mandos.html",
+  "texto": "Retomando a marcha…"
+ },
+ {
+  "id": "41df0163",
+  "de": "mandos.html",
+  "texto": "Cortando a corrente…"
+ },
+ {
+  "id": "f9a2a366",
+  "de": "mandos.html",
+  "texto": "Comprobando a vía…"
+ },
+ {
+  "id": "18f0ff86",
+  "de": "mandos.html",
+  "texto": "{0} Se segue en marcha, preme STOP."
+ },
+ {
+  "id": "81b34269",
+  "de": "mandos.html",
+  "texto": "(anterior)"
+ },
+ {
+  "id": "493db3b6",
+  "de": "mandos.html",
+  "texto": "Volume: {0}"
+ },
+ {
+  "id": "ec9cb74e",
+  "de": "mandos.html",
+  "texto": "máximo"
+ },
+ {
+  "id": "535722f0",
+  "de": "mandos.html",
+  "texto": "Ler o volume (CV {0} = {1} de {2}{3})"
+ },
+ {
+  "id": "2028946e",
+  "de": "mandos.html",
+  "texto": "; igualado, {0}"
+ },
+ {
+  "id": "b564ba65",
+  "de": "mandos.html",
+  "texto": "(sen ler)"
+ },
+ {
+  "id": "4a76c92a",
+  "de": "mandos.html",
+  "texto": "Non se puido ler. Proba outra vez."
+ },
+ {
+  "id": "f085e2d4",
+  "de": "mandos.html",
+  "texto": "Agora non se pode: para todos os trens e deixa a vía acesa."
+ },
+ {
+  "id": "5fe7f056",
+  "de": "mandos.html",
+  "texto": "A Z21 non responde."
+ },
+ {
+  "id": "b00cd451",
+  "de": "mandos.html",
+  "texto": "Esta máquina non está na vía: responde o enderezo {0}."
+ },
+ {
+  "id": "a260dc90",
+  "de": "mandos.html",
+  "texto": "A máquina non responde. Comproba que estea soa e faga bo contacto."
+ },
+ {
+  "id": "ee353695",
+  "de": "mandos.html",
+  "texto": "Si, ler"
+ },
+ {
+  "id": "86829db9",
+  "de": "mandos.html",
+  "texto": "Corta a corrente uns segundos. Está todo parado e esta máquina soa na vía?"
+ },
+ {
+  "id": "339921f1",
+  "de": "mandos.html",
+  "texto": "Lendo… A corrente volve soa."
+ },
+ {
+  "id": "96013c60",
+  "de": "mandos.html",
+  "texto": "Sen asignar"
+ },
+ {
+  "id": "97267fed",
+  "de": "mandos.html",
+  "texto": "Foto da {0}"
+ },
+ {
+  "id": "042ab031",
+  "de": "mandos.html",
+  "texto": "· Época {0}"
+ },
+ {
+  "id": "838a7396",
+  "de": "mandos.html",
+  "texto": "(min-width:700px)"
+ },
+ {
+  "id": "83c63b4c",
+  "de": "mandos.html",
+  "texto": "{0} km/h a escala"
+ },
+ {
+  "id": "10398f48",
+  "de": "mandos.html",
+  "texto": "{0} s por volta"
+ },
+ {
+  "id": "f5c278b8",
+  "de": "mandos.html",
+  "texto": "{0} cm/s ·"
+ },
+ {
+  "id": "378ce0b3",
+  "de": "mandos.html",
+  "texto": "de {0} s"
+ },
+ {
+  "id": "0e7499b9",
+  "de": "mandos.html",
+  "texto": "· última, {0} s"
+ },
+ {
+  "id": "f941b736",
+  "de": "mandos.html",
+  "texto": "Contando… Preme outra vez cando volva pasar polo mesmo punto."
+ },
+ {
+  "id": "1a6ccea5",
+  "de": "mandos.html",
+  "texto": "Preme «Volta» cada vez que pase polo mesmo punto."
+ },
+ {
+  "id": "6f98375b",
+  "de": "mandos.html",
+  "texto": "Pon o tren en marcha para medir."
+ },
+ {
+  "id": "1d405ee1",
+  "de": "mandos.html",
+  "texto": ". Escribe a lonxitude do circuíto para ver os km/h."
+ },
+ {
+  "id": "b053a25d",
+  "de": "mandos.html",
+  "texto": "Ao {0} %: {1}"
+ },
+ {
+  "id": "7d4d070a",
+  "de": "mandos.html",
+  "texto": "Volta de {0}"
+ },
+ {
+  "id": "8bdfb818",
+  "de": "mandos.html",
+  "texto": "loco-{0}"
+ },
+ {
+  "id": "effefff4",
+  "de": "mandos.html",
+  "texto": "sentido-{0}"
+ },
+ {
+  "id": "b61df39f",
+  "de": "mandos.html",
+  "texto": "Luces"
+ },
+ {
+  "id": "200769fc",
+  "de": "mandos.html",
+  "texto": "Luces, F0"
+ },
+ {
+  "id": "3a1da722",
+  "de": "mandos.html",
+  "texto": "Estado non válido"
+ },
+ {
+  "id": "ba852922",
+  "de": "mandos.html",
+  "texto": "Enviando parada de emerxencia…"
+ },
+ {
+  "id": "bcf490d0",
+  "de": "mandos.html",
+  "texto": "Recarga a páxina para identificarte."
+ },
+ {
+  "id": "67030634",
+  "de": "mandos.html",
+  "texto": "STOP sen confirmar! Tentándoo de novo cada 300 ms.{0}"
+ },
+ {
+  "id": "b4cfe1f4",
+  "de": "mandos.html",
+  "texto": "Escape"
+ },
+ {
+  "id": "6d8c9b12",
+  "de": "mandos.html",
+  "texto": "Space"
+ },
+ {
+  "id": "a1c272f1",
+  "de": "mandos.html",
+  "texto": "Agarda a recuperar a conexión para comprobar que está parada."
+ },
+ {
+  "id": "c1d0439c",
+  "de": "mandos.html",
+  "texto": "Lévaa outro mando."
+ },
+ {
+  "id": "33b4e5bf",
+  "de": "mandos.html",
+  "texto": "Só podes quitala cando a central confirme que está parada."
+ },
+ {
+  "id": "a5024fd3",
+  "de": "mandos.html",
+  "texto": "Editar locomotora"
+ },
+ {
+  "id": "a0b626d6",
+  "de": "mandos.html",
+  "texto": "Gardar"
+ },
+ {
+  "id": "2b6e0af9",
+  "de": "mandos.html",
+  "texto": "Enderezo {0}"
+ },
+ {
+  "id": "b3fc97a5",
+  "de": "mandos.html",
+  "texto": "Subir"
+ },
+ {
+  "id": "aceb7a74",
+  "de": "mandos.html",
+  "texto": "Baixar"
+ },
+ {
+  "id": "605af9b8",
+  "de": "mandos.html",
+  "texto": "Escribe un nome para a locomotora."
+ },
+ {
+  "id": "acdef3db",
+  "de": "mandos.html",
+  "texto": "Escribe un enderezo enteiro entre 1 e 9999."
+ },
+ {
+  "id": "f062361e",
+  "de": "mandos.html",
+  "texto": "Escolle unha porcentaxe enteira entre 10 e 100."
+ },
+ {
+  "id": "b80a2e60",
+  "de": "mandos.html",
+  "texto": "Para a locomotora antes de baixar a velocidade máxima."
+ },
+ {
+  "id": "0b66a279",
+  "de": "mandos.html",
+  "texto": "Podes ter ata oito locomotoras."
+ },
+ {
+  "id": "8d523c35",
+  "de": "mandos.html",
+  "texto": "Xa tes unha locomotora con ese enderezo."
+ },
+ {
+  "id": "0bed3362",
+  "de": "trenes.html",
+  "texto": "Tren · Listaxe"
+ },
+ {
+  "id": "cdc99497",
+  "de": "trenes.html",
+  "texto": "Listaxe de trens"
+ },
+ {
+  "id": "6b416d9c",
+  "de": "trenes.html",
+  "texto": "Cargando…"
+ },
+ {
+  "id": "f5700421",
+  "de": "trenes.html",
+  "texto": "Volume de cada máquina"
+ },
+ {
+  "id": "889c9a74",
+  "de": "trenes.html",
+  "texto": "O 50 % é o volume co que as bucinas soan igual, medido cun micrófono. O número do CV cambia dunha a outra: cada descodificador e cada altofalante soan distinto."
+ },
+ {
+  "id": "bf8c8526",
+  "de": "trenes.html",
+  "texto": "Máquina"
+ },
+ {
+  "id": "4271eb8a",
+  "de": "trenes.html",
+  "texto": "Valor"
+ },
+ {
+  "id": "0380cf85",
+  "de": "trenes.html",
+  "texto": "Igualado"
+ },
+ {
+  "id": "4c58d8f9",
+  "de": "trenes.html",
+  "texto": "Sen medir"
+ },
+ {
+  "id": "7a6e143e",
+  "de": "trenes.html",
+  "texto": "Sen son"
+ },
+ {
+  "id": "f8ceaafa",
+  "de": "trenes.html",
+  "texto": "* Último valor gardado: a máquina non está na vía ou non responde."
+ },
+ {
+  "id": "2e203131",
+  "de": "trenes.html",
+  "texto": "Proba de volume"
+ },
+ {
+  "id": "0de1f55f",
+  "de": "trenes.html",
+  "texto": "botón {0}"
+ },
+ {
+  "id": "67e30a63",
+  "de": "trenes.html",
+  "texto": "video/*"
+ },
+ {
+  "id": "c9dff2f1",
+  "de": "trenes.html",
+  "texto": "audio/*,video/*"
+ },
+ {
+  "id": "906294cd",
+  "de": "trenes.html",
+  "texto": "Pon os trens na vía, parados e todos á mesma distancia do teléfono, a uns 60 cm."
+ },
+ {
+  "id": "d3e64e57",
+  "de": "trenes.html",
+  "texto": "Preme «Comezar», abre a cámara e grava un vídeo sen mover o teléfono e en silencio."
+ },
+ {
+  "id": "12869223",
+  "de": "trenes.html",
+  "texto": "Soan {0} bucinas: unha de proba e dúas de cada tren. Cando rematen, para o vídeo e preme «Usar vídeo»."
+ },
+ {
+  "id": "99951b37",
+  "de": "trenes.html",
+  "texto": "Compara como soan as bucinas co micrófono do teléfono. Os trens non se moven e o vídeo non sae deste aparello."
+ },
+ {
+  "id": "8b1222fc",
+  "de": "trenes.html",
+  "texto": "Comezar"
+ },
+ {
+  "id": "a53c06c7",
+  "de": "trenes.html",
+  "texto": "A placa non puido comezar."
+ },
+ {
+  "id": "5fa67d94",
+  "de": "trenes.html",
+  "texto": "A placa non responde."
+ },
+ {
+  "id": "78648828",
+  "de": "trenes.html",
+  "texto": "A primeira bucina soa en {0} s"
+ },
+ {
+  "id": "4fdf8fdc",
+  "de": "trenes.html",
+  "texto": "Soando…"
+ },
+ {
+  "id": "75b12245",
+  "de": "trenes.html",
+  "texto": "Xa soaron todas"
+ },
+ {
+  "id": "0f4fa3a5",
+  "de": "trenes.html",
+  "texto": "Abre a cámara e comeza a gravar antes de que soe a primeira."
+ },
+ {
+  "id": "92bf6453",
+  "de": "trenes.html",
+  "texto": "Gravar vídeo"
+ },
+ {
+  "id": "073d63d2",
+  "de": "trenes.html",
+  "texto": "Escoller ficheiro"
+ },
+ {
+  "id": "528cf275",
+  "de": "trenes.html",
+  "texto": "A proba parou: algo se moveu, hai un STOP ou a vía non ten corrente."
+ },
+ {
+  "id": "14ee3b95",
+  "de": "trenes.html",
+  "texto": "Escoitando o vídeo…"
+ },
+ {
+  "id": "62cde68d",
+  "de": "trenes.html",
+  "texto": "Non se puido ler o son dese ficheiro. Grava con Notas de Voz e escólleo con «Escoller ficheiro»."
+ },
+ {
+  "id": "c9f985a0",
+  "de": "trenes.html",
+  "texto": "O vídeo non recolle todas as bucinas. Comeza a gravar antes da primeira e para despois da última."
+ },
+ {
+  "id": "0f2c4244",
+  "de": "trenes.html",
+  "texto": "Non se oen as bucinas na gravación. Achega o teléfono e comproba que os trens están na vía."
+ },
+ {
+  "id": "21bbed99",
+  "de": "trenes.html",
+  "texto": "Non se oíu"
+ },
+ {
+  "id": "77287409",
+  "de": "trenes.html",
+  "texto": "Dubidosa ({0} dB): repite a proba"
+ },
+ {
+  "id": "ff0b928d",
+  "de": "trenes.html",
+  "texto": "Igual ca as demais"
+ },
+ {
+  "id": "be9ddcd1",
+  "de": "trenes.html",
+  "texto": "Soa máis forte"
+ },
+ {
+  "id": "b1d4fb2a",
+  "de": "trenes.html",
+  "texto": "Soa máis frouxa"
+ },
+ {
+  "id": "7a2cfc1a",
+  "de": "trenes.html",
+  "texto": "{0} dB"
+ },
+ {
+  "id": "5810605d",
+  "de": "trenes.html",
+  "texto": "CV {0}: de {1} a {2}"
+ },
+ {
+  "id": "c7589dbf",
+  "de": "trenes.html",
+  "texto": "Resultado"
+ },
+ {
+  "id": "4fcda6a2",
+  "de": "trenes.html",
+  "texto": "Diferenza"
+ },
+ {
+  "id": "1fd55791",
+  "de": "trenes.html",
+  "texto": "Para igualala"
+ },
+ {
+  "id": "7d713a0a",
+  "de": "trenes.html",
+  "texto": "Ata 2 dB de diferenza apenas se notan. A proba non cambia ningún volume."
+ },
+ {
+  "id": "4536605b",
+  "de": "trenes.html",
+  "texto": "Repetir"
+ },
+ {
+  "id": "5300a702",
+  "de": "trenes.html",
+  "texto": "Foto propia, na microSD"
+ },
+ {
+  "id": "37c67de5",
+  "de": "trenes.html",
+  "texto": "Foto: {0}"
+ },
+ {
+  "id": "b287d108",
+  "de": "trenes.html",
+  "texto": "Cambiar a foto"
+ },
+ {
+  "id": "0ed9052b",
+  "de": "trenes.html",
+  "texto": "Poñer unha foto"
+ },
+ {
+  "id": "f5689441",
+  "de": "trenes.html",
+  "texto": "Volver á de serie"
+ },
+ {
+  "id": "58adebcf",
+  "de": "trenes.html",
+  "texto": "Quitar a foto"
+ },
+ {
+  "id": "cf10cc7a",
+  "de": "trenes.html",
+  "texto": "A placa non puido facelo."
+ },
+ {
+  "id": "13aeb519",
+  "de": "trenes.html",
+  "texto": "A placa non responde. Volve intentalo."
+ },
+ {
+  "id": "a593ceb4",
+  "de": "trenes.html",
+  "texto": "Quitando a foto…"
+ },
+ {
+  "id": "14405211",
+  "de": "trenes.html",
+  "texto": "Preparando a foto…"
+ },
+ {
+  "id": "bb887bc9",
+  "de": "trenes.html",
+  "texto": "Ese ficheiro non é unha foto que se poida abrir."
+ },
+ {
+  "id": "ae15b99c",
+  "de": "trenes.html",
+  "texto": "Gardando a foto…"
+ },
+ {
+  "id": "93eea85e",
+  "de": "trenes.html",
+  "texto": "Pendente: pasala ao enderezo {0}."
+ },
+ {
+  "id": "95a7ca4e",
+  "de": "trenes.html",
+  "texto": "Fabricante"
+ },
+ {
+  "id": "0a1628f5",
+  "de": "trenes.html",
+  "texto": "Escala"
+ },
+ {
+  "id": "63c70961",
+  "de": "trenes.html",
+  "texto": "Época"
+ },
+ {
+  "id": "ce6ec414",
+  "de": "trenes.html",
+  "texto": "Mercada"
+ },
+ {
+  "id": "7be2f0f1",
+  "de": "trenes.html",
+  "texto": "Descodificador"
+ },
+ {
+  "id": "82d9f320",
+  "de": "trenes.html",
+  "texto": "Raio mínimo"
+ },
+ {
+  "id": "228e4ea0",
+  "de": "trenes.html",
+  "texto": "{0} mm"
+ },
+ {
+  "id": "1a345dc9",
+  "de": "trenes.html",
+  "texto": "Volume total"
+ },
+ {
+  "id": "9d29a90a",
+  "de": "trenes.html",
+  "texto": "CV {0} = {1} de {2} ({3})"
+ },
+ {
+  "id": "ddef8080",
+  "de": "trenes.html",
+  "texto": "CV lidas"
+ },
+ {
+  "id": "f988ad5e",
+  "de": "trenes.html",
+  "texto": "Funcións ({0})"
+ },
+ {
+  "id": "08ece533",
+  "de": "trenes.html",
+  "texto": "Función"
+ },
+ {
+  "id": "1a6b7be7",
+  "de": "trenes.html",
+  "texto": "Nota"
+ },
+ {
+  "id": "b103767e",
+  "de": "trenes.html",
+  "texto": "CV ({0}{1})"
+ },
+ {
+  "id": "9f1f08f9",
+  "de": "trenes.html",
+  "texto": ", {0} distintas das do PDF"
+ },
+ {
+  "id": "25dc6a95",
+  "de": "trenes.html",
+  "texto": "Que é"
+ },
+ {
+  "id": "7c6f24f0",
+  "de": "trenes.html",
+  "texto": "Lido"
+ },
+ {
+  "id": "9f0bcdeb",
+  "de": "trenes.html",
+  "texto": "Non se puido ler a listaxe. Recarga a páxina."
+ },
+ {
+  "id": "053e743f",
+  "de": "tracks.html",
+  "texto": "Circuíto"
+ },
+ {
+  "id": "462d2dd3",
+  "de": "tracks.html",
+  "texto": "Vista"
+ },
+ {
+  "id": "87ea79b0",
+  "de": "tracks.html",
+  "texto": "Ao tocar a vía"
+ },
+ {
+  "id": "09d27bf7",
+  "de": "tracks.html",
+  "texto": "Ao tocar un desvío"
+ },
+ {
+  "id": "5b7df62b",
+  "de": "tracks.html",
+  "texto": "Tamaño do plano"
+ },
+ {
+  "id": "b2ff5750",
+  "de": "tracks.html",
+  "texto": "Afastar"
+ },
+ {
+  "id": "f6092204",
+  "de": "tracks.html",
+  "texto": "Achegar"
+ },
+ {
+  "id": "ea17a400",
+  "de": "tracks.html",
+  "texto": "Plano do circuíto"
+ },
+ {
+  "id": "3783b9c3",
+  "de": "tracks.html",
+  "texto": "Cantón escollido"
+ },
+ {
+  "id": "d59e7c6e",
+  "de": "tracks.html",
+  "texto": "Desvío escollido"
+ },
+ {
+  "id": "2798d36c",
+  "de": "tracks.html",
+  "texto": "Posición normal"
+ },
+ {
+  "id": "73ad5b56",
+  "de": "tracks.html",
+  "texto": "Rapidez"
+ },
+ {
+  "id": "bdd937e9",
+  "de": "tracks.html",
+  "texto": "Asignarlle o ID a un detector"
+ },
+ {
+  "id": "aa9a7019",
+  "de": "tracks.html",
+  "texto": "Rutas"
+ },
+ {
+  "id": "35fe47f0",
+  "de": "tracks.html",
+  "texto": "Datos do circuíto"
+ },
+ {
+  "id": "81596c75",
+  "de": "tracks.html",
+  "texto": "Pega aquí os datos dun circuíto"
+ },
+ {
+  "id": "4a15d86f",
+  "de": "tracks.html",
+  "texto": "Tren · Tracks"
+ },
+ {
+  "id": "c768822d",
+  "de": "tracks.html",
+  "texto": "Duplicar"
+ },
+ {
+  "id": "26060e2b",
+  "de": "tracks.html",
+  "texto": "Desfacer"
+ },
+ {
+  "id": "31ab0850",
+  "de": "tracks.html",
+  "texto": "Cantóns"
+ },
+ {
+  "id": "2927e9c4",
+  "de": "tracks.html",
+  "texto": "Desvíos"
+ },
+ {
+  "id": "8a6ff6c0",
+  "de": "tracks.html",
+  "texto": "Detectores"
+ },
+ {
+  "id": "f62c7902",
+  "de": "tracks.html",
+  "texto": "Programas"
+ },
+ {
+  "id": "1c4c8859",
+  "de": "tracks.html",
+  "texto": "Escoller"
+ },
+ {
+  "id": "39e024a1",
+  "de": "tracks.html",
+  "texto": "Cortar"
+ },
+ {
+  "id": "e2cc1f19",
+  "de": "tracks.html",
+  "texto": "Poñer +"
+ },
+ {
+  "id": "43a37bda",
+  "de": "tracks.html",
+  "texto": "Poñer −"
+ },
+ {
+  "id": "ad859dc1",
+  "de": "tracks.html",
+  "texto": "Mover"
+ },
+ {
+  "id": "ead82c60",
+  "de": "tracks.html",
+  "texto": "Definir"
+ },
+ {
+  "id": "ba7ed2d2",
+  "de": "tracks.html",
+  "texto": "Nome do cantón"
+ },
+ {
+  "id": "1f326ef4",
+  "de": "tracks.html",
+  "texto": "Vía de programación"
+ },
+ {
+  "id": "14cd4c83",
+  "de": "tracks.html",
+  "texto": "Nome do desvío"
+ },
+ {
+  "id": "2f534063",
+  "de": "tracks.html",
+  "texto": "Posición normal:"
+ },
+ {
+  "id": "b62881ac",
+  "de": "tracks.html",
+  "texto": "Recto"
+ },
+ {
+  "id": "6f7ae719",
+  "de": "tracks.html",
+  "texto": "Desviado"
+ },
+ {
+  "id": "3b9c29ad",
+  "de": "tracks.html",
+  "texto": "Con motor"
+ },
+ {
+  "id": "5f17dd37",
+  "de": "tracks.html",
+  "texto": "Vai ao revés"
+ },
+ {
+  "id": "a72e1661",
+  "de": "tracks.html",
+  "texto": "Simular"
+ },
+ {
+  "id": "80dc5561",
+  "de": "tracks.html",
+  "texto": "Ao principio"
+ },
+ {
+  "id": "05c7591f",
+  "de": "tracks.html",
+  "texto": "Coa vía acesa e os trens parados, preme un segundo o seu botón de programación. A súa luz branca escintila."
+ },
+ {
+  "id": "bc96e522",
+  "de": "tracks.html",
+  "texto": "Antes de que pase un minuto, escribe aquí o seu número e envíao."
+ },
+ {
+  "id": "89f89c02",
+  "de": "tracks.html",
+  "texto": "ID"
+ },
+ {
+  "id": "dd52ffd8",
+  "de": "tracks.html",
+  "texto": "Enviar ID"
+ },
+ {
+  "id": "36e89fa1",
+  "de": "tracks.html",
+  "texto": "Unha ruta coloca dunha vez todos os desvíos dun percorrido."
+ },
+ {
+  "id": "6b98c9b5",
+  "de": "tracks.html",
+  "texto": "De"
+ },
+ {
+  "id": "213a4309",
+  "de": "tracks.html",
+  "texto": "Crear ruta"
+ },
+ {
+  "id": "368ae46a",
+  "de": "tracks.html",
+  "texto": "Crear co que hai posto"
+ },
+ {
+  "id": "29488772",
+  "de": "tracks.html",
+  "texto": "Nome, copia e borrado"
+ },
+ {
+  "id": "8c81e7e1",
+  "de": "tracks.html",
+  "texto": "Nome do circuíto"
+ },
+ {
+  "id": "4d08c969",
+  "de": "tracks.html",
+  "texto": "Volver ao gardado"
+ },
+ {
+  "id": "247db7fc",
+  "de": "tracks.html",
+  "texto": "Volver á proposta"
+ },
+ {
+  "id": "3bef98bb",
+  "de": "tracks.html",
+  "texto": "Eliminar circuíto"
+ },
+ {
+  "id": "04f28262",
+  "de": "tracks.html",
+  "texto": "Para levar o circuíto a outro aparello, copia os seus datos e pégaos alí."
+ },
+ {
+  "id": "9dd2047f",
+  "de": "tracks.html",
+  "texto": "Copiar datos"
+ },
+ {
+  "id": "766d0341",
+  "de": "tracks.html",
+  "texto": "Traer o pegado"
+ },
+ {
+  "id": "a5c2f4a9",
+  "de": "tracks.html",
+  "texto": "id="
+ },
+ {
+  "id": "785f9b3d",
+  "de": "tracks.html",
+  "texto": "Debes identificarte de novo: recarga a páxina."
+ },
+ {
+  "id": "33e25807",
+  "de": "tracks.html",
+  "texto": "Track4"
+ },
+ {
+  "id": "bccf88f2",
+  "de": "tracks.html",
+  "texto": "Apartadoiro de arriba, a carón da plataforma"
+ },
+ {
+  "id": "4373399b",
+  "de": "tracks.html",
+  "texto": "Ruta"
+ },
+ {
+  "id": "be62ddc9",
+  "de": "tracks.html",
+  "texto": "Programa"
+ },
+ {
+  "id": "98b97811",
+  "de": "tracks.html",
+  "texto": "Sen gardar"
+ },
+ {
+  "id": "8afabd55",
+  "de": "tracks.html",
+  "texto": "Gardado na placa"
+ },
+ {
+  "id": "63b7cd05",
+  "de": "tracks.html",
+  "texto": "Gardado neste navegador"
+ },
+ {
+  "id": "439540e7",
+  "de": "tracks.html",
+  "texto": "Desvíos novos"
+ },
+ {
+  "id": "64a00638",
+  "de": "tracks.html",
+  "texto": "Cantón novo"
+ },
+ {
+  "id": "afd15cfa",
+  "de": "tracks.html",
+  "texto": "Tren {0}"
+ },
+ {
+  "id": "0601295f",
+  "de": "tracks.html",
+  "texto": "Sen datos"
+ },
+ {
+  "id": "43bb96a4",
+  "de": "tracks.html",
+  "texto": "Ocupado"
+ },
+ {
+  "id": "a6885111",
+  "de": "tracks.html",
+  "texto": "Libre"
+ },
+ {
+  "id": "3a05dadc",
+  "de": "tracks.html",
+  "texto": ", con sobrecarga"
+ },
+ {
+  "id": "bed92708",
+  "de": "tracks.html",
+  "texto": ", sen corrente"
+ },
+ {
+  "id": "4d904cfe",
+  "de": "tracks.html",
+  "texto": "Esta versión da placa non le detectores."
+ },
+ {
+  "id": "5975636a",
+  "de": "tracks.html",
+  "texto": "Os detectores só se ven desde a web da placa."
+ },
+ {
+  "id": "fb9bd63f",
+  "de": "tracks.html",
+  "texto": "O detector aprende o seu número dunha orde de desvío. No teu plano, o enderezo {0} corresponde a {1}: se está conectado, pode moverse."
+ },
+ {
+  "id": "1c68074c",
+  "de": "tracks.html",
+  "texto": "O detector aprende o seu número dunha orde de desvío. Se hai un desvío conectado con ese enderezo, tamén se move."
+ },
+ {
+  "id": "9b33bcad",
+  "de": "tracks.html",
+  "texto": "A vía non está acesa: pode que os detectores non digan nada."
+ },
+ {
+  "id": "183250a1",
+  "de": "tracks.html",
+  "texto": "Hai máis dun detector co ID {0}. Ponlles números distintos."
+ },
+ {
+  "id": "b5075a83",
+  "de": "tracks.html",
+  "texto": "detector responde"
+ },
+ {
+  "id": "f3008542",
+  "de": "tracks.html",
+  "texto": "detectores responden"
+ },
+ {
+  "id": "a795f180",
+  "de": "tracks.html",
+  "texto": "cantóns ocupados"
+ },
+ {
+  "id": "e0919c92",
+  "de": "tracks.html",
+  "texto": "sen datos"
+ },
+ {
+  "id": "b8fdb22b",
+  "de": "tracks.html",
+  "texto": "card det"
+ },
+ {
+  "id": "2a96a71b",
+  "de": "tracks.html",
+  "texto": "por CAN · serie {0}"
+ },
+ {
+  "id": "cf37f068",
+  "de": "tracks.html",
+  "texto": "por R-BUS"
+ },
+ {
+  "id": "e032a87d",
+  "de": "tracks.html",
+  "texto": "· xa non responde"
+ },
+ {
+  "id": "04d2f0d8",
+  "de": "tracks.html",
+  "texto": "· non está no plano"
+ },
+ {
+  "id": "818333d6",
+  "de": "tracks.html",
+  "texto": "Detector {0}"
+ },
+ {
+  "id": "0dae3949",
+  "de": "tracks.html",
+  "texto": "Entrada {0}{1}: {2}{3}"
+ },
+ {
+  "id": "e797eb6e",
+  "de": "tracks.html",
+  "texto": ". Cantón {0}, {1}"
+ },
+ {
+  "id": "9a22c6ea",
+  "de": "tracks.html",
+  "texto": "A Z21 responde, pero ningún detector deu sinais. Os que van por CAN aparecen sós; os que van por R-BUS, cando se ocupa unha das súas entradas."
+ },
+ {
+  "id": "b598014d",
+  "de": "tracks.html",
+  "texto": "Ponte da placa xiratoria"
+ },
+ {
+  "id": "54bf4f2b",
+  "de": "tracks.html",
+  "texto": "A ponte da placa xiratoria."
+ },
+ {
+  "id": "f671deff",
+  "de": "tracks.html",
+  "texto": "O ID vai do 1 ao 255."
+ },
+ {
+  "id": "6b97d32b",
+  "de": "tracks.html",
+  "texto": "ID {0} enviado. Comprobando se algún detector o aceptou…"
+ },
+ {
+  "id": "f8c91d32",
+  "de": "tracks.html",
+  "texto": "Feito: o detector de serie {0} ten agora o ID {1}."
+ },
+ {
+  "id": "ece4e21d",
+  "de": "tracks.html",
+  "texto": "O detector de serie {0} xa tiña o ID {1}. Ningún outro cambiou."
+ },
+ {
+  "id": "16d618bd",
+  "de": "tracks.html",
+  "texto": "Non vin cambiar ningún detector. Se a súa luz branca se apagou, aceptouno: por R-BUS a Z21 non o indica ata que se ocupa unha entrada. Se segue a escintilar, envíao outra vez."
+ },
+ {
+  "id": "ae1a12e0",
+  "de": "tracks.html",
+  "texto": "Triplo"
+ },
+ {
+  "id": "4e074f86",
+  "de": "tracks.html",
+  "texto": "Vía 1"
+ },
+ {
+  "id": "2e339b4e",
+  "de": "tracks.html",
+  "texto": "Vía 2"
+ },
+ {
+  "id": "a052c432",
+  "de": "tracks.html",
+  "texto": "Vía 3"
+ },
+ {
+  "id": "40b58c10",
+  "de": "tracks.html",
+  "texto": "Ningún deses desvíos ten motor e enderezo. Configúranse en «Definir»."
+ },
+ {
+  "id": "97c49eb5",
+  "de": "tracks.html",
+  "texto": "Hai trens en marcha. Toca outra vez para mover: {0}."
+ },
+ {
+  "id": "8b4d47d6",
+  "de": "tracks.html",
+  "texto": "{0}: orde enviada.{1}"
+ },
+ {
+  "id": "1f688722",
+  "de": "tracks.html",
+  "texto": "Á man: {0}."
+ },
+ {
+  "id": "357c811f",
+  "de": "tracks.html",
+  "texto": "«{0}» non ten motor e enderezo. Configúranse en «Definir»."
+ },
+ {
+  "id": "3c34092c",
+  "de": "tracks.html",
+  "texto": "Esta versión da placa non move desvíos."
+ },
+ {
+  "id": "8bb8519d",
+  "de": "tracks.html",
+  "texto": "Os desvíos só se moven desde a web da placa."
+ },
+ {
+  "id": "96ff6f60",
+  "de": "tracks.html",
+  "texto": "A vía está sen corrente ou parada: os desvíos non se moven. Retoma a marcha en Mandos."
+ },
+ {
+  "id": "118a1625",
+  "de": "tracks.html",
+  "texto": "Falta o seu enderezo"
+ },
+ {
+  "id": "616b585f",
+  "de": "tracks.html",
+  "texto": "Á man"
+ },
+ {
+  "id": "5c8da6d0",
+  "de": "tracks.html",
+  "texto": "Enderezo {0}{1}"
+ },
+ {
+  "id": "b65013db",
+  "de": "tracks.html",
+  "texto": "· en movemento"
+ },
+ {
+  "id": "4993e35d",
+  "de": "tracks.html",
+  "texto": "· sen datos: aínda non se moveu"
+ },
+ {
+  "id": "dae84a2c",
+  "de": "tracks.html",
+  "texto": "á man, {0}"
+ },
+ {
+  "id": "cff9fdea",
+  "de": "tracks.html",
+  "texto": "Poñer"
+ },
+ {
+  "id": "be78bcf6",
+  "de": "tracks.html",
+  "texto": "Quitar"
+ },
+ {
+  "id": "ea008d15",
+  "de": "tracks.html",
+  "texto": "Ruta «{0}» quitada. Con «Desfacer» recupérala."
+ },
+ {
+  "id": "2a62bf66",
+  "de": "tracks.html",
+  "texto": "Posta"
+ },
+ {
+  "id": "6dc0c0c6",
+  "de": "tracks.html",
+  "texto": "Quitar a ruta {0}"
+ },
+ {
+  "id": "e6028875",
+  "de": "tracks.html",
+  "texto": "Xa hai 30 rutas: quita algunha antes."
+ },
+ {
+  "id": "f51c099a",
+  "de": "tracks.html",
+  "texto": "Ruta «{0}» creada. Preme «Gardar» para que quede na placa."
+ },
+ {
+  "id": "69bc7065",
+  "de": "tracks.html",
+  "texto": "Escolle dous cantóns distintos."
+ },
+ {
+  "id": "2550f9f0",
+  "de": "tracks.html",
+  "texto": "Non atopo un camiño continuo do {0} ao {1} que non esixa poñer un mesmo desvío nas dúas posicións."
+ },
+ {
+  "id": "c55d3035",
+  "de": "tracks.html",
+  "texto": "Do {0} ao {1} non hai ningún desvío que mover."
+ },
+ {
+  "id": "e442f119",
+  "de": "tracks.html",
+  "texto": "Do {0} ao {1}"
+ },
+ {
+  "id": "4325fed0",
+  "de": "tracks.html",
+  "texto": "Aínda non se sabe en que posición está ningún desvío."
+ },
+ {
+  "id": "70e8c51f",
+  "de": "tracks.html",
+  "texto": "Como está agora {0}{1}"
+ },
+ {
+  "id": "c712e11a",
+  "de": "tracks.html",
+  "texto": "stroke-dasharray=\"1.2 1\""
+ },
+ {
+  "id": "31ab6612",
+  "de": "tracks.html",
+  "texto": "Placa xiratoria"
+ },
+ {
+  "id": "6416a1ad",
+  "de": "tracks.html",
+  "texto": "Pr+"
+ },
+ {
+  "id": "f8d6e773",
+  "de": "tracks.html",
+  "texto": "light-dark(#fff,#1a0503)"
+ },
+ {
+  "id": "827aa567",
+  "de": "tracks.html",
+  "texto": "321-022 Taxi"
+ },
+ {
+  "id": "2949571e",
+  "de": "tracks.html",
+  "texto": "2150 ALSA"
+ },
+ {
+  "id": "09f98d5d",
+  "de": "tracks.html",
+  "texto": "193 736 SETG"
+ },
+ {
+  "id": "2ec23955",
+  "de": "tracks.html",
+  "texto": "340-020 Renfe"
+ },
+ {
+  "id": "6576f7e6",
+  "de": "tracks.html",
+  "texto": "140 037 DB"
+ },
+ {
+  "id": "d573a548",
+  "de": "tracks.html",
+  "texto": "Os dous motores do triplo precisan enderezos distintos."
+ },
+ {
+  "id": "084b42f0",
+  "de": "tracks.html",
+  "texto": "Triplo: vía 1, o {0} desviado e o {1} recto. Vía 2, os dous rectos. Vía 3, o {2} recto e o {3} desviado. Os dous desviados, nunca."
+ },
+ {
+  "id": "a75423ff",
+  "de": "tracks.html",
+  "texto": "Este programa cambia {0} sen motor: {1}. Na maqueta habería que poñerlles motor ou movelos á man."
+ },
+ {
+  "id": "c9fbed61",
+  "de": "tracks.html",
+  "texto": "{0} desvíos marcados"
+ },
+ {
+  "id": "f80c668e",
+  "de": "tracks.html",
+  "texto": "un desvío marcado"
+ },
+ {
+  "id": "7979042d",
+  "de": "tracks.html",
+  "texto": "poñerlles motor ou movelos"
+ },
+ {
+  "id": "6d46f9fd",
+  "de": "tracks.html",
+  "texto": "poñerlle motor ou movelo"
+ },
+ {
+  "id": "77b70c3e",
+  "de": "tracks.html",
+  "texto": "Pausa"
+ },
+ {
+  "id": "4d8148a7",
+  "de": "tracks.html",
+  "texto": "· Bloqueados: cada tren agarda pola vía doutro"
+ },
+ {
+  "id": "119e1a6f",
+  "de": "tracks.html",
+  "texto": "· Rematado"
+ },
+ {
+  "id": "ad1bf3be",
+  "de": "tracks.html",
+  "texto": "Sinal do cantón {0}: {1}"
+ },
+ {
+  "id": "986464f2",
+  "de": "tracks.html",
+  "texto": "vía libre"
+ },
+ {
+  "id": "fe971389",
+  "de": "tracks.html",
+  "texto": "En marcha"
+ },
+ {
+  "id": "4a9567bf",
+  "de": "tracks.html",
+  "texto": "Agarda pola vía"
+ },
+ {
+  "id": "511c52a8",
+  "de": "tracks.html",
+  "texto": "Parado"
+ },
+ {
+  "id": "132c98f3",
+  "de": "tracks.html",
+  "texto": "Rematou"
+ },
+ {
+  "id": "40bdc263",
+  "de": "tracks.html",
+  "texto": "a {0} km/h"
+ },
+ {
+  "id": "2cfd1f0b",
+  "de": "tracks.html",
+  "texto": "placa xiratoria"
+ },
+ {
+  "id": "d39c0d36",
+  "de": "tracks.html",
+  "texto": "cantón {0}"
+ },
+ {
+  "id": "45962bba",
+  "de": "tracks.html",
+  "texto": "Escolle…"
+ },
+ {
+  "id": "e1a1c8aa",
+  "de": "tracks.html",
+  "texto": "{0}: entre {1} e {2}."
+ },
+ {
+  "id": "b4d5114f",
+  "de": "tracks.html",
+  "texto": "{0}. {1} ({2} cm)"
+ },
+ {
+  "id": "b2e825af",
+  "de": "tracks.html",
+  "texto": "Dous trens, dous niveis"
+ },
+ {
+  "id": "1000f8a3",
+  "de": "tracks.html",
+  "texto": "Programa novo"
+ },
+ {
+  "id": "229a4b05",
+  "de": "tracks.html",
+  "texto": "Programa {0}{1}"
+ },
+ {
+  "id": "2e2d56f2",
+  "de": "tracks.html",
+  "texto": "Programa creado. Engade un tren."
+ },
+ {
+  "id": "833aebfa",
+  "de": "tracks.html",
+  "texto": "Exemplo da placa"
+ },
+ {
+  "id": "2dead644",
+  "de": "tracks.html",
+  "texto": "Neste circuíto non atopo un percorrido pola placa."
+ },
+ {
+  "id": "2165a4e6",
+  "de": "tracks.html",
+  "texto": "Unha locomotora soa: na ponte (18,3 cm) non cabe un tren. Preme «Simular»."
+ },
+ {
+  "id": "f9b70054",
+  "de": "tracks.html",
+  "texto": "Poñer un exemplo"
+ },
+ {
+  "id": "588a0c31",
+  "de": "tracks.html",
+  "texto": "Preme «Simular» para velo."
+ },
+ {
+  "id": "b5dffc51",
+  "de": "tracks.html",
+  "texto": "Nome do programa"
+ },
+ {
+  "id": "2b062f19",
+  "de": "tracks.html",
+  "texto": "280px"
+ },
+ {
+  "id": "426bbb23",
+  "de": "tracks.html",
+  "texto": "Eliminar programa"
+ },
+ {
+  "id": "3242bcb7",
+  "de": "tracks.html",
+  "texto": "Programa eliminado. Con «Desfacer» recupéralo."
+ },
+ {
+  "id": "32a74b64",
+  "de": "tracks.html",
+  "texto": "hai{0}"
+ },
+ {
+  "id": "6d541c1c",
+  "de": "tracks.html",
+  "texto": "2px 0"
+ },
+ {
+  "id": "36d3043d",
+  "de": "tracks.html",
+  "texto": "Repítese"
+ },
+ {
+  "id": "16297dc4",
+  "de": "tracks.html",
+  "texto": "Tren"
+ },
+ {
+  "id": "693b4998",
+  "de": "tracks.html",
+  "texto": "Sae do cantón"
+ },
+ {
+  "id": "bdc38de3",
+  "de": "tracks.html",
+  "texto": "Lonxitude (cm)"
+ },
+ {
+  "id": "bbf56e15",
+  "de": "tracks.html",
+  "texto": "Lonxitude"
+ },
+ {
+  "id": "c12ec4af",
+  "de": "tracks.html",
+  "texto": "Cambiar sentido"
+ },
+ {
+  "id": "2dba890e",
+  "de": "tracks.html",
+  "texto": "Quitar tren"
+ },
+ {
+  "id": "886a251b",
+  "de": "tracks.html",
+  "texto": "Ir ao cantón"
+ },
+ {
+  "id": "ecd7a26a",
+  "de": "tracks.html",
+  "texto": "Ir a unha vía libre"
+ },
+ {
+  "id": "58a840e0",
+  "de": "tracks.html",
+  "texto": "Ir pola placa xiratoria"
+ },
+ {
+  "id": "e474eca4",
+  "de": "tracks.html",
+  "texto": "Cambiar de sentido"
+ },
+ {
+  "id": "fc95127b",
+  "de": "tracks.html",
+  "texto": "Agardar"
+ },
+ {
+  "id": "c29c731f",
+  "de": "tracks.html",
+  "texto": "Paso {0}{1}"
+ },
+ {
+  "id": "6823b6f4",
+  "de": "tracks.html",
+  "texto": "Quitar o cantón {0}"
+ },
+ {
+  "id": "904c671f",
+  "de": "tracks.html",
+  "texto": "Engadir unha vía"
+ },
+ {
+  "id": "04361d11",
+  "de": "tracks.html",
+  "texto": "Engadir vía…"
+ },
+ {
+  "id": "c9a5638a",
+  "de": "tracks.html",
+  "texto": "Velocidade"
+ },
+ {
+  "id": "010f8633",
+  "de": "tracks.html",
+  "texto": "km/h"
+ },
+ {
+  "id": "e393e436",
+  "de": "tracks.html",
+  "texto": "A cola pasa a ser a cabeza"
+ },
+ {
+  "id": "6de9df82",
+  "de": "tracks.html",
+  "texto": "Segundos"
+ },
+ {
+  "id": "210bea8b",
+  "de": "tracks.html",
+  "texto": "Subir paso"
+ },
+ {
+  "id": "db006ac9",
+  "de": "tracks.html",
+  "texto": "Quitar paso"
+ },
+ {
+  "id": "60685c77",
+  "de": "tracks.html",
+  "texto": "+ Ir a"
+ },
+ {
+  "id": "4fa4bba1",
+  "de": "tracks.html",
+  "texto": "+ Agardar"
+ },
+ {
+  "id": "07ab999e",
+  "de": "tracks.html",
+  "texto": "+ Cambiar de sentido"
+ },
+ {
+  "id": "20995d93",
+  "de": "tracks.html",
+  "texto": "+ Función"
+ },
+ {
+  "id": "ed053f9b",
+  "de": "tracks.html",
+  "texto": "Engadir tren"
+ },
+ {
+  "id": "41fbd8a1",
+  "de": "tracks.html",
+  "texto": "Poñer detector"
+ },
+ {
+  "id": "6de176db",
+  "de": "tracks.html",
+  "texto": "Quitar detector"
+ },
+ {
+  "id": "89a305d3",
+  "de": "tracks.html",
+  "texto": "Recuperar cantón"
+ },
+ {
+  "id": "e63074ae",
+  "de": "tracks.html",
+  "texto": "Eliminar cantón"
+ },
+ {
+  "id": "c0e7625c",
+  "de": "tracks.html",
+  "texto": "Unir co {0}: {1}"
+ },
+ {
+  "id": "83200d4a",
+  "de": "tracks.html",
+  "texto": "Peza {0} de Fleischmann no plano.{1}"
+ },
+ {
+  "id": "5bef888c",
+  "de": "tracks.html",
+  "texto": "Móvese á vez que {0}: os dous rectos ou os dous desviados."
+ },
+ {
+  "id": "3e963ec3",
+  "de": "tracks.html",
+  "texto": "cantóns con detector"
+ },
+ {
+  "id": "66bdfffd",
+  "de": "tracks.html",
+  "texto": "entrada para a ponte da placa"
+ },
+ {
+  "id": "3028ebde",
+  "de": "tracks.html",
+  "texto": "de programación"
+ },
+ {
+  "id": "022cbb54",
+  "de": "tracks.html",
+  "texto": "zonas de desvíos, sen detector"
+ },
+ {
+  "id": "4b2d15dd",
+  "de": "tracks.html",
+  "texto": "detectores 10808{0}"
+ },
+ {
+  "id": "b4e850cc",
+  "de": "tracks.html",
+  "texto": ", con {0} {1}"
+ },
+ {
+  "id": "94da8157",
+  "de": "tracks.html",
+  "texto": "entrada libre"
+ },
+ {
+  "id": "9468fc99",
+  "de": "tracks.html",
+  "texto": "entradas libres"
+ },
+ {
+  "id": "4bffcfbb",
+  "de": "tracks.html",
+  "texto": "cortes, {0} serrando"
+ },
+ {
+  "id": "af3629c5",
+  "de": "tracks.html",
+  "texto": "Renumerar"
+ },
+ {
+  "id": "6ee87ceb",
+  "de": "tracks.html",
+  "texto": "Numerados de novo, cos eliminados ao final."
+ },
+ {
+  "id": "451d15ab",
+  "de": "tracks.html",
+  "texto": "Eliminado: con corrente, sen detector"
+ },
+ {
+  "id": "0b25a282",
+  "de": "tracks.html",
+  "texto": "Saída «Prog. Track» da Z21, sen detector"
+ },
+ {
+  "id": "e42e8cc3",
+  "de": "tracks.html",
+  "texto": "Desvíos: corrente directa, sen detector"
+ },
+ {
+  "id": "b43e2910",
+  "de": "tracks.html",
+  "texto": "Detector {0}{1}, entrada {2}{3}{4}"
+ },
+ {
+  "id": "bb0dd13d",
+  "de": "tracks.html",
+  "texto": ". Con desvíos dentro"
+ },
+ {
+  "id": "a80a32e9",
+  "de": "tracks.html",
+  "texto": "{0} cm"
+ },
+ {
+  "id": "abe125fd",
+  "de": "tracks.html",
+  "texto": "Sen toma de +: {0} {1}."
+ },
+ {
+  "id": "09b84cfa",
+  "de": "tracks.html",
+  "texto": "cantón"
+ },
+ {
+  "id": "81618ab9",
+  "de": "tracks.html",
+  "texto": "Sen toma de −: {0} {1}."
+ },
+ {
+  "id": "1f00ed45",
+  "de": "tracks.html",
+  "texto": "tomas de + (borne P)"
+ },
+ {
+  "id": "44f629d5",
+  "de": "tracks.html",
+  "texto": "tomas de − (borne N)"
+ },
+ {
+  "id": "b11ae0b9",
+  "de": "tracks.html",
+  "texto": "detectores 10808"
+ },
+ {
+  "id": "20448379",
+  "de": "tracks.html",
+  "texto": "Propoñer tomas"
+ },
+ {
+  "id": "d4cb17e2",
+  "de": "tracks.html",
+  "texto": "Unha toma de + e outra de − no centro de cada cantón."
+ },
+ {
+  "id": "f757793e",
+  "de": "tracks.html",
+  "texto": "Quitar todas"
+ },
+ {
+  "id": "45c79a11",
+  "de": "tracks.html",
+  "texto": "Sen tomas. Tócaas no plano ou preme «Propoñer tomas»."
+ },
+ {
+  "id": "a820ff85",
+  "de": "tracks.html",
+  "texto": "Pr"
+ },
+ {
+  "id": "40bc3e8f",
+  "de": "tracks.html",
+  "texto": "+ a P e − a N de «Prog. Track»"
+ },
+ {
+  "id": "c9ea69fd",
+  "de": "tracks.html",
+  "texto": "+ directo a P de «Main Track», − a N"
+ },
+ {
+  "id": "48d8857c",
+  "de": "tracks.html",
+  "texto": "+ ao borne {0}{1} do detector {2}{3}, − a N"
+ },
+ {
+  "id": "cb6430a0",
+  "de": "tracks.html",
+  "texto": "Entrada {0}{1} do detector {2}{3}. Falta comprobar a súa conexión"
+ },
+ {
+  "id": "59336f66",
+  "de": "tracks.html",
+  "texto": "A ponte xira: consulta o manual da 9152 para ver como se conecta."
+ },
+ {
+  "id": "04645251",
+  "de": "tracks.html",
+  "texto": "O enderezo {0} move á vez {1}: todos rectos ou todos desviados."
+ },
+ {
+  "id": "e3461752",
+  "de": "tracks.html",
+  "texto": "desvíos"
+ },
+ {
+  "id": "bb275658",
+  "de": "tracks.html",
+  "texto": "con motor"
+ },
+ {
+  "id": "caa33102",
+  "de": "tracks.html",
+  "texto": "con enderezo"
+ },
+ {
+  "id": "d8398d39",
+  "de": "tracks.html",
+  "texto": "descodificadores 10836 para todos"
+ },
+ {
+  "id": "0dc0efc5",
+  "de": "tracks.html",
+  "texto": "Propoñer enderezos"
+ },
+ {
+  "id": "14a1cb3b",
+  "de": "tracks.html",
+  "texto": "Enderezos do 1 ao {0}."
+ },
+ {
+  "id": "00a6db6c",
+  "de": "tracks.html",
+  "texto": "{0}{1}. Normal: {2}"
+ },
+ {
+  "id": "bf158671",
+  "de": "tracks.html",
+  "texto": "Sen enderezo."
+ },
+ {
+  "id": "e75277a4",
+  "de": "tracks.html",
+  "texto": "{0}. En verde, a súa posición normal."
+ },
+ {
+  "id": "e01487d4",
+  "de": "tracks.html",
+  "texto": "Cantón {0}, {1}: {2}."
+ },
+ {
+  "id": "0e0e2eac",
+  "de": "tracks.html",
+  "texto": "sen detector"
+ },
+ {
+  "id": "b9977938",
+  "de": "tracks.html",
+  "texto": "detector {0}{1}, entrada {2}{3}. {4}"
+ },
+ {
+  "id": "816009ab",
+  "de": "tracks.html",
+  "texto": "Cantón {0}: zona de desvíos, sen detector."
+ },
+ {
+  "id": "b132bb47",
+  "de": "tracks.html",
+  "texto": "Cantón {0}: {1} cm."
+ },
+ {
+  "id": "cdfb3548",
+  "de": "tracks.html",
+  "texto": "Vermello, ocupado; verde, libre; gris, sen datos. Para saber cal é cada detector, pon unha locomotora nunha vía e mira que entrada se acende."
+ },
+ {
+  "id": "44994ed3",
+  "de": "tracks.html",
+  "texto": "Toca un cantón para unilo, eliminalo ou cambiarlle o nome."
+ },
+ {
+  "id": "c5deb900",
+  "de": "tracks.html",
+  "texto": "Toca a vía para cortar ou un corte para quitalo. Puntos grandes: xuntas. Pequenos: habería que serrar."
+ },
+ {
+  "id": "8877ef38",
+  "de": "tracks.html",
+  "texto": "Vermello, +: córtase e vai ao detector (detector.entrada). «+» só: directo da Z21, sen detector. Toca a vía para poñer unha toma ou unha toma para quitala."
+ },
+ {
+  "id": "0d39fa66",
+  "de": "tracks.html",
+  "texto": "Só é unha simulación: non move os trens de verdade. Os sinais póñense en verde cando o tren ten o camiño reservado."
+ },
+ {
+  "id": "6dbf9bdf",
+  "de": "tracks.html",
+  "texto": "Toca un desvío para asignarlle un enderezo. En verde, a súa posición normal."
+ },
+ {
+  "id": "7e339c95",
+  "de": "tracks.html",
+  "texto": "Toca un desvío para movelo. En verde, como está posto. A web non sabe se hai un tren enriba: mírao antes."
+ },
+ {
+  "id": "5c128f94",
+  "de": "tracks.html",
+  "texto": "Negro (branco se a pantalla está en modo escuro), −: é común e non se corta. Toca a vía para poñer unha toma ou unha toma para quitala."
+ },
+ {
+  "id": "cda91a73",
+  "de": "tracks.html",
+  "texto": "Unidos: o {0} pasa ao {1}{2}."
+ },
+ {
+  "id": "6812bf1d",
+  "de": "tracks.html",
+  "texto": ", que mide {0} cm"
+ },
+ {
+  "id": "2cef2b71",
+  "de": "tracks.html",
+  "texto": "Toma de {0} retirada."
+ },
+ {
+  "id": "38fb11cb",
+  "de": "tracks.html",
+  "texto": "Aí non hai vía: toca enriba dela."
+ },
+ {
+  "id": "24bdf49d",
+  "de": "tracks.html",
+  "texto": "Xa hai unha toma igual nese punto."
+ },
+ {
+  "id": "7b235968",
+  "de": "tracks.html",
+  "texto": "Toma de {0} no cantón {1}{2}."
+ },
+ {
+  "id": "9f77cb9a",
+  "de": "tracks.html",
+  "texto": ": detector {0}{1}, entrada {2}{3}"
+ },
+ {
+  "id": "fc29097f",
+  "de": "tracks.html",
+  "texto": "Aí non se pode cortar: toca enriba da vía, fóra dos desvíos."
+ },
+ {
+  "id": "78409595",
+  "de": "tracks.html",
+  "texto": "(desvíos)"
+ },
+ {
+  "id": "d1906fe1",
+  "de": "tracks.html",
+  "texto": "({0} cm)"
+ },
+ {
+  "id": "08101e57",
+  "de": "tracks.html",
+  "texto": "Corte retirado: queda o cantón {0}."
+ },
+ {
+  "id": "23678b77",
+  "de": "tracks.html",
+  "texto": "Corte {0}: separa os cantóns {1}. Revisa as súas tomas en «Corrente»."
+ },
+ {
+  "id": "7a8056e5",
+  "de": "tracks.html",
+  "texto": "nunha xunta"
+ },
+ {
+  "id": "3780260c",
+  "de": "tracks.html",
+  "texto": "serrando o carril"
+ },
+ {
+  "id": "8053cbad",
+  "de": "tracks.html",
+  "texto": "Corte posto, pero as dúas partes seguen unidas por outro lado."
+ },
+ {
+  "id": "2b9eceb7",
+  "de": "tracks.html",
+  "texto": "Enter"
+ },
+ {
+  "id": "204c8620",
+  "de": "tracks.html",
+  "texto": "O enderezo vai do 1 ao 2048."
+ },
+ {
+  "id": "5245374b",
+  "de": "tracks.html",
+  "texto": "Enderezo {0}."
+ },
+ {
+  "id": "8a9b8ed2",
+  "de": "tracks.html",
+  "texto": "Cantón {0}: desvíos {1} detector."
+ },
+ {
+  "id": "75242fc2",
+  "de": "tracks.html",
+  "texto": "Cantón {0} eliminado: a vía segue con corrente, pero sen detector."
+ },
+ {
+  "id": "80892acb",
+  "de": "tracks.html",
+  "texto": "Cantón {0} recuperado."
+ },
+ {
+  "id": "bca7bae6",
+  "de": "tracks.html",
+  "texto": "O {0} é vía de programación."
+ },
+ {
+  "id": "cb4c78ff",
+  "de": "tracks.html",
+  "texto": "O {0} volve ser un cantón normal."
+ },
+ {
+  "id": "5a5623aa",
+  "de": "tracks.html",
+  "texto": "Invertense as dúas ordes: úsao se a orde de ir recto o pon desviado."
+ },
+ {
+  "id": "ba9671c9",
+  "de": "tracks.html",
+  "texto": "Coas ordes normais."
+ },
+ {
+  "id": "447a86bf",
+  "de": "tracks.html",
+  "texto": "Desfeito."
+ },
+ {
+  "id": "4e73ef32",
+  "de": "tracks.html",
+  "texto": "Volve a proposta. Con «Desfacer» recuperas o teu."
+ },
+ {
+  "id": "15cffc6d",
+  "de": "tracks.html",
+  "texto": "Volve o gardado."
+ },
+ {
+  "id": "e48ef023",
+  "de": "tracks.html",
+  "texto": "Aquí tes os cambios sen gardar, tal como os deixaches."
+ },
+ {
+  "id": "61961f71",
+  "de": "tracks.html",
+  "texto": "Non se puido facer."
+ },
+ {
+  "id": "8c195e97",
+  "de": "tracks.html",
+  "texto": "«{0}» gardado na placa."
+ },
+ {
+  "id": "2ffa3c20",
+  "de": "tracks.html",
+  "texto": "«{0}» gardado neste navegador."
+ },
+ {
+  "id": "acedfce4",
+  "de": "tracks.html",
+  "texto": "{0} copia"
+ },
+ {
+  "id": "6c16d9c5",
+  "de": "tracks.html",
+  "texto": "«{0}» creado. Cámbialle o nome abaixo, en «Nome, copia e borrado»."
+ },
+ {
+  "id": "11a66167",
+  "de": "tracks.html",
+  "texto": "Preme outra vez para eliminar «{0}»"
+ },
+ {
+  "id": "54ccad45",
+  "de": "tracks.html",
+  "texto": "«{0}» eliminado."
+ },
+ {
+  "id": "97bb34ab",
+  "de": "tracks.html",
+  "texto": "{0}. {1}: {2} cm{3}"
+ },
+ {
+  "id": "22048f9f",
+  "de": "tracks.html",
+  "texto": "(eliminado)"
+ },
+ {
+  "id": "268513c1",
+  "de": "tracks.html",
+  "texto": "(programación)"
+ },
+ {
+  "id": "d6251f34",
+  "de": "tracks.html",
+  "texto": "(desvíos, sen detector)"
+ },
+ {
+  "id": "511b96cc",
+  "de": "tracks.html",
+  "texto": "· detector {0}"
+ },
+ {
+  "id": "2661e3f1",
+  "de": "tracks.html",
+  "texto": "{0} Cantóns {1} Desvíos {2} Datos: {3}"
+ },
+ {
+  "id": "c998b037",
+  "de": "tracks.html",
+  "texto": "Datos copiados."
+ },
+ {
+  "id": "c6284e1b",
+  "de": "tracks.html",
+  "texto": "Copia o texto que está seleccionado abaixo."
+ },
+ {
+  "id": "cc2f9da5",
+  "de": "tracks.html",
+  "texto": "Ese texto non contén os datos dun circuíto."
+ },
+ {
+  "id": "ee0593e5",
+  "de": "tracks.html",
+  "texto": "Circuíto importado. Revísao e preme «Gardar»."
+ },
+ {
+  "id": "cc8c4b6d",
+  "de": "demo.html",
+  "texto": "Circulan"
+ },
+ {
+  "id": "29a0f590",
+  "de": "demo.html",
+  "texto": "Cada saída"
+ },
+ {
+  "id": "7fc0cb75",
+  "de": "demo.html",
+  "texto": "Parada"
+ },
+ {
+  "id": "4c061d11",
+  "de": "demo.html",
+  "texto": "Dura en total"
+ },
+ {
+  "id": "5ca7d31d",
+  "de": "demo.html",
+  "texto": "Tren · Demo"
+ },
+ {
+  "id": "074ed8d7",
+  "de": "demo.html",
+  "texto": "Conectando coa placa…"
+ },
+ {
+  "id": "5e9103bd",
+  "de": "demo.html",
+  "texto": "Rematar con suavidade"
+ },
+ {
+  "id": "f512d590",
+  "de": "demo.html",
+  "texto": "Trens que saen"
+ },
+ {
+  "id": "5ec3b236",
+  "de": "demo.html",
+  "texto": "Por quendas"
+ },
+ {
+  "id": "fd952273",
+  "de": "demo.html",
+  "texto": "Á vez"
+ },
+ {
+  "id": "3eb8a908",
+  "de": "demo.html",
+  "texto": "1 min"
+ },
+ {
+  "id": "47742d68",
+  "de": "demo.html",
+  "texto": "2 min"
+ },
+ {
+  "id": "5fd01ff9",
+  "de": "demo.html",
+  "texto": "Parada entre saídas"
+ },
+ {
+  "id": "b45ebd80",
+  "de": "demo.html",
+  "texto": "5 min"
+ },
+ {
+  "id": "1028d69a",
+  "de": "demo.html",
+  "texto": "15 min"
+ },
+ {
+  "id": "d3ddf7a3",
+  "de": "demo.html",
+  "texto": "30 min"
+ },
+ {
+  "id": "d1ab6661",
+  "de": "demo.html",
+  "texto": "Seguir aínda que se apague esta pantalla"
+ },
+ {
+  "id": "a9bd7e3f",
+  "de": "demo.html",
+  "texto": "Sen detectores, a placa non sabe onde están os trens: guíase polo tempo. Cada tren ten que dar voltas nunha vía pechada, sen nada parado diante e contigo preto."
+ },
+ {
+  "id": "7bc06483",
+  "de": "demo.html",
+  "texto": "Comezar a demo"
+ },
+ {
+  "id": "69619e4c",
+  "de": "demo.html",
+  "texto": "· sen bucina"
+ },
+ {
+  "id": "dd80e446",
+  "de": "demo.html",
+  "texto": "Adiante"
+ },
+ {
+  "id": "0e715a72",
+  "de": "demo.html",
+  "texto": "Atrás"
+ },
+ {
+  "id": "9771b6a4",
+  "de": "demo.html",
+  "texto": "Sentido de {0}"
+ },
+ {
+  "id": "7a10b7dd",
+  "de": "demo.html",
+  "texto": "Como moito, catro trens."
+ },
+ {
+  "id": "31144e52",
+  "de": "demo.html",
+  "texto": "A demo segue ata que remate o tempo. Podes parala con STOP desde calquera aparello ou apagando a Z21."
+ },
+ {
+  "id": "d284d316",
+  "de": "demo.html",
+  "texto": "Se pechas esta páxina ou se apaga a pantalla, os trens frean e paran."
+ },
+ {
+  "id": "42338a15",
+  "de": "demo.html",
+  "texto": "Só se move un de cada vez. Os que agardan non poden estar na mesma vía."
+ },
+ {
+  "id": "7d0d46c1",
+  "de": "demo.html",
+  "texto": "Todos á vez: cada un na súa propia vía pechada."
+ },
+ {
+  "id": "ce85761b",
+  "de": "demo.html",
+  "texto": "Agarda a súa quenda"
+ },
+ {
+  "id": "46f9baeb",
+  "de": "demo.html",
+  "texto": "Vai saír"
+ },
+ {
+  "id": "9100259a",
+  "de": "demo.html",
+  "texto": "Acelera"
+ },
+ {
+  "id": "92d2f004",
+  "de": "demo.html",
+  "texto": "Frea"
+ },
+ {
+  "id": "61f9aed7",
+  "de": "demo.html",
+  "texto": "Rematou"
+ },
+ {
+  "id": "354284d2",
+  "de": "demo.html",
+  "texto": "A demo rematou."
+ },
+ {
+  "id": "f83ef3a7",
+  "de": "demo.html",
+  "texto": "A demo acabou."
+ },
+ {
+  "id": "933210e9",
+  "de": "demo.html",
+  "texto": "A demo parou por un STOP ou un corte de corrente."
+ },
+ {
+  "id": "daa291c4",
+  "de": "demo.html",
+  "texto": "A placa perdeu a conexión coa Z21 e a demo parou."
+ },
+ {
+  "id": "c49956c2",
+  "de": "demo.html",
+  "texto": "Pechouse a páxina ou apagouse a pantalla e os trens frearon."
+ },
+ {
+  "id": "756730f7",
+  "de": "demo.html",
+  "texto": "A demo non puido seguir: algunha locomotora non responde ou xa se estaba movendo."
+ },
+ {
+  "id": "72e5ba52",
+  "de": "demo.html",
+  "texto": "Consultando as locomotoras…"
+ },
+ {
+  "id": "ba1042fa",
+  "de": "demo.html",
+  "texto": "Rematando: os trens frean"
+ },
+ {
+  "id": "001aa716",
+  "de": "demo.html",
+  "texto": "Demo en marcha"
+ },
+ {
+  "id": "99decc9b",
+  "de": "demo.html",
+  "texto": "Segue aínda que apagues a pantalla."
+ },
+ {
+  "id": "39e156b4",
+  "de": "demo.html",
+  "texto": "Deixa esta páxina aberta."
+ },
+ {
+  "id": "15906e1b",
+  "de": "demo.html",
+  "texto": "Todo parado. Preme «Continuar» para restablecer a corrente; non arranca ningún tren."
+ },
+ {
+  "id": "ff48b774",
+  "de": "demo.html",
+  "texto": "A vía non ten corrente."
+ },
+ {
+  "id": "a06f6749",
+  "de": "demo.html",
+  "texto": "Escolle os trens e preme «Comezar a demo»."
+ },
+ {
+  "id": "19c9cdf8",
+  "de": "demo.html",
+  "texto": "Comezando…"
+ },
+ {
+  "id": "bca4babd",
+  "de": "demo.html",
+  "texto": "Parando…"
+ },
+ {
+  "id": "c5434ffb",
+  "de": "demo.html",
+  "texto": "{0} Sígoo intentando: se non para, corta a corrente da Z21."
+ },
+ {
+  "id": "c0b3b282",
+  "de": "tele.html",
+  "texto": "Tren · Tele"
+ },
+ {
+  "id": "c6e17e51",
+  "de": "tele.html",
+  "texto": "A Industriosa · Tren"
+ },
+ {
+  "id": "7808857f",
+  "de": "tele.html",
+  "texto": "Pantalla completa"
+ },
+ {
+  "id": "e089c649",
+  "de": "tele.html",
+  "texto": "Saír"
+ },
+ {
+  "id": "a69f0288",
+  "de": "registro.cpp",
+  "texto": "Parada de emerxencia"
+ },
+ {
+  "id": "eba0319e",
+  "de": "registro.cpp",
+  "texto": "Vía sen corrente"
+ },
+ {
+  "id": "6f2bd02f",
+  "de": "registro.cpp",
+  "texto": "Curtocircuíto na vía"
+ },
+ {
+  "id": "75ff994f",
+  "de": "tele.html",
+  "texto": "min(100%,{0}px)"
+ },
+ {
+  "id": "6b6cf2d9",
+  "de": "tele.html",
+  "texto": "En marcha, cara adiante"
+ },
+ {
+  "id": "7903d56e",
+  "de": "tele.html",
+  "texto": "En marcha, cara atrás"
+ },
+ {
+  "id": "37c4a2c6",
+  "de": "tele.html",
+  "texto": "Os nosos trens"
+ },
+ {
+  "id": "88e6b09b",
+  "de": "index.html",
+  "texto": "2-digit"
+ },
+ {
+  "id": "029b393a",
+  "de": "tele.html",
+  "texto": "Recarga a páxina e entra co teu usuario."
+ },
+ {
+  "id": "71dfd49e",
+  "de": "tele.html",
+  "texto": "Sen conexión coa placa"
+ },
+ {
+  "id": "b3b8fac3",
+  "de": "index.html",
+  "texto": "Redes WiFi atopadas"
+ },
+ {
+  "id": "71732b6b",
+  "de": "index.html",
+  "texto": "Centrais Z21 atopadas"
+ },
+ {
+  "id": "2ebadfe5",
+  "de": "index.html",
+  "texto": "Tren · Axustes"
+ },
+ {
+  "id": "81a821c6",
+  "de": "index.html",
+  "texto": "Lendo os axustes gardados."
+ },
+ {
+  "id": "1f3719e5",
+  "de": "index.html",
+  "texto": "Volver intentalo"
+ },
+ {
+  "id": "87cf2a84",
+  "de": "index.html",
+  "texto": "Estado"
+ },
+ {
+  "id": "feeb9a4d",
+  "de": "index.html",
+  "texto": "Agardando datos…"
+ },
+ {
+  "id": "adec7b4f",
+  "de": "index.html",
+  "texto": "Reintentar"
+ },
+ {
+  "id": "ea1bd070",
+  "de": "index.html",
+  "texto": "Cable"
+ },
+ {
+  "id": "89c85114",
+  "de": "index.html",
+  "texto": "IP da placa"
+ },
+ {
+  "id": "a8df7b67",
+  "de": "index.html",
+  "texto": "MAC"
+ },
+ {
+  "id": "ba2e481e",
+  "de": "index.html",
+  "texto": "Sen conexión por cable. Comproba o cable e a alimentación da Z21."
+ },
+ {
+  "id": "8f8ef948",
+  "de": "index.html",
+  "texto": "WiFi"
+ },
+ {
+  "id": "cc9db3a7",
+  "de": "index.html",
+  "texto": "Rede"
+ },
+ {
+  "id": "ea424d38",
+  "de": "index.html",
+  "texto": "IP"
+ },
+ {
+  "id": "c6118009",
+  "de": "index.html",
+  "texto": "Sinal"
+ },
+ {
+  "id": "b3a01bef",
+  "de": "index.html",
+  "texto": "Modelo"
+ },
+ {
+  "id": "af05ae6a",
+  "de": "index.html",
+  "texto": "Vía"
+ },
+ {
+  "id": "df12789a",
+  "de": "index.html",
+  "texto": "Temperatura"
+ },
+ {
+  "id": "dba6a468",
+  "de": "index.html",
+  "texto": "Punto de acceso de axustes activo"
+ },
+ {
+  "id": "0798d534",
+  "de": "index.html",
+  "texto": "Hai cambios que requiren un reinicio."
+ },
+ {
+  "id": "e5cbd9fb",
+  "de": "index.html",
+  "texto": "Despois de reiniciar, abre"
+ },
+ {
+  "id": "105355d4",
+  "de": "index.html",
+  "texto": "a páxina de axustes"
+ },
+ {
+  "id": "c632c050",
+  "de": "index.html",
+  "texto": "desde a WiFi da casa."
+ },
+ {
+  "id": "1bf8a349",
+  "de": "index.html",
+  "texto": "Reiniciar agora"
+ },
+ {
+  "id": "325ae6f2",
+  "de": "index.html",
+  "texto": "Axustes da WiFi"
+ },
+ {
+  "id": "8f3c4a01",
+  "de": "index.html",
+  "texto": "Activar WiFi"
+ },
+ {
+  "id": "24f1f779",
+  "de": "index.html",
+  "texto": "Conecta a placa á rede da casa. O enderezo IP obtense automaticamente."
+ },
+ {
+  "id": "27a6f97c",
+  "de": "index.html",
+  "texto": "Buscar redes"
+ },
+ {
+  "id": "4746af62",
+  "de": "index.html",
+  "texto": "Nome da rede (SSID)"
+ },
+ {
+  "id": "b2488e65",
+  "de": "index.html",
+  "texto": "Tamén podes escribir o nome dunha rede oculta. De 1 a 32 bytes."
+ },
+ {
+  "id": "58426278",
+  "de": "index.html",
+  "texto": "Contrasinal da WiFi"
+ },
+ {
+  "id": "906dc617",
+  "de": "index.html",
+  "texto": "Amosar"
+ },
+ {
+  "id": "48665e96",
+  "de": "index.html",
+  "texto": "Rede aberta (sen contrasinal)"
+ },
+ {
+  "id": "8f5541f6",
+  "de": "index.html",
+  "texto": "Ao gardar, eliminarase o contrasinal anterior da WiFi."
+ },
+ {
+  "id": "3ab2bde1",
+  "de": "index.html",
+  "texto": "Gardar WiFi"
+ },
+ {
+  "id": "6c31dca5",
+  "de": "index.html",
+  "texto": "Axustes da Z21"
+ },
+ {
+  "id": "040d25fe",
+  "de": "index.html",
+  "texto": "A Z21 conéctase por cable de rede directamente á placa, sen router."
+ },
+ {
+  "id": "ea0c1f11",
+  "de": "index.html",
+  "texto": "Central en uso"
+ },
+ {
+  "id": "2543ce44",
+  "de": "index.html",
+  "texto": "Nome da central"
+ },
+ {
+  "id": "a49bf6f8",
+  "de": "index.html",
+  "texto": "IP da Z21"
+ },
+ {
+  "id": "846c0abd",
+  "de": "index.html",
+  "texto": "Quitar esta central"
+ },
+ {
+  "id": "3959401e",
+  "de": "index.html",
+  "texto": "Buscar a Z21"
+ },
+ {
+  "id": "980a92c1",
+  "de": "index.html",
+  "texto": "Avanzado"
+ },
+ {
+  "id": "c080c76c",
+  "de": "index.html",
+  "texto": "Enderezo fixo da conexión por cable. A placa e a Z21 deben ter enderezos distintos na mesma subrede."
+ },
+ {
+  "id": "4a33de53",
+  "de": "index.html",
+  "texto": "IP da placa por cable"
+ },
+ {
+  "id": "358838e6",
+  "de": "index.html",
+  "texto": "Máscara de subrede"
+ },
+ {
+  "id": "f194f57a",
+  "de": "index.html",
+  "texto": "Gardar Z21"
+ },
+ {
+  "id": "db6690b1",
+  "de": "index.html",
+  "texto": "Fondo e idioma"
+ },
+ {
+  "id": "2ae880e4",
+  "de": "index.html",
+  "texto": "Só cambia neste aparello. En automático, segue a configuración do aparello."
+ },
+ {
+  "id": "58506a9a",
+  "de": "index.html",
+  "texto": "Axustes da placa"
+ },
+ {
+  "id": "9661c631",
+  "de": "index.html",
+  "texto": "Placa"
+ },
+ {
+  "id": "61721314",
+  "de": "index.html",
+  "texto": "Acceso web"
+ },
+ {
+  "id": "83a7ab9f",
+  "de": "index.html",
+  "texto": "Nome da placa"
+ },
+ {
+  "id": "723b8ed7",
+  "de": "index.html",
+  "texto": "De 1 a 24 letras minúsculas, números ou guións. Sen guións ao principio nin ao final."
+ },
+ {
+  "id": "d31b2b4a",
+  "de": "index.html",
+  "texto": "Contrasinal da web"
+ },
+ {
+  "id": "c009c6e8",
+  "de": "index.html",
+  "texto": "Quitar o contrasinal da web"
+ },
+ {
+  "id": "34937ccd",
+  "de": "index.html",
+  "texto": "Contrasinal de administración"
+ },
+ {
+  "id": "812fa714",
+  "de": "index.html",
+  "texto": "Gardar placa"
+ },
+ {
+  "id": "2e3a450a",
+  "de": "index.html",
+  "texto": "Actualizar o programa"
+ },
+ {
+  "id": "43ee7e25",
+  "de": "index.html",
+  "texto": "Agora tes a versión"
+ },
+ {
+  "id": "2f7925a7",
+  "de": "index.html",
+  "texto": ". Busca unha nova en internet ou escolle o seu ficheiro (.zip ou .bin), cos trens parados."
+ },
+ {
+  "id": "bd8ece61",
+  "de": "index.html",
+  "texto": "Buscar versión nova"
+ },
+ {
+  "id": "a4b9b18a",
+  "de": "index.html",
+  "texto": "Descargar e instalar"
+ },
+ {
+  "id": "f6b60c9d",
+  "de": "index.html",
+  "texto": "Copia dos circuítos"
+ },
+ {
+  "id": "a2c2702e",
+  "de": "index.html",
+  "texto": "Un ficheiro cos cantóns, tomas, desvíos, rutas e programas gardados na placa. Non inclúe contrasinais nin a configuración de rede."
+ },
+ {
+  "id": "4cbbf348",
+  "de": "index.html",
+  "texto": "Descargar copia"
+ },
+ {
+  "id": "9ac4c59f",
+  "de": "index.html",
+  "texto": "Recuperar copia"
+ },
+ {
+  "id": "3a26c308",
+  "de": "index.html",
+  "texto": "Avisos desde que se acendeu"
+ },
+ {
+  "id": "31d76eea",
+  "de": "index.html",
+  "texto": "Descargar diagnóstico"
+ },
+ {
+  "id": "4b0471d7",
+  "de": "index.html",
+  "texto": "Un ficheiro de texto co rexistro da microSD e o estado da placa e da Z21. Non inclúe contrasinais nin o nome da WiFi."
+ },
+ {
+  "id": "d7ebb100",
+  "de": "index.html",
+  "texto": "Tarxeta microSD"
+ },
+ {
+  "id": "e0de0552",
+  "de": "index.html",
+  "texto": "Aínda sen datos."
+ },
+ {
+  "id": "465d15cc",
+  "de": "index.html",
+  "texto": "Formatar"
+ },
+ {
+  "id": "b157a132",
+  "de": "index.html",
+  "texto": "Reiniciar a placa"
+ },
+ {
+  "id": "4d2ae9eb",
+  "de": "index.html",
+  "texto": "Conservaranse os axustes gardados."
+ },
+ {
+  "id": "8e25a0e3",
+  "de": "index.html",
+  "texto": "Reiniciar"
+ },
+ {
+  "id": "9951783a",
+  "de": "index.html",
+  "texto": "Restablecer os axustes de fábrica"
+ },
+ {
+  "id": "fa8e1613",
+  "de": "index.html",
+  "texto": "Borra todos os axustes e reinicia a placa. Xerarase un novo contrasinal do punto de acceso, dispoñible polo porto serie USB."
+ },
+ {
+  "id": "a3681c2b",
+  "de": "index.html",
+  "texto": "Borrar axustes"
+ },
+ {
+  "id": "7ebf808c",
+  "de": "index.html",
+  "texto": "Perderanse os cambios sen gardar."
+ },
+ {
+  "id": "f5ef42c1",
+  "de": "index.html",
+  "texto": "Escribe BORRAR para confirmar"
+ },
+ {
+  "id": "6abde46a",
+  "de": "index.html",
+  "texto": "badge{0}"
+ },
+ {
+  "id": "97343e03",
+  "de": "index.html",
+  "texto": "A placa non responde. Comproba a conexión e téntao de novo."
+ },
+ {
+  "id": "f000bec5",
+  "de": "index.html",
+  "texto": "Cancelada"
+ },
+ {
+  "id": "ef94890d",
+  "de": "index.html",
+  "texto": "X-Tren"
+ },
+ {
+  "id": "77d12b97",
+  "de": "index.html",
+  "texto": "Content-Type"
+ },
+ {
+  "id": "3573679b",
+  "de": "index.html",
+  "texto": "Revisa os datos introducidos."
+ },
+ {
+  "id": "7b3a62b3",
+  "de": "index.html",
+  "texto": "Cómpre a clave da web."
+ },
+ {
+  "id": "29814c76",
+  "de": "index.html",
+  "texto": "A placa rexeitou a petición."
+ },
+ {
+  "id": "70db0e85",
+  "de": "index.html",
+  "texto": "Os datos superan o límite de 4 KB."
+ },
+ {
+  "id": "7bec77b7",
+  "de": "index.html",
+  "texto": "A placa non puido completar a operación."
+ },
+ {
+  "id": "78dbb954",
+  "de": "index.html",
+  "texto": "A placa está ocupada. Téntao de novo."
+ },
+ {
+  "id": "5fd9bef6",
+  "de": "index.html",
+  "texto": "Erro da placa ({0})."
+ },
+ {
+  "id": "eb103f12",
+  "de": "index.html",
+  "texto": "Non se recibiron datos válidos da placa."
+ },
+ {
+  "id": "4f58415a",
+  "de": "index.html",
+  "texto": "Ocultar"
+ },
+ {
+  "id": "8642dc17",
+  "de": "index.html",
+  "texto": "Gardada; escribe para cambiala"
+ },
+ {
+  "id": "7691e55d",
+  "de": "index.html",
+  "texto": "A rede gardarase sen clave."
+ },
+ {
+  "id": "21762b2f",
+  "de": "index.html",
+  "texto": "Para cambiar de rede, escribe a súa clave de 8 a 63 caracteres ou marca «Rede aberta»."
+ },
+ {
+  "id": "b7b8fcbc",
+  "de": "index.html",
+  "texto": "Gardada; escribe para cambiala. De 8 a 63 caracteres."
+ },
+ {
+  "id": "818020de",
+  "de": "index.html",
+  "texto": "De 8 a 63 caracteres. Se a rede non ten clave, marca «Rede aberta»."
+ },
+ {
+  "id": "ca8b1a9e",
+  "de": "index.html",
+  "texto": "A web quedará accesible sen contrasinal."
+ },
+ {
+  "id": "4d82bbff",
+  "de": "index.html",
+  "texto": "{0}De 8 a 64 caracteres. Usuario «tren»."
+ },
+ {
+  "id": "6db0e833",
+  "de": "index.html",
+  "texto": "A clave está gardada."
+ },
+ {
+  "id": "dc074c18",
+  "de": "index.html",
+  "texto": "Opcional."
+ },
+ {
+  "id": "048694be",
+  "de": "index.html",
+  "texto": "Web protexida"
+ },
+ {
+  "id": "84b904e9",
+  "de": "index.html",
+  "texto": "Sen clave web"
+ },
+ {
+  "id": "98ae8ab2",
+  "de": "index.html",
+  "texto": "Enderezo na WiFi · {0}"
+ },
+ {
+  "id": "8ed8dbab",
+  "de": "index.html",
+  "texto": "sen IP"
+ },
+ {
+  "id": "212eba4c",
+  "de": "index.html",
+  "texto": "Engadir outra central…"
+ },
+ {
+  "id": "4b9a18b3",
+  "de": "index.html",
+  "texto": "Sen nome"
+ },
+ {
+  "id": "84cf222f",
+  "de": "index.html",
+  "texto": "Usuario «cybermode». Cambia os axustes; «tren» só conduce."
+ },
+ {
+  "id": "510b51a3",
+  "de": "index.html",
+  "texto": "Usuario «cybermode». Ao poñela, «tren» só poderá conducir e os axustes quedarán a cargo de quen administra."
+ },
+ {
+  "id": "ebc06692",
+  "de": "index.html",
+  "texto": "Cambios sen gardar"
+ },
+ {
+  "id": "9870b9e5",
+  "de": "index.html",
+  "texto": "Buscando…"
+ },
+ {
+  "id": "6b6233d5",
+  "de": "index.html",
+  "texto": "Escribe un nome de rede de 1 a 32 bytes."
+ },
+ {
+  "id": "189bf409",
+  "de": "index.html",
+  "texto": "A clave WiFi debe ter de 8 a 63 bytes."
+ },
+ {
+  "id": "5ce0fb94",
+  "de": "index.html",
+  "texto": "Escribe a clave desta rede ou marca «Rede aberta»."
+ },
+ {
+  "id": "78fc7776",
+  "de": "index.html",
+  "texto": "Ponlle un nome á central."
+ },
+ {
+  "id": "a462df80",
+  "de": "index.html",
+  "texto": "Escribe un enderezo IPv4 válido."
+ },
+ {
+  "id": "00b48ed5",
+  "de": "index.html",
+  "texto": "Xa hai outra central con esa IP."
+ },
+ {
+  "id": "d4d9714c",
+  "de": "index.html",
+  "texto": "Escribe unha máscara válida con espazo para os dous enderezos."
+ },
+ {
+  "id": "85977003",
+  "de": "index.html",
+  "texto": "A IP da placa non pode ser a de rede nin a de difusión."
+ },
+ {
+  "id": "8c91ac42",
+  "de": "index.html",
+  "texto": "A Z21 debe estar na mesma subrede ca a placa."
+ },
+ {
+  "id": "6287d5e4",
+  "de": "index.html",
+  "texto": "A IP da Z21 non pode ser a de rede nin a de difusión."
+ },
+ {
+  "id": "f14ba3d9",
+  "de": "index.html",
+  "texto": "A IP da Z21 debe ser distinta da IP da placa."
+ },
+ {
+  "id": "b859c51f",
+  "de": "index.html",
+  "texto": "Esa IP entra en conflito coa da placa na WiFi ({0})."
+ },
+ {
+  "id": "fac32242",
+  "de": "index.html",
+  "texto": "Usa de 1 a 24 letras minúsculas, números ou guións, sen guións nos extremos."
+ },
+ {
+  "id": "99247c2c",
+  "de": "index.html",
+  "texto": "A clave da web debe ter de 8 a 64 bytes."
+ },
+ {
+  "id": "5b1c7867",
+  "de": "index.html",
+  "texto": "A clave de administración debe ter de 8 a 64 bytes."
+ },
+ {
+  "id": "22136736",
+  "de": "index.html",
+  "texto": "Pon unha clave distinta da da web."
+ },
+ {
+  "id": "8601e397",
+  "de": "index.html",
+  "texto": "Z21 negra"
+ },
+ {
+  "id": "d61b048b",
+  "de": "index.html",
+  "texto": "Gardando…"
+ },
+ {
+  "id": "f8a51fb0",
+  "de": "index.html",
+  "texto": "Non se puido confirmar que se gardasen os axustes."
+ },
+ {
+  "id": "06111673",
+  "de": "index.html",
+  "texto": "Axustes gardados."
+ },
+ {
+  "id": "2c5765c4",
+  "de": "index.html",
+  "texto": "Reinicia a placa para aplicalos."
+ },
+ {
+  "id": "280b7695",
+  "de": "index.html",
+  "texto": "Se o navegador solicita acceso, usa «tren» e a nova clave."
+ },
+ {
+  "id": "55914568",
+  "de": "index.html",
+  "texto": "Para cambiar os axustes, entra a partir de agora como «cybermode» coa nova clave."
+ },
+ {
+  "id": "a7996907",
+  "de": "index.html",
+  "texto": "Revisa o campo indicado."
+ },
+ {
+  "id": "b53a8982",
+  "de": "index.html",
+  "texto": "{0} MB"
+ },
+ {
+  "id": "9a27e458",
+  "de": "index.html",
+  "texto": "{0} GB"
+ },
+ {
+  "id": "21a0c7a3",
+  "de": "index.html",
+  "texto": "{0} h {1} min"
+ },
+ {
+  "id": "3f40e738",
+  "de": "index.html",
+  "texto": "{0} min {1} s"
+ },
+ {
+  "id": "cb13b84c",
+  "de": "index.html",
+  "texto": "O estado recibido está incompleto."
+ },
+ {
+  "id": "8927b6bd",
+  "de": "index.html",
+  "texto": "{0}.local"
+ },
+ {
+  "id": "eea610ff",
+  "de": "index.html",
+  "texto": "Con enlace"
+ },
+ {
+  "id": "e405ccac",
+  "de": "index.html",
+  "texto": "Sen enlace"
+ },
+ {
+  "id": "e1888363",
+  "de": "index.html",
+  "texto": "Conectada"
+ },
+ {
+  "id": "9e1370d7",
+  "de": "index.html",
+  "texto": "Desconectada"
+ },
+ {
+  "id": "d2d691cb",
+  "de": "index.html",
+  "texto": "Responde"
+ },
+ {
+  "id": "a54b21ac",
+  "de": "index.html",
+  "texto": "Sen resposta"
+ },
+ {
+  "id": "a615c63e",
+  "de": "index.html",
+  "texto": "Acendida"
+ },
+ {
+  "id": "129d82bb",
+  "de": "index.html",
+  "texto": "Apagada"
+ },
+ {
+  "id": "cca58449",
+  "de": "index.html",
+  "texto": "Programación"
+ },
+ {
+  "id": "60fa6aed",
+  "de": "index.html",
+  "texto": "Descoñecida"
+ },
+ {
+  "id": "51474730",
+  "de": "index.html",
+  "texto": "A central aínda non respondeu."
+ },
+ {
+  "id": "68eba4dd",
+  "de": "index.html",
+  "texto": "Última resposta hai {0}."
+ },
+ {
+  "id": "e609ebc7",
+  "de": "index.html",
+  "texto": "do {0}"
+ },
+ {
+  "id": "42269131",
+  "de": "index.html",
+  "texto": "Tren · v{0}"
+ },
+ {
+  "id": "35b246be",
+  "de": "index.html",
+  "texto": "{0} usados de {1}."
+ },
+ {
+  "id": "2ad62376",
+  "de": "index.html",
+  "texto": "Hai unha tarxeta, pero non se pode ler: cómpre formatala."
+ },
+ {
+  "id": "800891fd",
+  "de": "index.html",
+  "texto": "Non hai ningunha tarxeta posta."
+ },
+ {
+  "id": "e9d78e6c",
+  "de": "index.html",
+  "texto": "Actualizado ás {0}"
+ },
+ {
+  "id": "b05d5711",
+  "de": "index.html",
+  "texto": "{0} Preme «Tentar de novo» para identificarte."
+ },
+ {
+  "id": "37c00af3",
+  "de": "index.html",
+  "texto": "A placa non responde. Volverase tentar automaticamente. Os datos que se amosan poden estar desactualizados."
+ },
+ {
+  "id": "b8775301",
+  "de": "index.html",
+  "texto": "Últimos datos · {0}"
+ },
+ {
+  "id": "02830bdf",
+  "de": "index.html",
+  "texto": "Rede aberta"
+ },
+ {
+  "id": "eb1fb8af",
+  "de": "index.html",
+  "texto": "Rede protexida"
+ },
+ {
+  "id": "12125a02",
+  "de": "index.html",
+  "texto": "Serie {0}"
+ },
+ {
+  "id": "1a74418c",
+  "de": "index.html",
+  "texto": "Responde polo cable"
+ },
+ {
+  "id": "9422ec18",
+  "de": "index.html",
+  "texto": "Rede seleccionada. Se queres conectarte sen clave, marca «Rede aberta»."
+ },
+ {
+  "id": "24d199b3",
+  "de": "index.html",
+  "texto": "Rede seleccionada."
+ },
+ {
+  "id": "a00111a7",
+  "de": "index.html",
+  "texto": "Central seleccionada. Garda os axustes para aplicar este enderezo."
+ },
+ {
+  "id": "0c052a59",
+  "de": "index.html",
+  "texto": "A busca está a tardar demasiado. Téntao de novo."
+ },
+ {
+  "id": "3b103b44",
+  "de": "index.html",
+  "texto": "{0}{1} Escolle unha rede."
+ },
+ {
+  "id": "6bc54258",
+  "de": "index.html",
+  "texto": "rede atopada."
+ },
+ {
+  "id": "eaa68d26",
+  "de": "index.html",
+  "texto": "redes atopadas."
+ },
+ {
+  "id": "d2158bcf",
+  "de": "index.html",
+  "texto": "Non se atoparon redes. Podes escribir o nome manualmente."
+ },
+ {
+  "id": "3257a917",
+  "de": "index.html",
+  "texto": "{0}{1} Escolle unha central."
+ },
+ {
+  "id": "cf4431ed",
+  "de": "index.html",
+  "texto": "central atopada."
+ },
+ {
+  "id": "67549a67",
+  "de": "index.html",
+  "texto": "centrais atopadas."
+ },
+ {
+  "id": "9f4a9b61",
+  "de": "index.html",
+  "texto": "Sen enlace por cable. Comproba a conexión da Z21."
+ },
+ {
+  "id": "22d2ce20",
+  "de": "index.html",
+  "texto": "Non responde ningunha central polo cable. Mira se está acendida."
+ },
+ {
+  "id": "29d5a706",
+  "de": "index.html",
+  "texto": "Sen enlace por cable. Conecta a Z21 á placa antes de buscar."
+ },
+ {
+  "id": "fec27f06",
+  "de": "index.html",
+  "texto": "Buscando redes WiFi próximas…"
+ },
+ {
+  "id": "d68e88d8",
+  "de": "index.html",
+  "texto": "Buscando a central polo cable. Pode tardar ata dous minutos…"
+ },
+ {
+  "id": "f1046452",
+  "de": "index.html",
+  "texto": "O ficheiro .zip está danado."
+ },
+ {
+  "id": "2810b882",
+  "de": "index.html",
+  "texto": "Dentro do .zip non hai ningún programa."
+ },
+ {
+  "id": "c9ec2416",
+  "de": "index.html",
+  "texto": "Ese ficheiro é demasiado grande para ser un programa de Tren."
+ },
+ {
+  "id": "0131b2ef",
+  "de": "index.html",
+  "texto": "Non se puido abrir o .zip."
+ },
+ {
+  "id": "1c5c3ef5",
+  "de": "index.html",
+  "texto": "TREN-FW1"
+ },
+ {
+  "id": "162d2ceb",
+  "de": "index.html",
+  "texto": "Ese ficheiro non é un programa de Tren."
+ },
+ {
+  "id": "64c9137b",
+  "de": "index.html",
+  "texto": "{0}version.json"
+ },
+ {
+  "id": "aee006ab",
+  "de": "index.html",
+  "texto": "Hai unha versión nova: a {0}"
+ },
+ {
+  "id": "7e1a98d5",
+  "de": "index.html",
+  "texto": "Xa tes a última versión."
+ },
+ {
+  "id": "f735d62a",
+  "de": "index.html",
+  "texto": "Non se puido comprobar se hai unha versión nova. Fai falta internet."
+ },
+ {
+  "id": "5ab64183",
+  "de": "index.html",
+  "texto": "Descargando a {0}…"
+ },
+ {
+  "id": "bbd177cb",
+  "de": "index.html",
+  "texto": "Non se puido descargar a versión nova."
+ },
+ {
+  "id": "eca7112f",
+  "de": "index.html",
+  "texto": "O ficheiro descargado non é a versión {0}."
+ },
+ {
+  "id": "e0e07480",
+  "de": "index.html",
+  "texto": "Non hai ningún circuíto gardado na placa."
+ },
+ {
+  "id": "da717361",
+  "de": "index.html",
+  "texto": "tren-circuitos-{0}.json"
+ },
+ {
+  "id": "9baa68ce",
+  "de": "index.html",
+  "texto": "Copia de 1 circuíto."
+ },
+ {
+  "id": "5d03850f",
+  "de": "index.html",
+  "texto": "Copia de {0} circuítos."
+ },
+ {
+  "id": "317b47d7",
+  "de": "index.html",
+  "texto": "Non se puido facer a copia."
+ },
+ {
+  "id": "755b3a6a",
+  "de": "index.html",
+  "texto": "1 circuíto recuperado."
+ },
+ {
+  "id": "27b49369",
+  "de": "index.html",
+  "texto": "{0} circuítos recuperados."
+ },
+ {
+  "id": "3980fab2",
+  "de": "index.html",
+  "texto": "Recuperados {0} de {1}. {2}"
+ },
+ {
+  "id": "9c76833e",
+  "de": "index.html",
+  "texto": "Substituír circuítos"
+ },
+ {
+  "id": "a08e1e79",
+  "de": "index.html",
+  "texto": "A copia trae {0}. Substituirá os que teñan o mesmo identificador. Preme «Substituír circuítos» para seguir."
+ },
+ {
+  "id": "540d10d9",
+  "de": "index.html",
+  "texto": "Ese ficheiro non é unha copia dos circuítos de Tren."
+ },
+ {
+  "id": "e2bb4829",
+  "de": "index.html",
+  "texto": "Máximos: {0} na vía, {1} na Z21 e {2} sen atender a web."
+ },
+ {
+  "id": "1cd29e5a",
+  "de": "index.html",
+  "texto": "Non se puideron ler os avisos."
+ },
+ {
+  "id": "b1779b8c",
+  "de": "index.html",
+  "texto": "A placa non devolveu o rexistro. Entra como «cybermode» e repite."
+ },
+ {
+  "id": "b0b8a5ea",
+  "de": "index.html",
+  "texto": "X-Longo"
+ },
+ {
+  "id": "774cb8fc",
+  "de": "index.html",
+  "texto": "Lendo…"
+ },
+ {
+  "id": "540b576f",
+  "de": "index.html",
+  "texto": "sen resposta"
+ },
+ {
+  "id": "80670076",
+  "de": "index.html",
+  "texto": "DIAGNÓSTICO DE TREN"
+ },
+ {
+  "id": "e018a9d4",
+  "de": "index.html",
+  "texto": "Feito o {0} · versión {1} do {2}"
+ },
+ {
+  "id": "828379a6",
+  "de": "index.html",
+  "texto": "== ESTADO =="
+ },
+ {
+  "id": "23d716e7",
+  "de": "index.html",
+  "texto": "== DETECTORES =="
+ },
+ {
+  "id": "4edfb4b6",
+  "de": "index.html",
+  "texto": "== DESDE QUE SE ACENDEU =="
+ },
+ {
+  "id": "5290bf48",
+  "de": "index.html",
+  "texto": "Máximos: {0} A, {1} °C na Z21, {2} ms sen atender a web"
+ },
+ {
+  "id": "afe288d4",
+  "de": "index.html",
+  "texto": "== REXISTRO DA MICROSD =="
+ },
+ {
+  "id": "c67ed527",
+  "de": "index.html",
+  "texto": "Non hai ningunha microSD que se poida ler."
+ },
+ {
+  "id": "94d7a0b1",
+  "de": "index.html",
+  "texto": "Baleiro."
+ },
+ {
+  "id": "38594432",
+  "de": "index.html",
+  "texto": "tren-diagnostico-{0}.txt"
+ },
+ {
+  "id": "d6258143",
+  "de": "index.html",
+  "texto": "Descargado, sen o rexistro: non hai ningunha microSD que se poida ler."
+ },
+ {
+  "id": "5078442e",
+  "de": "index.html",
+  "texto": "Descargado."
+ },
+ {
+  "id": "045d1d95",
+  "de": "index.html",
+  "texto": "Non se puido facer o diagnóstico."
+ },
+ {
+  "id": "01f312f0",
+  "de": "index.html",
+  "texto": "Non se puido ler o ficheiro."
+ },
+ {
+  "id": "735ec23c",
+  "de": "index.html",
+  "texto": "A placa non aceptou o programa ({0})."
+ },
+ {
+  "id": "68d050bc",
+  "de": "index.html",
+  "texto": "Interrompeuse o envío. A placa segue co programa de antes."
+ },
+ {
+  "id": "ed962353",
+  "de": "index.html",
+  "texto": "{0} do {1}"
+ },
+ {
+  "id": "e0b06578",
+  "de": "index.html",
+  "texto": "Enviando… 0 %"
+ },
+ {
+  "id": "207fba92",
+  "de": "index.html",
+  "texto": "Enviando… {0} %"
+ },
+ {
+  "id": "338dc7ae",
+  "de": "index.html",
+  "texto": "Comprobando…"
+ },
+ {
+  "id": "c725f8bf",
+  "de": "index.html",
+  "texto": "Actualizar"
+ },
+ {
+  "id": "521a1470",
+  "de": "index.html",
+  "texto": "Arrancando o programa novo…"
+ },
+ {
+  "id": "4d2698e1",
+  "de": "index.html",
+  "texto": "Tarda medio minuto. Non desenchufes a placa."
+ },
+ {
+  "id": "3062e52a",
+  "de": "index.html",
+  "texto": "Reiniciando…"
+ },
+ {
+  "id": "1808246c",
+  "de": "index.html",
+  "texto": "Programa actualizado"
+ },
+ {
+  "id": "63cab272",
+  "de": "index.html",
+  "texto": "A placa segue co programa de antes"
+ },
+ {
+  "id": "f59b3bd8",
+  "de": "index.html",
+  "texto": "A placa tarda en volver"
+ },
+ {
+  "id": "939627a8",
+  "de": "index.html",
+  "texto": "Xa ten a versión {0}."
+ },
+ {
+  "id": "a6af6d26",
+  "de": "index.html",
+  "texto": "O novo non arrancou ben e a placa volveu ao anterior, que funciona coma sempre."
+ },
+ {
+  "id": "0575fd52",
+  "de": "index.html",
+  "texto": "Comproba que estás na mesma WiFi ca a placa e volve conectar."
+ },
+ {
+  "id": "f78eda88",
+  "de": "index.html",
+  "texto": "Volver conectar"
+ },
+ {
+  "id": "33451eb0",
+  "de": "index.html",
+  "texto": "Formatando…"
+ },
+ {
+  "id": "61b73e7b",
+  "de": "index.html",
+  "texto": "Tarxeta formatada e baleira."
+ },
+ {
+  "id": "032b95e9",
+  "de": "index.html",
+  "texto": "Formatar a tarxeta microSD?"
+ },
+ {
+  "id": "0fedd3ed",
+  "de": "index.html",
+  "texto": "Actualizar o programa?"
+ },
+ {
+  "id": "59b4829d",
+  "de": "index.html",
+  "texto": "Borrarase todo o que contén ({0}). Non se pode desfacer."
+ },
+ {
+  "id": "33bef779",
+  "de": "index.html",
+  "texto": "{0} usados"
+ },
+ {
+  "id": "4f5a009d",
+  "de": "index.html",
+  "texto": "non se pode ler"
+ },
+ {
+  "id": "24926136",
+  "de": "index.html",
+  "texto": "Vas poñer a versión {0} do {1}. Agora tes a {2}.{3} Consérvanse os axustes e, se a nova non arranca ben, a placa volve soa á de agora."
+ },
+ {
+  "id": "4ee62848",
+  "de": "index.html",
+  "texto": "Ollo: a que escolliches é máis antiga."
+ },
+ {
+  "id": "44b00f72",
+  "de": "index.html",
+  "texto": "danger solid"
+ },
+ {
+  "id": "b2f40380",
+  "de": "index.html",
+  "texto": "Borrar todos os axustes?"
+ },
+ {
+  "id": "ba7bc3bd",
+  "de": "index.html",
+  "texto": "Reiniciar a placa?"
+ },
+ {
+  "id": "ecde4d02",
+  "de": "index.html",
+  "texto": "Perderanse a configuración da rede e as claves gardadas. A placa reiniciarase cos valores de fábrica. Esta acción non se pode desfacer."
+ },
+ {
+  "id": "2f2d27a0",
+  "de": "index.html",
+  "texto": "A conexión interromperase uns intres. Despois poderás acceder desde a WiFi da casa en {0}."
+ },
+ {
+  "id": "0214e2f6",
+  "de": "index.html",
+  "texto": "Escribe BORRAR exactamente como se indica."
+ },
+ {
+  "id": "f48076e5",
+  "de": "index.html",
+  "texto": "Borrando…"
+ },
+ {
+  "id": "ec81b6d7",
+  "de": "index.html",
+  "texto": "Axustes borrados"
+ },
+ {
+  "id": "422252a1",
+  "de": "index.html",
+  "texto": "Reiniciando a placa…"
+ },
+ {
+  "id": "d1b0c921",
+  "de": "index.html",
+  "texto": "Agarda a que apareza a rede Tren-XXXX. Consulta a súa nova clave polo porto serie USB e abre http://192.168.4.1 ao conectarte."
+ },
+ {
+  "id": "02ef2a92",
+  "de": "index.html",
+  "texto": "Agarda uns segundos e volve abrir"
+ },
+ {
+  "id": "c96c4be6",
+  "de": "index.html",
+  "texto": "desde a WiFi da casa. Se estás no punto de acceso, volve conectarte á súa rede."
+ },
+ {
+  "id": "58734130",
+  "de": "index.html",
+  "texto": "{0} Comproba o estado antes de repetir a operación."
+ },
+ {
+  "id": "1bbfaaf9",
+  "de": "index.html",
+  "texto": "Acceso protexido"
+ },
+ {
+  "id": "86cf6fb1",
+  "de": "index.html",
+  "texto": "Cando cho pida o navegador, entra como «tren» ou como «cybermode», coa súa clave."
+ },
+ {
+  "id": "37a41222",
+  "de": "index.html",
+  "texto": "Os axustes cámbiaos quen administra: entra co usuario «cybermode» e a súa clave."
+ },
+ {
+  "id": "e212d6da",
+  "de": "index.html",
+  "texto": "Entrar como administrador"
+ },
+ {
+  "id": "d3d7b33d",
+  "de": "index.html",
+  "texto": "A configuración recibida está incompleta."
+ },
+ {
+  "id": "39aadc85",
+  "de": "index.html",
+  "texto": "z21 start"
+ },
+ {
+  "id": "1d89ae44",
+  "de": "index.html",
+  "texto": "Non se pode conectar coa placa"
+ },
+ {
+  "id": "0860ff96",
+  "de": "index.html",
+  "texto": "Volverase tentar automaticamente."
+ },
+ {
+  "id": "a73f3c68",
+  "de": "circuitos.js",
+  "texto": "Andar de abaixo, vía de fóra"
+ },
+ {
+  "id": "d640b89b",
+  "de": "circuitos.js",
+  "texto": "Andar de abaixo, vía de dentro"
+ },
+ {
+  "id": "a4c2ce62",
+  "de": "circuitos.js",
+  "texto": "Desvíos de abaixo, esquerda"
+ },
+ {
+  "id": "cb692dd1",
+  "de": "circuitos.js",
+  "texto": "Desvíos de abaixo, dereita"
+ },
+ {
+  "id": "1b418e2b",
+  "de": "circuitos.js",
+  "texto": "Óvalo, lado esquerdo"
+ },
+ {
+  "id": "5c4b5550",
+  "de": "circuitos.js",
+  "texto": "Óvalo, recta do fondo"
+ },
+ {
+  "id": "dd09f308",
+  "de": "circuitos.js",
+  "texto": "Óvalo, lado dereito"
+ },
+ {
+  "id": "1c3a73ec",
+  "de": "circuitos.js",
+  "texto": "Vía oculta"
+ },
+ {
+  "id": "3f60fa5f",
+  "de": "circuitos.js",
+  "texto": "Subida azul, primeiro tramo"
+ },
+ {
+  "id": "ea96692c",
+  "de": "circuitos.js",
+  "texto": "Subida azul, recta"
+ },
+ {
+  "id": "baa972c4",
+  "de": "circuitos.js",
+  "texto": "Subida azul, último tramo"
+ },
+ {
+  "id": "81214403",
+  "de": "circuitos.js",
+  "texto": "Desvíos de arriba, dereita"
+ },
+ {
+  "id": "7ca1e634",
+  "de": "circuitos.js",
+  "texto": "Estación de arriba, vía 1"
+ },
+ {
+  "id": "ccb35267",
+  "de": "circuitos.js",
+  "texto": "Estación de arriba, vía 2"
+ },
+ {
+  "id": "9c94bd20",
+  "de": "circuitos.js",
+  "texto": "Estación de arriba, vía 3"
+ },
+ {
+  "id": "41a8d24d",
+  "de": "circuitos.js",
+  "texto": "Desvíos de arriba, esquerda"
+ },
+ {
+  "id": "67c626c0",
+  "de": "circuitos.js",
+  "texto": "Volta de arriba e ponte"
+ },
+ {
+  "id": "533b7305",
+  "de": "circuitos.js",
+  "texto": "Baixada vermella, primeiro tramo"
+ },
+ {
+  "id": "e66c6a84",
+  "de": "circuitos.js",
+  "texto": "Baixada vermella, recta"
+ },
+ {
+  "id": "65bc6602",
+  "de": "circuitos.js",
+  "texto": "Baixada vermella, último tramo"
+ },
+ {
+  "id": "bcf19cce",
+  "de": "circuitos.js",
+  "texto": "Desvío da vía oculta"
+ },
+ {
+  "id": "b745d0bd",
+  "de": "circuitos.js",
+  "texto": "Apartadoiro de abaixo"
+ },
+ {
+  "id": "2ed21072",
+  "de": "circuitos.js",
+  "texto": "Apartadoiro de arriba, interior"
+ },
+ {
+  "id": "7be902d2",
+  "de": "circuitos.js",
+  "texto": "Cocheira 1"
+ },
+ {
+  "id": "8aeb4029",
+  "de": "circuitos.js",
+  "texto": "Cocheira 2"
+ },
+ {
+  "id": "4792b988",
+  "de": "circuitos.js",
+  "texto": "Vía da placa 1"
+ },
+ {
+  "id": "afd32236",
+  "de": "circuitos.js",
+  "texto": "Vía da placa 2"
+ },
+ {
+  "id": "3587eab5",
+  "de": "circuitos.js",
+  "texto": "Vía da placa 3"
+ },
+ {
+  "id": "2b200cb3",
+  "de": "circuitos.js",
+  "texto": "Abaixo, esquerda, vía de fóra"
+ },
+ {
+  "id": "532cb3c7",
+  "de": "circuitos.js",
+  "texto": "Abaixo, esquerda, vía de dentro"
+ },
+ {
+  "id": "46edb8df",
+  "de": "circuitos.js",
+  "texto": "Abaixo, dereita, vía de dentro"
+ },
+ {
+  "id": "39574d9d",
+  "de": "circuitos.js",
+  "texto": "Abaixo, dereita, vía de fóra"
+ },
+ {
+  "id": "3f5eeca8",
+  "de": "circuitos.js",
+  "texto": "Vía oculta e apartadoiro"
+ },
+ {
+  "id": "5ad392e0",
+  "de": "circuitos.js",
+  "texto": "Arriba, esquerda, entrada"
+ },
+ {
+  "id": "a4fb842f",
+  "de": "circuitos.js",
+  "texto": "Arriba, esquerda, centro"
+ },
+ {
+  "id": "b675c026",
+  "de": "circuitos.js",
+  "texto": "Arriba, esquerda, placa xiratoria"
+ },
+ {
+  "id": "fb71f68b",
+  "de": "circuitos.js",
+  "texto": "Arriba, dereita, triplo: cara á vía 1"
+ },
+ {
+  "id": "2aca967c",
+  "de": "circuitos.js",
+  "texto": "Arriba, dereita, triplo: cara á vía 3"
+ },
+ {
+  "id": "6aa9f57f",
+  "de": "circuitos.js",
+  "texto": "Arriba, dereita, vía de programación"
+ },
+ {
+  "id": "63b7ec2a",
+  "de": "circuitos.js",
+  "texto": "Arriba, dereita, apartadoiro"
+ },
+ {
+  "id": "e8df1e91",
+  "de": "programas.js",
+  "texto": "placa>{0}"
+ },
+ {
+  "id": "5f2bdd46",
+  "de": "programas.js",
+  "texto": "placa<{0}"
+ },
+ {
+  "id": "d9952a4b",
+  "de": "programas.js",
+  "texto": "_datos"
+ },
+ {
+  "id": "bb56bad5",
+  "de": "programas.js",
+  "texto": "A aceleración debe ser maior ca cero."
+ },
+ {
+  "id": "4180129e",
+  "de": "programas.js",
+  "texto": "A marxe debe ser un número non negativo."
+ },
+ {
+  "id": "908d2e18",
+  "de": "programas.js",
+  "texto": "O cantón {0} non existe."
+ },
+ {
+  "id": "2f10756a",
+  "de": "programas.js",
+  "texto": "O cantón inicial {0} é unha zona de desvíos."
+ },
+ {
+  "id": "da2b7bfd",
+  "de": "programas.js",
+  "texto": "Non se pode parar no cantón de desvíos {0}."
+ },
+ {
+  "id": "aac78f0b",
+  "de": "programas.js",
+  "texto": "O tren non cabe no cantón {0} coa marxe de parada de {1} cm."
+ },
+ {
+  "id": "9ef97b6e",
+  "de": "programas.js",
+  "texto": "Xirando"
+ },
+ {
+  "id": "91527407",
+  "de": "programas.js",
+  "texto": "Agardando vía libre"
+ },
+ {
+  "id": "204da657",
+  "de": "programas.js",
+  "texto": "Agardando polo cantón {0}"
+ },
+ {
+  "id": "022a3843",
+  "de": "programas.js",
+  "texto": "Agardando a que xire a placa"
+ },
+ {
+  "id": "a9dab273",
+  "de": "programas.js",
+  "texto": "Agardando pola placa xiratoria"
+ },
+ {
+  "id": "e5de314f",
+  "de": "programas.js",
+  "texto": "Para ir ao cantón {0} no paso {1}{2} hai que pasar pola placa xiratoria, e o tren non cabe na ponte ({3} cm)."
+ },
+ {
+  "id": "bc36aa12",
+  "de": "programas.js",
+  "texto": "Non hai ruta posible desde o cantón {0} ata o cantón {1} no paso {2}{3}."
+ },
+ {
+  "id": "8cd1ef93",
+  "de": "programas.js",
+  "texto": "No paso {0}{1}, a ruta require posicións distintas para dous desvíos que se moven á vez."
+ },
+ {
+  "id": "70a5352c",
+  "de": "programas.js",
+  "texto": "O programa é demasiado complicado."
+ },
+ {
+  "id": "6011060e",
+  "de": "programas.js",
+  "texto": "Non hai un tramo continuo de vía longo abondo para colocar o tren no cantón inicial {0}."
+ },
+ {
+  "id": "1beb3cb9",
+  "de": "programas.js",
+  "texto": "Tren {0}{1}"
+ },
+ {
+  "id": "efcb73f4",
+  "de": "programas.js",
+  "texto": "A lonxitude do tren debe ser maior ca cero."
+ },
+ {
+  "id": "e2b74747",
+  "de": "programas.js",
+  "texto": "Comparte o cantón inicial {0} con {1}."
+ },
+ {
+  "id": "4274c3b6",
+  "de": "programas.js",
+  "texto": "A velocidade do paso {0}{1} debe ser maior ca cero."
+ },
+ {
+  "id": "cec35384",
+  "de": "programas.js",
+  "texto": "No paso {0}{1} non hai ningunha vía para escoller."
+ },
+ {
+  "id": "bbb312ba",
+  "de": "programas.js",
+  "texto": "O destino {0} é unha zona de desvíos."
+ },
+ {
+  "id": "4e7a22a8",
+  "de": "programas.js",
+  "texto": "A duración do paso {0}{1} non pode ser negativa."
+ },
+ {
+  "id": "2746165f",
+  "de": "programas.js",
+  "texto": "Acción descoñecida no paso {0}{1}."
+ },
+ {
+  "id": "6cda9810",
+  "de": "programas.js",
+  "texto": "Non hai saída no sentido indicado desde o cantón {0}."
+ },
+ {
+  "id": "e3af2064",
+  "de": "programas.js",
+  "texto": "A repetición non consome tempo nin percorre vía."
+ },
+ {
+  "id": "2c627a28",
+  "de": "programas.js",
+  "texto": "Agardando por unha vía libre"
+ },
+ {
+  "id": "2fb546bd",
+  "de": "programas.js",
+  "texto": "Función {0}"
+ },
+ {
+  "id": "f41929e5",
+  "de": "programas.js",
+  "texto": "Espera programada"
+ },
+ {
+  "id": "7e2e7a11",
+  "de": "volumen.js",
+  "texto": "Ficheiro incoherente"
+ },
+ {
+  "id": "0eb2d9d7",
+  "de": "volumen.js",
+  "texto": "Descriptor non válido"
+ },
+ {
+  "id": "351ed144",
+  "de": "pie.js",
+  "texto": "A Industriosa"
+ },
+ {
+  "id": "c3e13dc4",
+  "de": "pie.js",
+  "texto": "Tren, de"
+ },
+ {
+  "id": "14c83b6a",
+  "de": "pie.js",
+  "texto": ". Licenza libre Apache 2.0, con mención."
+ },
+ {
+  "id": "44603f6a",
+  "de": "pie.js",
+  "texto": "Fondo"
+ },
+ {
+  "id": "c9c992be",
+  "de": "pie.js",
+  "texto": "Automático"
+ },
+ {
+  "id": "21f72c3c",
+  "de": "pie.js",
+  "texto": "Claro"
+ },
+ {
+  "id": "36c9b4bb",
+  "de": "pie.js",
+  "texto": "Escuro"
+ },
+ {
+  "id": "00943388",
+  "de": "pie.js",
+  "texto": "Idioma"
+ },
+ {
+  "id": "2001ca08",
+  "de": "pie.js",
+  "texto": "Español"
+ },
+ {
+  "id": "01e089d8",
+  "de": "pie.js",
+  "texto": "Galego"
+ },
+ {
+  "id": "649df08a",
+  "de": "pie.js",
+  "texto": "English"
+ },
+ {
+  "id": "e3c5291b",
+  "de": "pie.js",
+  "texto": "Pantalla para a tele"
+ },
+ {
+  "id": "e802d434",
+  "de": "pie.js",
+  "texto": "{0} min"
+ },
+ {
+  "id": "b8eaf083",
+  "de": "pie.js",
+  "texto": "menos de 1 min"
+ },
+ {
+  "id": "1b9bbc5d",
+  "de": "pie.js",
+  "texto": "ESP32"
+ },
+ {
+  "id": "482fb7aa",
+  "de": "pie.js",
+  "texto": "Temperatura: {0} °C"
+ },
+ {
+  "id": "351dfa9b",
+  "de": "pie.js",
+  "texto": "RAM libre: {0} de {1} KB"
+ },
+ {
+  "id": "c33bdaa6",
+  "de": "pie.js",
+  "texto": "PSRAM libre: {0} de {1} MB"
+ },
+ {
+  "id": "ca77d7d2",
+  "de": "pie.js",
+  "texto": "Flash libre: {0} de {1} MB"
+ },
+ {
+  "id": "bcf56808",
+  "de": "pie.js",
+  "texto": "WiFi: {0} dBm"
+ },
+ {
+  "id": "f54a07c3",
+  "de": "pie.js",
+  "texto": "Acesa hai {0}"
+ },
+ {
+  "id": "8b89958d",
+  "de": "pie.js",
+  "texto": "Temperatura do chip. Flash: espazo para o programa e as fotos. Mínimo de RAM libre desde que se acendeu: {0} KB"
+ },
+ {
+  "id": "cdd678af",
+  "de": "trenes.json",
+  "texto": "Diésel 2100 / 321 «ALCO» de Renfe, foco dobre"
+ },
+ {
+  "id": "6f0cf56f",
+  "de": "trenes.json",
+  "texto": "MFTrain"
+ },
+ {
+  "id": "0e0bbe67",
+  "de": "trenes.json",
+  "texto": "N13233DS"
+ },
+ {
+  "id": "35e356eb",
+  "de": "trenes.json",
+  "texto": "Doehler & Haass SD18A con son (CV 7 = 112)"
+ },
+ {
+  "id": "54595d48",
+  "de": "trenes.json",
+  "texto": "A táboa do PDF é doutra versión do proxecto de son: os valores correctos son os lidos na máquina. O 19-12-2026 pasouse do enderezo 1 ao 10 e a velocidade máxima (CV 5) baixouse de 100 a 90; o volume total viña en 112 e F19 e F20 cámbiano. O demais está como veu. O 22-12-2026 igualouse coas demais tomando como referencia a bucina: volume total en 185 (primeiro en 114, co micrófono peor orientado). Ese día baixouse tamén o volume do motor (CV 331) de 235 a 132, para que soe coma o da 2150. Despois deixouse ao 25 %: 93."
+ },
+ {
+  "id": "ceaed797",
+  "de": "trenes.json",
+  "texto": "Motor"
+ },
+ {
+  "id": "a0ded54b",
+  "de": "trenes.json",
+  "texto": "Arranque e son do motor"
+ },
+ {
+  "id": "c5e12a94",
+  "de": "trenes.json",
+  "texto": "Bucina longa"
+ },
+ {
+  "id": "aa6c9e6a",
+  "de": "trenes.json",
+  "texto": "Bucina curta"
+ },
+ {
+  "id": "756ecf10",
+  "de": "trenes.json",
+  "texto": "Luces e marcha de manobras"
+ },
+ {
+  "id": "d5d6c1b4",
+  "de": "trenes.json",
+  "texto": "Dálles máis intensidade ás luces"
+ },
+ {
+  "id": "d7ea3b71",
+  "de": "trenes.json",
+  "texto": "Máis esforzo"
+ },
+ {
+  "id": "a9a6be86",
+  "de": "trenes.json",
+  "texto": "Demanda de esforzo de tracción"
+ },
+ {
+  "id": "8e7d1104",
+  "de": "trenes.json",
+  "texto": "Marcha por inercia"
+ },
+ {
+  "id": "56e764d5",
+  "de": "trenes.json",
+  "texto": "Pecha o regulador: segue rodando co motor ao ralentí"
+ },
+ {
+  "id": "5f16a996",
+  "de": "trenes.json",
+  "texto": "Chifre"
+ },
+ {
+  "id": "25e4dc37",
+  "de": "trenes.json",
+  "texto": "Xefe de estación"
+ },
+ {
+  "id": "08ec52e6",
+  "de": "trenes.json",
+  "texto": "Freo dinámico"
+ },
+ {
+  "id": "420f3727",
+  "de": "trenes.json",
+  "texto": "Freo"
+ },
+ {
+  "id": "31d104fa",
+  "de": "trenes.json",
+  "texto": "Tecla de freo"
+ },
+ {
+  "id": "24db7682",
+  "de": "trenes.json",
+  "texto": "Enganche"
+ },
+ {
+  "id": "b0a1c33c",
+  "de": "trenes.json",
+  "texto": "Brida de enganche. Tamén activa a marcha de manobras (CV 44 = 128)"
+ },
+ {
+  "id": "844f6be7",
+  "de": "trenes.json",
+  "texto": "Areeiro"
+ },
+ {
+  "id": "264ef98c",
+  "de": "trenes.json",
+  "texto": "Ventilador"
+ },
+ {
+  "id": "e0137102",
+  "de": "trenes.json",
+  "texto": "Válvula dos freos"
+ },
+ {
+  "id": "92cca127",
+  "de": "trenes.json",
+  "texto": "Prelubricación"
+ },
+ {
+  "id": "44f2d407",
+  "de": "trenes.json",
+  "texto": "Compresor"
+ },
+ {
+  "id": "9ab1d9ff",
+  "de": "trenes.json",
+  "texto": "Locución 1"
+ },
+ {
+  "id": "14ab3ede",
+  "de": "trenes.json",
+  "texto": "Locución 2"
+ },
+ {
+  "id": "534686d3",
+  "de": "trenes.json",
+  "texto": "Volume −"
+ },
+ {
+  "id": "d0b2542b",
+  "de": "trenes.json",
+  "texto": "Volume +"
+ },
+ {
+  "id": "3df959e6",
+  "de": "trenes.json",
+  "texto": "Sen renxido"
+ },
+ {
+  "id": "f1152fbb",
+  "de": "trenes.json",
+  "texto": "Quita o renxido dos freos"
+ },
+ {
+  "id": "79136b6c",
+  "de": "trenes.json",
+  "texto": "Renxido"
+ },
+ {
+  "id": "e5d9950b",
+  "de": "trenes.json",
+  "texto": "Renxido dos freos"
+ },
+ {
+  "id": "0d1e83d7",
+  "de": "trenes.json",
+  "texto": "Bucina curta 2"
+ },
+ {
+  "id": "dc7369d7",
+  "de": "trenes.json",
+  "texto": "Tensión de arranque"
+ },
+ {
+  "id": "aed7537d",
+  "de": "trenes.json",
+  "texto": "Aceleración"
+ },
+ {
+  "id": "b62a992a",
+  "de": "trenes.json",
+  "texto": "Desaceleración"
+ },
+ {
+  "id": "451ad2ba",
+  "de": "trenes.json",
+  "texto": "Velocidade máxima"
+ },
+ {
+  "id": "f13940e5",
+  "de": "trenes.json",
+  "texto": "Versión do descodificador"
+ },
+ {
+  "id": "b1b4c3f8",
+  "de": "trenes.json",
+  "texto": "Fabricante (97 = Doehler & Haass)"
+ },
+ {
+  "id": "576277a3",
+  "de": "trenes.json",
+  "texto": "Frecuencia do motor"
+ },
+ {
+  "id": "beac235d",
+  "de": "trenes.json",
+  "texto": "Enderezo longo (alto)"
+ },
+ {
+  "id": "ca4a90b4",
+  "de": "trenes.json",
+  "texto": "Enderezo longo (baixo)"
+ },
+ {
+  "id": "17d2ba93",
+  "de": "trenes.json",
+  "texto": "Tracción múltiple"
+ },
+ {
+  "id": "806f281f",
+  "de": "trenes.json",
+  "texto": "Configuración"
+ },
+ {
+  "id": "b1fe9502",
+  "de": "trenes.json",
+  "texto": "Saídas de F0 adiante"
+ },
+ {
+  "id": "9f78918d",
+  "de": "trenes.json",
+  "texto": "Saídas de F0 atrás"
+ },
+ {
+  "id": "e821b8d6",
+  "de": "trenes.json",
+  "texto": "Saídas de F4"
+ },
+ {
+  "id": "441d8f22",
+  "de": "trenes.json",
+  "texto": "Saídas de F7"
+ },
+ {
+  "id": "89688493",
+  "de": "trenes.json",
+  "texto": "Saídas de F10"
+ },
+ {
+  "id": "5c5841fc",
+  "de": "trenes.json",
+  "texto": "Saídas de F12"
+ },
+ {
+  "id": "aa21c263",
+  "de": "trenes.json",
+  "texto": "Curva de velocidade"
+ },
+ {
+  "id": "00567743",
+  "de": "trenes.json",
+  "texto": "Brillo normal das luces"
+ },
+ {
+  "id": "81a766d2",
+  "de": "trenes.json",
+  "texto": "Brillo alternativo das luces"
+ },
+ {
+  "id": "272662b9",
+  "de": "trenes.json",
+  "texto": "Motor: proporcional"
+ },
+ {
+  "id": "1116fb9d",
+  "de": "trenes.json",
+  "texto": "Motor: integral"
+ },
+ {
+  "id": "2b9d85e1",
+  "de": "trenes.json",
+  "texto": "Motor: período de medida"
+ },
+ {
+  "id": "8f1bec8e",
+  "de": "trenes.json",
+  "texto": "Motor: largura de impulso"
+ },
+ {
+  "id": "3a32fb2a",
+  "de": "trenes.json",
+  "texto": "Velocidade de manobras"
+ },
+ {
+  "id": "a8cc7f4c",
+  "de": "trenes.json",
+  "texto": "F do son do motor"
+ },
+ {
+  "id": "b97058b7",
+  "de": "trenes.json",
+  "texto": "F do renxido dos freos"
+ },
+ {
+  "id": "ae818a83",
+  "de": "trenes.json",
+  "texto": "F da bucina longa"
+ },
+ {
+  "id": "14be1670",
+  "de": "trenes.json",
+  "texto": "F da válvula dos freos"
+ },
+ {
+  "id": "89637e72",
+  "de": "trenes.json",
+  "texto": "F do chifre"
+ },
+ {
+  "id": "94ec70e2",
+  "de": "trenes.json",
+  "texto": "F da bucina curta 2"
+ },
+ {
+  "id": "1959daa2",
+  "de": "trenes.json",
+  "texto": "F do ventilador"
+ },
+ {
+  "id": "bda906e0",
+  "de": "trenes.json",
+  "texto": "F do enganche"
+ },
+ {
+  "id": "8110c49e",
+  "de": "trenes.json",
+  "texto": "F da prelubricación"
+ },
+ {
+  "id": "3db4f107",
+  "de": "trenes.json",
+  "texto": "F do compresor"
+ },
+ {
+  "id": "644ec11f",
+  "de": "trenes.json",
+  "texto": "F do areeiro"
+ },
+ {
+  "id": "eed6f4a3",
+  "de": "trenes.json",
+  "texto": "F do freo dinámico"
+ },
+ {
+  "id": "7c636335",
+  "de": "trenes.json",
+  "texto": "F da bucina curta"
+ },
+ {
+  "id": "525a2657",
+  "de": "trenes.json",
+  "texto": "F da secuencia 14"
+ },
+ {
+  "id": "94b13693",
+  "de": "trenes.json",
+  "texto": "F da locución 1"
+ },
+ {
+  "id": "b55d0701",
+  "de": "trenes.json",
+  "texto": "F da locución 2"
+ },
+ {
+  "id": "3ca720c8",
+  "de": "trenes.json",
+  "texto": "Volume do motor"
+ },
+ {
+  "id": "7548b6d1",
+  "de": "trenes.json",
+  "texto": "Volume do renxido"
+ },
+ {
+  "id": "0535183f",
+  "de": "trenes.json",
+  "texto": "Volume da bucina longa"
+ },
+ {
+  "id": "66d86740",
+  "de": "trenes.json",
+  "texto": "Volume da válvula dos freos"
+ },
+ {
+  "id": "539efb78",
+  "de": "trenes.json",
+  "texto": "Volume do asubío"
+ },
+ {
+  "id": "2d35dafd",
+  "de": "trenes.json",
+  "texto": "Volume da bucina curta 2"
+ },
+ {
+  "id": "b63e65f7",
+  "de": "trenes.json",
+  "texto": "Volume do ventilador"
+ },
+ {
+  "id": "e797afd2",
+  "de": "trenes.json",
+  "texto": "Volume do enganche"
+ },
+ {
+  "id": "d5869b25",
+  "de": "trenes.json",
+  "texto": "Volume da prelubricación"
+ },
+ {
+  "id": "5749e840",
+  "de": "trenes.json",
+  "texto": "Volume do compresor"
+ },
+ {
+  "id": "734a8cbf",
+  "de": "trenes.json",
+  "texto": "Volume do areeiro"
+ },
+ {
+  "id": "7752ebfe",
+  "de": "trenes.json",
+  "texto": "Volume do freo dinámico"
+ },
+ {
+  "id": "a519b662",
+  "de": "trenes.json",
+  "texto": "Volume da bucina curta"
+ },
+ {
+  "id": "fade56ee",
+  "de": "trenes.json",
+  "texto": "Volume da locución 1"
+ },
+ {
+  "id": "edad16bd",
+  "de": "trenes.json",
+  "texto": "Volume da locución 2"
+ },
+ {
+  "id": "b209a686",
+  "de": "trenes.json",
+  "texto": "Renxido: velocidade mínima"
+ },
+ {
+  "id": "92aa27ed",
+  "de": "trenes.json",
+  "texto": "Renxido: velocidade inicial"
+ },
+ {
+  "id": "f6d68761",
+  "de": "trenes.json",
+  "texto": "Renxido: final"
+ },
+ {
+  "id": "0ae8fe87",
+  "de": "trenes.json",
+  "texto": "Renxido: atraso"
+ },
+ {
+  "id": "c02a53ae",
+  "de": "trenes.json",
+  "texto": "Renxido: pasos mínimos"
+ },
+ {
+  "id": "0f7055d0",
+  "de": "trenes.json",
+  "texto": "F de baixar o volume"
+ },
+ {
+  "id": "0d9be306",
+  "de": "trenes.json",
+  "texto": "F de subir o volume"
+ },
+ {
+  "id": "7714f6ef",
+  "de": "trenes.json",
+  "texto": "F de quitar o renxido"
+ },
+ {
+  "id": "7a22e8e9",
+  "de": "trenes.json",
+  "texto": "F de marcha por inercia"
+ },
+ {
+  "id": "056a3fb2",
+  "de": "trenes.json",
+  "texto": "F de máis esforzo"
+ },
+ {
+  "id": "f6886eb3",
+  "de": "trenes.json",
+  "texto": "F do freo"
+ },
+ {
+  "id": "dfebb678",
+  "de": "trenes.json",
+  "texto": "Diésel 321-050-7 «ALCO» de Alsa, exclusiva do Club MFTrain"
+ },
+ {
+  "id": "17892dbd",
+  "de": "trenes.json",
+  "texto": "Doehler & Haass con son (CV 7 = 112, coma a 321)"
+ },
+ {
+  "id": "76ee4a8c",
+  "de": "trenes.json",
+  "texto": "De fábrica é analóxica: o descodificador con son puxéronllo despois. Leva a mesma configuración ca a 321. O 19-12-2026 pasouse do enderezo 3 ao 11, a velocidade máxima (CV 5) de 100 a 90, coma na 321, e o volume total, que viña en 224, a 128. F19 e F20 cámbiano. O demais está como veu. Mide 115,8 mm entre topes. O 22-12-2026 igualouse coas demais tomando como referencia a bucina: volume total en 128. Despois deixouse ao 25 %: 64."
+ },
+ {
+  "id": "78d0188f",
+  "de": "trenes.json",
+  "texto": "Eléctrica Vectron 193 736-6 de SETG, decoración «Marco Polo»"
+ },
+ {
+  "id": "100cafff",
+  "de": "trenes.json",
+  "texto": "Fleischmann"
+ },
+ {
+  "id": "a776971d",
+  "de": "trenes.json",
+  "texto": "Zimo MS580N18 con son, Next18 (versión 4.230)"
+ },
+ {
+  "id": "1c6affa8",
+  "de": "trenes.json",
+  "texto": "Todo está como de fábrica agás o enderezo (viña no 2 e o 19-12-2026 pasouse ao 12) e o volume total, que viña en 35 (de fábrica, 85) e se cambia con F21 e F22. Non responde á lectura de CV en marcha (RailCom), así que o volume se actualiza coa icona que hai ao seu carón, en Mandos. Mide 119 mm entre topes. O 22-12-2026 igualouse coas demais tomando como referencia a bucina: volume total en 74. Despois deixouse ao 25 %: 37."
+ },
+ {
+  "id": "7934ccf2",
+  "de": "trenes.json",
+  "texto": "Son de marcha"
+ },
+ {
+  "id": "24ef4352",
+  "de": "trenes.json",
+  "texto": "Bucina aguda"
+ },
+ {
+  "id": "d8c78724",
+  "de": "trenes.json",
+  "texto": "Bucina grave"
+ },
+ {
+  "id": "77e65bcd",
+  "de": "trenes.json",
+  "texto": "Luces longas"
+ },
+ {
+  "id": "d977e1cc",
+  "de": "trenes.json",
+  "texto": "Enganchar e desenganchar (son)"
+ },
+ {
+  "id": "6baff9b4",
+  "de": "trenes.json",
+  "texto": "Sen inercia"
+ },
+ {
+  "id": "25e40a44",
+  "de": "trenes.json",
+  "texto": "Acendida: arranca e frea sen inercia. Apagada: usa os CV 3 e 4"
+ },
+ {
+  "id": "3afc62b7",
+  "de": "trenes.json",
+  "texto": "Cola branca"
+ },
+ {
+  "id": "1826f615",
+  "de": "trenes.json",
+  "texto": "Cambia as dúas luces vermellas de cola por unha branca (abaixo á dereita)"
+ },
+ {
+  "id": "1f0d59d7",
+  "de": "trenes.json",
+  "texto": "Manobras"
+ },
+ {
+  "id": "57c6438a",
+  "de": "trenes.json",
+  "texto": "Vai a media velocidade"
+ },
+ {
+  "id": "721e674b",
+  "de": "trenes.json",
+  "texto": "Silencio"
+ },
+ {
+  "id": "e4571380",
+  "de": "trenes.json",
+  "texto": "Luces cabina 2"
+ },
+ {
+  "id": "00a238e8",
+  "de": "trenes.json",
+  "texto": "Faros do lado da cabina 2"
+ },
+ {
+  "id": "b35c1f42",
+  "de": "trenes.json",
+  "texto": "Luces cabina 1"
+ },
+ {
+  "id": "0b5cbe48",
+  "de": "trenes.json",
+  "texto": "Faros do lado da cabina 1"
+ },
+ {
+  "id": "fa654f92",
+  "de": "trenes.json",
+  "texto": "Grave e curta"
+ },
+ {
+  "id": "a6a08696",
+  "de": "trenes.json",
+  "texto": "Pasa un mercadorías"
+ },
+ {
+  "id": "bb46c6f5",
+  "de": "trenes.json",
+  "texto": "Son dun tren de mercadorías ao pasar"
+ },
+ {
+  "id": "17e03e1c",
+  "de": "trenes.json",
+  "texto": "Porta da cabina"
+ },
+ {
+  "id": "158623b5",
+  "de": "trenes.json",
+  "texto": "Abrir e pechar"
+ },
+ {
+  "id": "dd85a671",
+  "de": "trenes.json",
+  "texto": "Aviso de avaría"
+ },
+ {
+  "id": "c9976381",
+  "de": "trenes.json",
+  "texto": "Locución de cabina, en alemán"
+ },
+ {
+  "id": "db9c279f",
+  "de": "trenes.json",
+  "texto": "Aviso de control"
+ },
+ {
+  "id": "8c5cbcbd",
+  "de": "trenes.json",
+  "texto": "Locución de cabina sobre o control do tren, en alemán"
+ },
+ {
+  "id": "d7895e4a",
+  "de": "trenes.json",
+  "texto": "Bucina Sifa"
+ },
+ {
+  "id": "70ed1739",
+  "de": "trenes.json",
+  "texto": "Aviso do sistema alemán de home morto"
+ },
+ {
+  "id": "a3cb3ca4",
+  "de": "trenes.json",
+  "texto": "Freo brusco"
+ },
+ {
+  "id": "3996e4da",
+  "de": "trenes.json",
+  "texto": "Freada de emerxencia con avisos"
+ },
+ {
+  "id": "33caaf38",
+  "de": "trenes.json",
+  "texto": "Velocidade máxima (de 255)"
+ },
+ {
+  "id": "a28d661b",
+  "de": "trenes.json",
+  "texto": "Velocidade media"
+ },
+ {
+  "id": "040b6b74",
+  "de": "trenes.json",
+  "texto": "Fabricante (145 = Zimo)"
+ },
+ {
+  "id": "fc2d1401",
+  "de": "trenes.json",
+  "texto": "Funcións en analóxico F1–F8"
+ },
+ {
+  "id": "4a2ccdec",
+  "de": "trenes.json",
+  "texto": "Funcións en analóxico F0 e F9–F12"
+ },
+ {
+  "id": "56d89848",
+  "de": "trenes.json",
+  "texto": "Atenuación das luces"
+ },
+ {
+  "id": "cb437e99",
+  "de": "trenes.json",
+  "texto": "Subversión do descodificador"
+ },
+ {
+  "id": "e5f5872c",
+  "de": "trenes.json",
+  "texto": "Limiar do renxido dos freos"
+ },
+ {
+  "id": "60aa1599",
+  "de": "trenes.json",
+  "texto": "Diésel 340-020-3 de Renfe, matrícula 4020"
+ },
+ {
+  "id": "0dff7243",
+  "de": "trenes.json",
+  "texto": "IV-V"
+ },
+ {
+  "id": "bd92b556",
+  "de": "trenes.json",
+  "texto": "Zimo MX648 con son, NEM 651 (versión 40.22)"
+ },
+ {
+  "id": "d7b94874",
+  "de": "trenes.json",
+  "texto": "Os CV da folla de Fleischmann teñen os valores de fábrica, agás o enderezo (veu co 4 e o 19-12-2026 pasouse ao 13) e o volume total, que veu en 65 (de fábrica, 52) e se cambia con F20 e F21. 65 é o seu máximo: F20 non pasa de aí (CV 395) e, segundo Zimo, por riba dese valor o son satúrase e pode danar o altofalante. O descodificador xa limita a velocidade (CV 5 = 160 de 255). Mide 115 mm entre topes. O 22-12-2026 igualouse coas demais tomando como referencia a bucina: volume total en 40. Despois deixouse ao 25 %: 20."
+ },
+ {
+  "id": "435161eb",
+  "de": "trenes.json",
+  "texto": "Chifre do xefe de tren"
+ },
+ {
+  "id": "7a46f1a7",
+  "de": "trenes.json",
+  "texto": "Marcha de manobras"
+ },
+ {
+  "id": "dfec7cb9",
+  "de": "trenes.json",
+  "texto": "Só motor 2"
+ },
+ {
+  "id": "e60949b3",
+  "de": "trenes.json",
+  "texto": "Só con F1 acendida e a máquina parada"
+ },
+ {
+  "id": "e7e9af43",
+  "de": "trenes.json",
+  "texto": "Media velocidade"
+ },
+ {
+  "id": "737226e8",
+  "de": "trenes.json",
+  "texto": "Marcha en baleiro"
+ },
+ {
+  "id": "97e0abae",
+  "de": "trenes.json",
+  "texto": "Só con F1 acendida e en marcha"
+ },
+ {
+  "id": "22ba3029",
+  "de": "trenes.json",
+  "texto": "Renxido en curva"
+ },
+ {
+  "id": "6d5e879d",
+  "de": "trenes.json",
+  "texto": "Aviso de plataforma"
+ },
+ {
+  "id": "efbb596f",
+  "de": "trenes.json",
+  "texto": "En español"
+ },
+ {
+  "id": "dad73864",
+  "de": "trenes.json",
+  "texto": "Aviso por megafonía"
+ },
+ {
+  "id": "f67a6f98",
+  "de": "trenes.json",
+  "texto": "Porta"
+ },
+ {
+  "id": "ecc7fadb",
+  "de": "trenes.json",
+  "texto": "Diésel auxiliar"
+ },
+ {
+  "id": "dcfa8550",
+  "de": "trenes.json",
+  "texto": "Válvula"
+ },
+ {
+  "id": "597adb41",
+  "de": "trenes.json",
+  "texto": "Tensión de referencia do motor"
+ },
+ {
+  "id": "71224186",
+  "de": "trenes.json",
+  "texto": "Límite da tecla de subir o volume"
+ },
+ {
+  "id": "97409e28",
+  "de": "trenes.json",
+  "texto": "Eléctrica BR 140 037-3 de DB AG, do conxunto de iniciación con z21 start e tres tolvas"
+ },
+ {
+  "id": "a5df312d",
+  "de": "trenes.json",
+  "texto": "V-VI"
+ },
+ {
+  "id": "69eeb6b2",
+  "de": "trenes.json",
+  "texto": "Zimo MX617 sen son, NEM 651 (versión 40.20)"
+ },
+ {
+  "id": "dd6f28c9",
+  "de": "trenes.json",
+  "texto": "Non ten son. O 19-12-2026 pasouse do enderezo 3 ao 20. Veu coa velocidade limitada (CV 5 = 60; de fábrica, 220) e con máis inercia. O 20-12-2026 probáronse os valores de fábrica e corría demasiado: deixouse como viña."
+ },
+ {
+  "id": "e0ba19d9",
+  "de": "trenes.json",
+  "texto": "Quita a aceleración e a freada suaves"
+ },
+ {
+  "id": "8e236542",
+  "de": "trenes.json",
+  "texto": "Opcións de manobras"
+ },
+ {
+  "id": "02ef4bf9",
+  "de": "trenes.json",
+  "texto": "Tecla de media velocidade"
+ },
+ {
+  "id": "7db9ea06",
+  "de": "trenes.json",
+  "texto": "Tecla para quitar a inercia"
+ },
+ {
+  "id": "5b0c8903",
+  "de": "trenes.json",
+  "texto": "Modelo do descodificador (177 = MX617)"
+ },
+ {
+  "id": "cb55085b",
+  "de": "ajustes.cpp",
+  "texto": "Agardábase un texto."
+ },
+ {
+  "id": "ee08c4cb",
+  "de": "ajustes.cpp",
+  "texto": "O texto contén caracteres non válidos."
+ },
+ {
+  "id": "2ec3dd6a",
+  "de": "ajustes.cpp",
+  "texto": "Non hai memoria suficiente."
+ },
+ {
+  "id": "128b48f8",
+  "de": "ajustes.cpp",
+  "texto": "Agardábase un obxecto JSON."
+ },
+ {
+  "id": "47f8ea70",
+  "de": "ajustes.cpp",
+  "texto": "O nome debe ter entre 1 e 24 caracteres e non pode comezar nin rematar cun guión."
+ },
+ {
+  "id": "19ff8860",
+  "de": "ajustes.cpp",
+  "texto": "Usa só letras minúsculas, números e guións."
+ },
+ {
+  "id": "847b91ea",
+  "de": "ajustes.cpp",
+  "texto": "O nome da rede WiFi debe ocupar entre 1 e 32 bytes."
+ },
+ {
+  "id": "6431bfd6",
+  "de": "ajustes.cpp",
+  "texto": "A clave WiFi debe estar baleira ou ter entre 8 e 63 bytes."
+ },
+ {
+  "id": "e8bf6296",
+  "de": "ajustes.cpp",
+  "texto": "A clave web debe estar baleira ou ter entre 8 e 64 bytes."
+ },
+ {
+  "id": "b5e405df",
+  "de": "ajustes.cpp",
+  "texto": "O enderezo IPv4 da placa non é válido."
+ },
+ {
+  "id": "477c54a5",
+  "de": "ajustes.cpp",
+  "texto": "A máscara de rede non é válida."
+ },
+ {
+  "id": "78e3d093",
+  "de": "ajustes.cpp",
+  "texto": "A máscara debe ser continua e permitir polo menos dous equipos."
+ },
+ {
+  "id": "759abad3",
+  "de": "ajustes.cpp",
+  "texto": "O enderezo IPv4 da Z21 non é válido."
+ },
+ {
+  "id": "3ed69986",
+  "de": "ajustes.cpp",
+  "texto": "A placa non pode usar o enderezo de rede nin o de difusión."
+ },
+ {
+  "id": "f0730ad6",
+  "de": "ajustes.cpp",
+  "texto": "A Z21 debe estar na mesma subrede que o cable."
+ },
+ {
+  "id": "b1b6c959",
+  "de": "ajustes.cpp",
+  "texto": "A Z21 non pode usar o enderezo de rede nin o de difusión."
+ },
+ {
+  "id": "d2c2dd79",
+  "de": "ajustes.cpp",
+  "texto": "A Z21 e a placa deben ter enderezos diferentes."
+ },
+ {
+  "id": "bb1bc05a",
+  "de": "ajustes.cpp",
+  "texto": "A configuración debe ser un obxecto JSON."
+ },
+ {
+  "id": "f63bf2df",
+  "de": "ajustes.cpp",
+  "texto": "Indica verdadeiro ou falso."
+ },
+ {
+  "id": "96d50d49",
+  "de": "ajustes.cpp",
+  "texto": "Pódense gardar de 1 a 4 centrais."
+ },
+ {
+  "id": "9a7b18c1",
+  "de": "ajustes.cpp",
+  "texto": "O nome da central debe ocupar entre 1 e 40 bytes."
+ },
+ {
+  "id": "6fb60f72",
+  "de": "ajustes.cpp",
+  "texto": "A clave de administración debe ter entre 8 e 64 bytes."
+ },
+ {
+  "id": "418ad573",
+  "de": "central.cpp",
+  "texto": "Z21 XL"
+ },
+ {
+  "id": "6ecfc3ff",
+  "de": "main.cpp",
+  "texto": "Hai algo en marcha."
+ },
+ {
+  "id": "8442b146",
+  "de": "programa.cpp",
+  "texto": "A páxina e actualizacion.py buscan a ficha no 288"
+ },
+ {
+  "id": "8aa6f04a",
+  "de": "programa.cpp",
+  "texto": "O ficheiro non chegou ben. Volve intentalo."
+ },
+ {
+  "id": "7e8b9eaf",
+  "de": "programa.cpp",
+  "texto": "Ese ficheiro non é un programa de Tren para esta placa."
+ },
+ {
+  "id": "95b8838c",
+  "de": "programa.cpp",
+  "texto": "O programa non cabe na placa."
+ },
+ {
+  "id": "0ec9bb17",
+  "de": "programa.cpp",
+  "texto": "O programa actual aínda está a proba. Agarda medio minuto e repite."
+ },
+ {
+  "id": "12e4fcdd",
+  "de": "programa.cpp",
+  "texto": "A placa non puido preparar a memoria."
+ },
+ {
+  "id": "a8958274",
+  "de": "programa.cpp",
+  "texto": "A actualización aínda non comezou."
+ },
+ {
+  "id": "f7852e70",
+  "de": "programa.cpp",
+  "texto": "A placa non puido escribir o programa."
+ },
+ {
+  "id": "5dcc31be",
+  "de": "programa.cpp",
+  "texto": "O ficheiro chegou incompleto. Volve intentalo."
+ },
+ {
+  "id": "6a77e958",
+  "de": "programa.cpp",
+  "texto": "O ficheiro está danado. A placa segue co programa de antes."
+ },
+ {
+  "id": "12d9507f",
+  "de": "red.cpp",
+  "texto": "Non se atopa a rede WiFi."
+ },
+ {
+  "id": "f253b109",
+  "de": "red.cpp",
+  "texto": "Non se puido autenticar na rede WiFi."
+ },
+ {
+  "id": "ee14398f",
+  "de": "red.cpp",
+  "texto": "Perdeuse o sinal WiFi."
+ },
+ {
+  "id": "cfd3e2e1",
+  "de": "red.cpp",
+  "texto": "Non se puido conectar ao punto de acceso."
+ },
+ {
+  "id": "a85d4b2f",
+  "de": "red.cpp",
+  "texto": "Perdeuse a conexión WiFi. Volverase intentar."
+ },
+ {
+  "id": "b479828b",
+  "de": "red.cpp",
+  "texto": "Non se puido iniciar a conexión WiFi."
+ },
+ {
+  "id": "3efce0e1",
+  "de": "registro.cpp",
+  "texto": "Vía en modo de programación"
+ },
+ {
+  "id": "c62c8245",
+  "de": "registro.cpp",
+  "texto": "Placa acesa"
+ },
+ {
+  "id": "29967e29",
+  "de": "registro.cpp",
+  "texto": "Placa reiniciada desde o programa"
+ },
+ {
+  "id": "62388270",
+  "de": "registro.cpp",
+  "texto": "Placa reiniciada por un fallo do programa"
+ },
+ {
+  "id": "a5784a89",
+  "de": "registro.cpp",
+  "texto": "Placa reiniciada: o programa quedara bloqueado"
+ },
+ {
+  "id": "cc45d842",
+  "de": "registro.cpp",
+  "texto": "Placa reiniciada por unha baixada de tensión"
+ },
+ {
+  "id": "d281ed37",
+  "de": "registro.cpp",
+  "texto": "A web quedou bloqueada"
+ },
+ {
+  "id": "274f2d26",
+  "de": "registro.cpp",
+  "texto": "WiFi conectada, sinal"
+ },
+ {
+  "id": "5edbd311",
+  "de": "registro.cpp",
+  "texto": "WiFi perdida"
+ },
+ {
+  "id": "cdd0559f",
+  "de": "registro.cpp",
+  "texto": "A Z21 responde"
+ },
+ {
+  "id": "c5fc1dec",
+  "de": "registro.cpp",
+  "texto": "A Z21 deixou de responder"
+ },
+ {
+  "id": "a545362a",
+  "de": "registro.cpp",
+  "texto": "Hora axustada polo navegador"
+ },
+ {
+  "id": "c4473a91",
+  "de": "servidor.cpp",
+  "texto": "Digest realm="
+ },
+ {
+  "id": "eeb20f35",
+  "de": "servidor.cpp",
+  "texto": "O corpo da petición supera os"
+ },
+ {
+  "id": "9ab0ecf3",
+  "de": "servidor.cpp",
+  "texto": "Non se admite esta codificación do corpo."
+ },
+ {
+  "id": "afd758cd",
+  "de": "servidor.cpp",
+  "texto": "A lonxitude do corpo non é válida."
+ },
+ {
+  "id": "c3a94a42",
+  "de": "servidor.cpp",
+  "texto": "Falta a cabeceira de seguridade X-Tren."
+ },
+ {
+  "id": "9d7d9e5c",
+  "de": "servidor.cpp",
+  "texto": "O corpo debe ser de tipo application/json."
+ },
+ {
+  "id": "74c66fe6",
+  "de": "servidor.cpp",
+  "texto": "O corpo da petición está incompleto."
+ },
+ {
+  "id": "5e88ee83",
+  "de": "servidor.cpp",
+  "texto": "A placa estase reiniciando."
+ },
+ {
+  "id": "91abbf7f",
+  "de": "servidor.cpp",
+  "texto": "Falta o corpo JSON."
+ },
+ {
+  "id": "9b4a0d5c",
+  "de": "servidor.cpp",
+  "texto": "O corpo debe ser un obxecto JSON válido."
+ },
+ {
+  "id": "5ce79fd3",
+  "de": "servidor.cpp",
+  "texto": "Esa foto non está."
+ },
+ {
+  "id": "125df09b",
+  "de": "servidor.cpp",
+  "texto": "Non se puideron gardar os axustes."
+ },
+ {
+  "id": "f4d1f18b",
+  "de": "servidor.cpp",
+  "texto": "A páxina non se identificou ben. Recárgaa."
+ },
+ {
+  "id": "dda11f47",
+  "de": "servidor.cpp",
+  "texto": "A vía está parada. Preme en Retomar."
+ },
+ {
+  "id": "5a419bae",
+  "de": "servidor.cpp",
+  "texto": "A central aínda non respondeu por esta locomotora."
+ },
+ {
+  "id": "64c4101a",
+  "de": "servidor.cpp",
+  "texto": "Chegou unha orde máis antiga ca a última."
+ },
+ {
+  "id": "7c7a0d35",
+  "de": "servidor.cpp",
+  "texto": "A orde non é válida."
+ },
+ {
+  "id": "15429d15",
+  "de": "servidor.cpp",
+  "texto": "Hai demasiadas locomotoras ou mandos á vez."
+ },
+ {
+  "id": "b27e0797",
+  "de": "servidor.cpp",
+  "texto": "Confirma que só hai unha locomotora na vía."
+ },
+ {
+  "id": "0ed1f46e",
+  "de": "servidor.cpp",
+  "texto": "A lista de CV non é válida."
+ },
+ {
+  "id": "77e3f742",
+  "de": "servidor.cpp",
+  "texto": "Xa se están lendo CV."
+ },
+ {
+  "id": "008ae659",
+  "de": "servidor.cpp",
+  "texto": "A vía ten que estar acendida e sen parada de emerxencia."
+ },
+ {
+  "id": "0c5a6db5",
+  "de": "servidor.cpp",
+  "texto": "A máquina ou o CV non son válidos."
+ },
+ {
+  "id": "b78de4bf",
+  "de": "servidor.cpp",
+  "texto": "Xa se está lendo un CV."
+ },
+ {
+  "id": "0e1fee4c",
+  "de": "servidor.cpp",
+  "texto": "A vía ten que estar acendida."
+ },
+ {
+  "id": "d32ead32",
+  "de": "servidor.cpp",
+  "texto": "A memoria de circuítos da placa non está dispoñible."
+ },
+ {
+  "id": "922ea95f",
+  "de": "servidor.cpp",
+  "texto": "Ese circuíto non está gardado na placa."
+ },
+ {
+  "id": "b6520527",
+  "de": "servidor.cpp",
+  "texto": "Xa hai 20 circuítos gardados: elimina algún."
+ },
+ {
+  "id": "40e44c8b",
+  "de": "servidor.cpp",
+  "texto": "Non se puido usar a memoria de circuítos."
+ },
+ {
+  "id": "619715bd",
+  "de": "servidor.cpp",
+  "texto": "O circuíto non é válido."
+ },
+ {
+  "id": "df182618",
+  "de": "servidor.cpp",
+  "texto": "O nome debe ter entre 1 e 80 letras."
+ },
+ {
+  "id": "ac982161",
+  "de": "servidor.cpp",
+  "texto": "Ao circuíto fáltanlle datos."
+ },
+ {
+  "id": "3fdafcc7",
+  "de": "servidor.cpp",
+  "texto": "Esa orde de desvíos non é válida."
+ },
+ {
+  "id": "ef594ece",
+  "de": "servidor.cpp",
+  "texto": "Agora non se poden mover os desvíos: hai unha demo, unha proba ou outras ordes en marcha."
+ },
+ {
+  "id": "5dcae6d3",
+  "de": "servidor.cpp",
+  "texto": "Hai trens en marcha."
+ },
+ {
+  "id": "3b27f3df",
+  "de": "servidor.cpp",
+  "texto": "A vía está sen corrente ou parada. Retoma a marcha en Mandos."
+ },
+ {
+  "id": "71666444",
+  "de": "servidor.cpp",
+  "texto": "O número vai do 1 ao 255."
+ },
+ {
+  "id": "01d8f400",
+  "de": "servidor.cpp",
+  "texto": "A placa está ocupada. Agarda a que remate o que está en marcha."
+ },
+ {
+  "id": "710e0800",
+  "de": "servidor.cpp",
+  "texto": "A vía ten que estar acendida e todos os trens parados."
+ },
+ {
+  "id": "fc70b667",
+  "de": "servidor.cpp",
+  "texto": "A placa está ocupada. Proba outra vez nuns segundos."
+ },
+ {
+  "id": "394b4ae5",
+  "de": "servidor.cpp",
+  "texto": "Os datos da demo non son válidos."
+ },
+ {
+  "id": "da15209f",
+  "de": "servidor.cpp",
+  "texto": "A lista de bucinas non é válida."
+ },
+ {
+  "id": "d21d77f9",
+  "de": "servidor.cpp",
+  "texto": "Escribe BORRAR para confirmar."
+ },
+ {
+  "id": "97f2f4e8",
+  "de": "servidor.cpp",
+  "texto": "Non se puideron borrar os axustes."
+ },
+ {
+  "id": "2233d47a",
+  "de": "servidor.cpp",
+  "texto": "Pon antes unha clave: sen ela, calquera podería cambiar o programa."
+ },
+ {
+  "id": "6ff0b4ff",
+  "de": "servidor.cpp",
+  "texto": "A petición non vén das páxinas da placa."
+ },
+ {
+  "id": "4c0b4f3a",
+  "de": "servidor.cpp",
+  "texto": "Para os trens e agarda a que remate o que está en marcha."
+ },
+ {
+  "id": "d8e12aef",
+  "de": "servidor.cpp",
+  "texto": "Non chegou nada."
+ },
+ {
+  "id": "9403d7d1",
+  "de": "servidor.cpp",
+  "texto": "Esa foto non está na microSD."
+ },
+ {
+  "id": "5b77dfb9",
+  "de": "servidor.cpp",
+  "texto": "Non se puido formatar a tarxeta. Sácaa, volve poñela e repite."
+ },
+ {
+  "id": "80d9c38b",
+  "de": "servidor.cpp",
+  "texto": "Non se atopou o recurso solicitado."
+ },
+ {
+  "id": "8f707ecd",
+  "de": "tarjeta.cpp",
+  "texto": "Ese nome de foto non vale."
+ },
+ {
+  "id": "2a4b0708",
+  "de": "tarjeta.cpp",
+  "texto": "A foto non pode pasar de 1 MB."
+ },
+ {
+  "id": "39e7ccc9",
+  "de": "tarjeta.cpp",
+  "texto": "Non se pode escribir na microSD. Sácaa, volve poñela e repite."
+ },
+ {
+  "id": "d4836256",
+  "de": "tarjeta.cpp",
+  "texto": "Aínda non se iniciou a carga da foto."
+ },
+ {
+  "id": "3d7d4507",
+  "de": "tarjeta.cpp",
+  "texto": "Ese ficheiro non é unha foto JPEG."
+ },
+ {
+  "id": "0a8ca917",
+  "de": "tarjeta.cpp",
+  "texto": "Non se puido gardar a foto. Está chea a microSD?"
+ },
+ {
+  "id": "b3620761",
+  "de": "tarjeta.cpp",
+  "texto": "A foto chegou incompleta. Volve intentalo."
+ },
+ {
+  "id": "6fb785c7",
+  "de": "tarjeta.cpp",
+  "texto": "Non se puido gardar a foto."
+ },
+ {
+  "id": "0d6ef163",
+  "de": "sueltos.json",
+  "texto": "WiFi conectada, sinal de {0} dBm"
+ },
+ {
+  "id": "de69be5c",
+  "de": "sueltos.json",
+  "texto": "A web quedou bloqueada durante {0} s"
+ },
+ {
+  "id": "f82eed30",
+  "de": "sueltos.json",
+  "texto": "{0}, versión {1}"
+ },
+ {
+  "id": "13875a8c",
+  "de": "sueltos.json",
+  "texto": "Bloqueo en {0}, PC {1}, programa {2}"
+ },
+ {
+  "id": "83792a4e",
+  "de": "sueltos.json",
+  "texto": "Segue: RAM {0} KB (mín. {1}), WiFi {2} dBm, placa {3} °C, máx. {4} A"
+ },
+ {
+  "id": "e1795e85",
+  "de": "sueltos.json",
+  "texto": "{0} e {1}"
+ },
+ {
+  "id": "87fdcc8c",
+  "de": "sueltos.json",
+  "texto": "sen datos: aínda non se moveu"
+ },
+ {
+  "id": "48831861",
+  "de": "sueltos.json",
+  "texto": "sen bucina"
+ },
+ {
+  "id": "3fe7505d",
+  "de": "sueltos.json",
+  "texto": "{0} distintos do PDF"
+ }
+]

@@ -46,6 +46,16 @@ extern const uint8_t letraTitulos[] asm("_binary_web_letra_titulos_woff2_start")
 extern const uint8_t letraTitulosFin[] asm("_binary_web_letra_titulos_woff2_end");
 extern const uint8_t letraTexto[] asm("_binary_web_letra_texto_woff2_start");
 extern const uint8_t letraTextoFin[] asm("_binary_web_letra_texto_woff2_end");
+extern const uint8_t teleHtml[] asm("_binary_web_gz_tele_html_gz_start");
+extern const uint8_t teleHtmlFin[] asm("_binary_web_gz_tele_html_gz_end");
+extern const uint8_t manifiesto[] asm("_binary_web_gz_tren_webmanifest_gz_start");
+extern const uint8_t manifiestoFin[] asm("_binary_web_gz_tren_webmanifest_gz_end");
+extern const uint8_t idiomaJs[] asm("_binary_web_gz_idioma_js_gz_start");
+extern const uint8_t idiomaJsFin[] asm("_binary_web_gz_idioma_js_gz_end");
+extern const uint8_t textosGl[] asm("_binary_web_gz_textos_gl_js_gz_start");
+extern const uint8_t textosGlFin[] asm("_binary_web_gz_textos_gl_js_gz_end");
+extern const uint8_t textosEn[] asm("_binary_web_gz_textos_en_js_gz_start");
+extern const uint8_t textosEnFin[] asm("_binary_web_gz_textos_en_js_gz_end");
 extern const uint8_t pieJs[] asm("_binary_web_gz_pie_js_gz_start");
 extern const uint8_t pieJsFin[] asm("_binary_web_gz_pie_js_gz_end");
 extern const uint8_t volumenJs[] asm("_binary_web_gz_volumen_js_gz_start");
@@ -1752,6 +1762,7 @@ void iniciar() {
     web.on("/trenes", HTTP_GET, trenesWeb);
     web.on("/tracks", HTTP_GET, tracksWeb);
     web.on("/demo", HTTP_GET, demoWeb);
+    web.on("/tele", HTTP_GET, [] { enviarComprimido("text/html; charset=utf-8", teleHtml, teleHtmlFin); });
     web.on("/api/demo", HTTP_GET, verDemo);
     web.on("/api/demo", HTTP_POST, empezarDemo);
     web.on("/api/demo/acabar", HTTP_POST, acabarDemo);
@@ -1774,6 +1785,10 @@ void iniciar() {
         cabecerasComunes();
         web.send_P(200, "image/png", reinterpret_cast<const char*>(iconoPng), iconoPngFin - iconoPng);
     });
+    web.on("/tren.webmanifest", HTTP_GET, [] { enviarComprimido("application/manifest+json", manifiesto, manifiestoFin); });
+    web.on("/idioma.js", HTTP_GET, [] { enviarGuion(idiomaJs, idiomaJsFin); });
+    web.on("/textos-gl.js", HTTP_GET, [] { enviarGuion(textosGl, textosGlFin); });
+    web.on("/textos-en.js", HTTP_GET, [] { enviarGuion(textosEn, textosEnFin); });
     web.on("/pie.js", HTTP_GET, [] { enviarGuion(pieJs, pieJsFin); });
     web.on("/volumen.js", HTTP_GET, [] { enviarGuion(volumenJs, volumenJsFin); });
     web.on("/programas.js", HTTP_GET, [] { enviarGuion(programasJs, programasJsFin); });

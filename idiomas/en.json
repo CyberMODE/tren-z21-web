@@ -1,0 +1,6357 @@
+[
+ {
+  "id": "e2e2a0ea",
+  "de": "mandos.html",
+  "texto": "Tren. Go to Throttles"
+ },
+ {
+  "id": "d6c077d2",
+  "de": "mandos.html",
+  "texto": "Voltage"
+ },
+ {
+  "id": "454e1c5e",
+  "de": "mandos.html",
+  "texto": "Current"
+ },
+ {
+  "id": "351ec3c0",
+  "de": "mandos.html",
+  "texto": "Pages"
+ },
+ {
+  "id": "b18b39fe",
+  "de": "mandos.html",
+  "texto": "Reorder"
+ },
+ {
+  "id": "4b0816bb",
+  "de": "mandos.html",
+  "texto": "Close"
+ },
+ {
+  "id": "c24f54b3",
+  "de": "mandos.html",
+  "texto": "For example, Talgo"
+ },
+ {
+  "id": "52085f37",
+  "de": "mandos.html",
+  "texto": "STOP. Emergency stop for all locomotives"
+ },
+ {
+  "id": "a301df0c",
+  "de": "mandos.html",
+  "texto": "Decrease speed"
+ },
+ {
+  "id": "6a9275ed",
+  "de": "mandos.html",
+  "texto": "Increase speed"
+ },
+ {
+  "id": "6b693949",
+  "de": "mandos.html",
+  "texto": "Direction of travel"
+ },
+ {
+  "id": "f9db5e8b",
+  "de": "mandos.html",
+  "texto": "Main functions"
+ },
+ {
+  "id": "8e0022f4",
+  "de": "mandos.html",
+  "texto": "More functions"
+ },
+ {
+  "id": "5b6bf4c7",
+  "de": "mandos.html",
+  "texto": "Throttles · Tren"
+ },
+ {
+  "id": "13e2ffa9",
+  "de": "mandos.html",
+  "texto": "Throttles"
+ },
+ {
+  "id": "63c138d3",
+  "de": "mandos.html",
+  "texto": "for the layout"
+ },
+ {
+  "id": "dc8abc3e",
+  "de": "mandos.html",
+  "texto": "Connecting…"
+ },
+ {
+  "id": "82eb87e2",
+  "de": "mandos.html",
+  "texto": "Roster"
+ },
+ {
+  "id": "3dd1a4d1",
+  "de": "mandos.html",
+  "texto": "Tracks"
+ },
+ {
+  "id": "e52c854d",
+  "de": "mandos.html",
+  "texto": "Demo"
+ },
+ {
+  "id": "9751f876",
+  "de": "mandos.html",
+  "texto": "Settings"
+ },
+ {
+  "id": "c2981fc1",
+  "de": "mandos.html",
+  "texto": "No connection to the board: moving trains stop automatically"
+ },
+ {
+  "id": "e266ee76",
+  "de": "mandos.html",
+  "texto": "You need to sign in again."
+ },
+ {
+  "id": "af97d7ef",
+  "de": "mandos.html",
+  "texto": "Reload the page"
+ },
+ {
+  "id": "41df4757",
+  "de": "mandos.html",
+  "texto": "Locomotives"
+ },
+ {
+  "id": "41261d09",
+  "de": "mandos.html",
+  "texto": "Add"
+ },
+ {
+  "id": "286f0064",
+  "de": "mandos.html",
+  "texto": "Add your first locomotive"
+ },
+ {
+  "id": "f5e039dc",
+  "de": "mandos.html",
+  "texto": "Enter its name and DCC address. New locomotives usually come with address"
+ },
+ {
+  "id": "33baaeb1",
+  "de": "mandos.html",
+  "texto": "Add locomotive"
+ },
+ {
+  "id": "c1a869dc",
+  "de": "mandos.html",
+  "texto": "Cut track power"
+ },
+ {
+  "id": "e68491e9",
+  "de": "mandos.html",
+  "texto": "Name"
+ },
+ {
+  "id": "04f478b2",
+  "de": "mandos.html",
+  "texto": "Address"
+ },
+ {
+  "id": "4061a410",
+  "de": "mandos.html",
+  "texto": "From 1 to 9999. The factory default is usually 3."
+ },
+ {
+  "id": "b2a227cf",
+  "de": "mandos.html",
+  "texto": "Maximum speed (%)"
+ },
+ {
+  "id": "4977679c",
+  "de": "mandos.html",
+  "texto": "From 10 to 100 %. The default is 40 %."
+ },
+ {
+  "id": "c111e0ab",
+  "de": "mandos.html",
+  "texto": "Cancel"
+ },
+ {
+  "id": "cb6b79e4",
+  "de": "mandos.html",
+  "texto": "Off the track"
+ },
+ {
+  "id": "523e4e0e",
+  "de": "mandos.html",
+  "texto": "Disables and collapses its card. Tap the card to reactivate it."
+ },
+ {
+  "id": "9f33b5ec",
+  "de": "mandos.html",
+  "texto": "Remove locomotive"
+ },
+ {
+  "id": "10a16242",
+  "de": "mandos.html",
+  "texto": "Reorder cards"
+ },
+ {
+  "id": "493a617a",
+  "de": "mandos.html",
+  "texto": "Locomotives off the track always appear last. The order is saved on this device."
+ },
+ {
+  "id": "5b9db7fe",
+  "de": "mandos.html",
+  "texto": "Done"
+ },
+ {
+  "id": "3eb70c0b",
+  "de": "mandos.html",
+  "texto": "Resume"
+ },
+ {
+  "id": "4f381804",
+  "de": "mandos.html",
+  "texto": "All locomotives stay stopped when you resume."
+ },
+ {
+  "id": "3259ad67",
+  "de": "mandos.html",
+  "texto": "STOP"
+ },
+ {
+  "id": "72acb3ba",
+  "de": "mandos.html",
+  "texto": "Addr."
+ },
+ {
+  "id": "2b5f2343",
+  "de": "mandos.html",
+  "texto": "Edit"
+ },
+ {
+  "id": "58cc48ab",
+  "de": "mandos.html",
+  "texto": "Maximum"
+ },
+ {
+  "id": "af45a0df",
+  "de": "mandos.html",
+  "texto": "Stop"
+ },
+ {
+  "id": "f75ff190",
+  "de": "mandos.html",
+  "texto": "Direction"
+ },
+ {
+  "id": "1fb62766",
+  "de": "mandos.html",
+  "texto": "◀ Reverse"
+ },
+ {
+  "id": "8df5df43",
+  "de": "mandos.html",
+  "texto": "Forward ▶"
+ },
+ {
+  "id": "1f49791d",
+  "de": "mandos.html",
+  "texto": "Functions"
+ },
+ {
+  "id": "44369e3a",
+  "de": "mandos.html",
+  "texto": "Measure speed"
+ },
+ {
+  "id": "1863e2ce",
+  "de": "mandos.html",
+  "texto": "Circuit length"
+ },
+ {
+  "id": "e283e1df",
+  "de": "mandos.html",
+  "texto": "cm"
+ },
+ {
+  "id": "33787671",
+  "de": "mandos.html",
+  "texto": "Lap"
+ },
+ {
+  "id": "d7b82b21",
+  "de": "mandos.html",
+  "texto": "Clear"
+ },
+ {
+  "id": "53e07a32",
+  "de": "mandos.html",
+  "texto": "use strict"
+ },
+ {
+  "id": "3d6e04dd",
+  "de": "mandos.html",
+  "texto": "Reload the page to sign in again."
+ },
+ {
+  "id": "a6b61cf8",
+  "de": "mandos.html",
+  "texto": "The board took too long to respond."
+ },
+ {
+  "id": "d26ec50f",
+  "de": "mandos.html",
+  "texto": "Could not connect to the board."
+ },
+ {
+  "id": "e3539db7",
+  "de": "mandos.html",
+  "texto": "Reload the page."
+ },
+ {
+  "id": "44145d5c",
+  "de": "mandos.html",
+  "texto": "The board sent an invalid response."
+ },
+ {
+  "id": "c3796eef",
+  "de": "mandos.html",
+  "texto": "The board rejected the request."
+ },
+ {
+  "id": "579cb61b",
+  "de": "mandos.html",
+  "texto": "Timed out"
+ },
+ {
+  "id": "ef75f409",
+  "de": "mandos.html",
+  "texto": "Couldn’t read the locomotives saved on this device."
+ },
+ {
+  "id": "136be4ad",
+  "de": "mandos.html",
+  "texto": "Couldn’t save your changes. They’ll only be available while you keep this page open."
+ },
+ {
+  "id": "f536dff3",
+  "de": "mandos.html",
+  "texto": "Speed of {0}"
+ },
+ {
+  "id": "2070b182",
+  "de": "mandos.html",
+  "texto": "Edit {0}"
+ },
+ {
+  "id": "a359579d",
+  "de": "mandos.html",
+  "texto": "{0} is off the track. Activate its card"
+ },
+ {
+  "id": "9bffd333",
+  "de": "mandos.html",
+  "texto": "Off the track. Tap to activate the card"
+ },
+ {
+  "id": "3968c166",
+  "de": "mandos.html",
+  "texto": "Stop {0}"
+ },
+ {
+  "id": "b6fd5a94",
+  "de": "mandos.html",
+  "texto": "Slow down {0}"
+ },
+ {
+  "id": "d2ae2adb",
+  "de": "mandos.html",
+  "texto": "Speed up {0}"
+ },
+ {
+  "id": "ae11220a",
+  "de": "mandos.html",
+  "texto": "Stop the locomotive before changing direction."
+ },
+ {
+  "id": "d8fd4447",
+  "de": "mandos.html",
+  "texto": "Waiting for it to stop."
+ },
+ {
+  "id": "671173f2",
+  "de": "mandos.html",
+  "texto": "Waiting for the locomotive’s status."
+ },
+ {
+  "id": "26a72857",
+  "de": "mandos.html",
+  "texto": "Waiting for confirmation from the command station."
+ },
+ {
+  "id": "feeec869",
+  "de": "mandos.html",
+  "texto": "Another throttle is controlling this locomotive. You can’t drive it from here."
+ },
+ {
+  "id": "6aa7f00a",
+  "de": "mandos.html",
+  "texto": "{0}The command station hasn’t confirmed the last change yet."
+ },
+ {
+  "id": "62895460",
+  "de": "mandos.html",
+  "texto": "Command station: {0} %"
+ },
+ {
+  "id": "614d798f",
+  "de": "mandos.html",
+  "texto": "You already have eight locomotives."
+ },
+ {
+  "id": "33b7e702",
+  "de": "mandos.html",
+  "texto": "Disconnected"
+ },
+ {
+  "id": "e162bfbc",
+  "de": "mandos.html",
+  "texto": "Sending STOP…"
+ },
+ {
+  "id": "f835d2b2",
+  "de": "mandos.html",
+  "texto": "Z21 not responding"
+ },
+ {
+  "id": "183f92cc",
+  "de": "mandos.html",
+  "texto": "Short circuit"
+ },
+ {
+  "id": "3604a51e",
+  "de": "mandos.html",
+  "texto": "Clear the short circuit before resuming."
+ },
+ {
+  "id": "fb5d4971",
+  "de": "mandos.html",
+  "texto": "No track power"
+ },
+ {
+  "id": "22b418bb",
+  "de": "mandos.html",
+  "texto": "Track in programming mode"
+ },
+ {
+  "id": "11f2cec6",
+  "de": "mandos.html",
+  "texto": "Finish programming to resume driving."
+ },
+ {
+  "id": "1db10967",
+  "de": "mandos.html",
+  "texto": "Track stopped"
+ },
+ {
+  "id": "a7a96b8c",
+  "de": "mandos.html",
+  "texto": "Track power on"
+ },
+ {
+  "id": "c6f97c6a",
+  "de": "mandos.html",
+  "texto": "Unknown status"
+ },
+ {
+  "id": "e68506d9",
+  "de": "mandos.html",
+  "texto": "Resuming…"
+ },
+ {
+  "id": "41df0163",
+  "de": "mandos.html",
+  "texto": "Switching off track power…"
+ },
+ {
+  "id": "f9a2a366",
+  "de": "mandos.html",
+  "texto": "Checking the track…"
+ },
+ {
+  "id": "18f0ff86",
+  "de": "mandos.html",
+  "texto": "{0} If it’s still moving, press STOP."
+ },
+ {
+  "id": "81b34269",
+  "de": "mandos.html",
+  "texto": "(previous)"
+ },
+ {
+  "id": "493db3b6",
+  "de": "mandos.html",
+  "texto": "Volume: {0}"
+ },
+ {
+  "id": "ec9cb74e",
+  "de": "mandos.html",
+  "texto": "maximum"
+ },
+ {
+  "id": "535722f0",
+  "de": "mandos.html",
+  "texto": "Read volume (CV {0} = {1} of {2}{3})"
+ },
+ {
+  "id": "2028946e",
+  "de": "mandos.html",
+  "texto": "; matched, {0}"
+ },
+ {
+  "id": "b564ba65",
+  "de": "mandos.html",
+  "texto": "(not yet read)"
+ },
+ {
+  "id": "4a76c92a",
+  "de": "mandos.html",
+  "texto": "Couldn’t read the value. Try again."
+ },
+ {
+  "id": "f085e2d4",
+  "de": "mandos.html",
+  "texto": "Can’t do that right now. Stop all trains and leave the track power on."
+ },
+ {
+  "id": "5fe7f056",
+  "de": "mandos.html",
+  "texto": "The Z21 isn’t responding."
+ },
+ {
+  "id": "b00cd451",
+  "de": "mandos.html",
+  "texto": "This loco isn’t on the track. Address {0} is responding."
+ },
+ {
+  "id": "a260dc90",
+  "de": "mandos.html",
+  "texto": "The loco isn’t responding. Check that it’s the only one on the track and is making good contact."
+ },
+ {
+  "id": "ee353695",
+  "de": "mandos.html",
+  "texto": "Yes, read"
+ },
+ {
+  "id": "86829db9",
+  "de": "mandos.html",
+  "texto": "This will cut track power for a few seconds. Is everything stopped and is this the only loco on the track?"
+ },
+ {
+  "id": "339921f1",
+  "de": "mandos.html",
+  "texto": "Reading… Track power will come back on automatically."
+ },
+ {
+  "id": "96013c60",
+  "de": "mandos.html",
+  "texto": "Unassigned"
+ },
+ {
+  "id": "97267fed",
+  "de": "mandos.html",
+  "texto": "Photo of {0}"
+ },
+ {
+  "id": "042ab031",
+  "de": "mandos.html",
+  "texto": "· Era {0}"
+ },
+ {
+  "id": "838a7396",
+  "de": "mandos.html",
+  "texto": "(min-width:700px)"
+ },
+ {
+  "id": "83c63b4c",
+  "de": "mandos.html",
+  "texto": "{0} km/h at scale speed"
+ },
+ {
+  "id": "10398f48",
+  "de": "mandos.html",
+  "texto": "{0} s per lap"
+ },
+ {
+  "id": "f5c278b8",
+  "de": "mandos.html",
+  "texto": "{0} cm/s ·"
+ },
+ {
+  "id": "378ce0b3",
+  "de": "mandos.html",
+  "texto": "of {0} s"
+ },
+ {
+  "id": "0e7499b9",
+  "de": "mandos.html",
+  "texto": "· last lap, {0} s"
+ },
+ {
+  "id": "f941b736",
+  "de": "mandos.html",
+  "texto": "Timing… Press again when it passes the same point."
+ },
+ {
+  "id": "1a6ccea5",
+  "de": "mandos.html",
+  "texto": "Press ‘Lap’ each time it passes the same point."
+ },
+ {
+  "id": "6f98375b",
+  "de": "mandos.html",
+  "texto": "Start the train to measure its speed."
+ },
+ {
+  "id": "1d405ee1",
+  "de": "mandos.html",
+  "texto": ". Enter the circuit length to see the speed in km/h."
+ },
+ {
+  "id": "b053a25d",
+  "de": "mandos.html",
+  "texto": "At {0} %: {1}"
+ },
+ {
+  "id": "7d4d070a",
+  "de": "mandos.html",
+  "texto": "Lap time for {0}"
+ },
+ {
+  "id": "8bdfb818",
+  "de": "mandos.html",
+  "texto": "loco-{0}"
+ },
+ {
+  "id": "effefff4",
+  "de": "mandos.html",
+  "texto": "sentido-{0}"
+ },
+ {
+  "id": "b61df39f",
+  "de": "mandos.html",
+  "texto": "Lights"
+ },
+ {
+  "id": "200769fc",
+  "de": "mandos.html",
+  "texto": "Lights, F0"
+ },
+ {
+  "id": "3a1da722",
+  "de": "mandos.html",
+  "texto": "Invalid state"
+ },
+ {
+  "id": "ba852922",
+  "de": "mandos.html",
+  "texto": "Sending emergency stop…"
+ },
+ {
+  "id": "bcf490d0",
+  "de": "mandos.html",
+  "texto": "Reload the page to sign in."
+ },
+ {
+  "id": "67030634",
+  "de": "mandos.html",
+  "texto": "STOP unconfirmed! Retrying every 300 ms.{0}"
+ },
+ {
+  "id": "b4cfe1f4",
+  "de": "mandos.html",
+  "texto": "Escape"
+ },
+ {
+  "id": "6d8c9b12",
+  "de": "mandos.html",
+  "texto": "Space"
+ },
+ {
+  "id": "a1c272f1",
+  "de": "mandos.html",
+  "texto": "Wait until the connection is restored to check that the loco has stopped."
+ },
+ {
+  "id": "c1d0439c",
+  "de": "mandos.html",
+  "texto": "Another throttle is controlling it."
+ },
+ {
+  "id": "33b4e5bf",
+  "de": "mandos.html",
+  "texto": "You can only remove it once the command station confirms it has stopped."
+ },
+ {
+  "id": "a5024fd3",
+  "de": "mandos.html",
+  "texto": "Edit locomotive"
+ },
+ {
+  "id": "a0b626d6",
+  "de": "mandos.html",
+  "texto": "Save"
+ },
+ {
+  "id": "2b6e0af9",
+  "de": "mandos.html",
+  "texto": "Address {0}"
+ },
+ {
+  "id": "b3fc97a5",
+  "de": "mandos.html",
+  "texto": "Move up"
+ },
+ {
+  "id": "aceb7a74",
+  "de": "mandos.html",
+  "texto": "Move down"
+ },
+ {
+  "id": "605af9b8",
+  "de": "mandos.html",
+  "texto": "Enter a name for the locomotive."
+ },
+ {
+  "id": "acdef3db",
+  "de": "mandos.html",
+  "texto": "Enter a whole number between 1 and 9999 for the address."
+ },
+ {
+  "id": "f062361e",
+  "de": "mandos.html",
+  "texto": "Choose a whole percentage between 10 and 100."
+ },
+ {
+  "id": "b80a2e60",
+  "de": "mandos.html",
+  "texto": "Stop the locomotive before reducing its maximum speed."
+ },
+ {
+  "id": "0b66a279",
+  "de": "mandos.html",
+  "texto": "You can have up to eight locomotives."
+ },
+ {
+  "id": "8d523c35",
+  "de": "mandos.html",
+  "texto": "You already have a locomotive with that address."
+ },
+ {
+  "id": "0bed3362",
+  "de": "trenes.html",
+  "texto": "Tren · Roster"
+ },
+ {
+  "id": "cdc99497",
+  "de": "trenes.html",
+  "texto": "Train roster"
+ },
+ {
+  "id": "6b416d9c",
+  "de": "trenes.html",
+  "texto": "Loading…"
+ },
+ {
+  "id": "f5700421",
+  "de": "trenes.html",
+  "texto": "Volume for each loco"
+ },
+ {
+  "id": "889c9a74",
+  "de": "trenes.html",
+  "texto": "At 50 %, all the horns sound equally loud, as measured with a microphone. The CV value varies from one loco to another because each decoder and speaker sounds different."
+ },
+ {
+  "id": "bf8c8526",
+  "de": "trenes.html",
+  "texto": "Loco"
+ },
+ {
+  "id": "4271eb8a",
+  "de": "trenes.html",
+  "texto": "Value"
+ },
+ {
+  "id": "0380cf85",
+  "de": "trenes.html",
+  "texto": "Matched"
+ },
+ {
+  "id": "4c58d8f9",
+  "de": "trenes.html",
+  "texto": "Not measured"
+ },
+ {
+  "id": "7a6e143e",
+  "de": "trenes.html",
+  "texto": "No sound"
+ },
+ {
+  "id": "f8ceaafa",
+  "de": "trenes.html",
+  "texto": "* Last saved value: the loco is off the track or isn't responding."
+ },
+ {
+  "id": "2e203131",
+  "de": "trenes.html",
+  "texto": "Volume test"
+ },
+ {
+  "id": "0de1f55f",
+  "de": "trenes.html",
+  "texto": "button {0}"
+ },
+ {
+  "id": "67e30a63",
+  "de": "trenes.html",
+  "texto": "video/*"
+ },
+ {
+  "id": "c9dff2f1",
+  "de": "trenes.html",
+  "texto": "audio/*,video/*"
+ },
+ {
+  "id": "906294cd",
+  "de": "trenes.html",
+  "texto": "Place the trains on the track, all stationary and the same distance from the phone, about 60 cm away."
+ },
+ {
+  "id": "d3e64e57",
+  "de": "trenes.html",
+  "texto": "Tap «Start», open the camera and record a video, keeping the phone still and staying quiet."
+ },
+ {
+  "id": "12869223",
+  "de": "trenes.html",
+  "texto": "You'll hear {0} horn blasts: one test blast and two from each train. Once they've finished, stop recording and tap «Use Video»."
+ },
+ {
+  "id": "99951b37",
+  "de": "trenes.html",
+  "texto": "Compare the horn volumes using your phone's microphone. The trains stay still and the video stays on this device."
+ },
+ {
+  "id": "8b1222fc",
+  "de": "trenes.html",
+  "texto": "Start"
+ },
+ {
+  "id": "a53c06c7",
+  "de": "trenes.html",
+  "texto": "The board couldn't start the test."
+ },
+ {
+  "id": "5fa67d94",
+  "de": "trenes.html",
+  "texto": "The board isn't responding."
+ },
+ {
+  "id": "78648828",
+  "de": "trenes.html",
+  "texto": "The first horn will sound in {0} s"
+ },
+ {
+  "id": "4fdf8fdc",
+  "de": "trenes.html",
+  "texto": "Sounding…"
+ },
+ {
+  "id": "75b12245",
+  "de": "trenes.html",
+  "texto": "All horns have sounded"
+ },
+ {
+  "id": "0f4fa3a5",
+  "de": "trenes.html",
+  "texto": "Open the camera and start recording before the first horn sounds."
+ },
+ {
+  "id": "92bf6453",
+  "de": "trenes.html",
+  "texto": "Record video"
+ },
+ {
+  "id": "073d63d2",
+  "de": "trenes.html",
+  "texto": "Choose file"
+ },
+ {
+  "id": "528cf275",
+  "de": "trenes.html",
+  "texto": "The test has stopped: something moved, STOP is active or the track has no power."
+ },
+ {
+  "id": "14ee3b95",
+  "de": "trenes.html",
+  "texto": "Listening to the video…"
+ },
+ {
+  "id": "62cde68d",
+  "de": "trenes.html",
+  "texto": "Couldn't read the audio from that file. Record with Voice Memos and select the recording using «Choose file»."
+ },
+ {
+  "id": "c9f985a0",
+  "de": "trenes.html",
+  "texto": "The video doesn't capture all the horns. Start recording before the first one and stop after the last."
+ },
+ {
+  "id": "0f2c4244",
+  "de": "trenes.html",
+  "texto": "No horns can be heard in the recording. Move your phone closer and check that the trains are on the track."
+ },
+ {
+  "id": "21bbed99",
+  "de": "trenes.html",
+  "texto": "Not heard"
+ },
+ {
+  "id": "77287409",
+  "de": "trenes.html",
+  "texto": "Uncertain ({0} dB): repeat the test"
+ },
+ {
+  "id": "ff0b928d",
+  "de": "trenes.html",
+  "texto": "Same as the others"
+ },
+ {
+  "id": "be9ddcd1",
+  "de": "trenes.html",
+  "texto": "Sounds louder"
+ },
+ {
+  "id": "b1d4fb2a",
+  "de": "trenes.html",
+  "texto": "Sounds quieter"
+ },
+ {
+  "id": "7a2cfc1a",
+  "de": "trenes.html",
+  "texto": "{0} dB"
+ },
+ {
+  "id": "5810605d",
+  "de": "trenes.html",
+  "texto": "CV {0}: from {1} to {2}"
+ },
+ {
+  "id": "c7589dbf",
+  "de": "trenes.html",
+  "texto": "Result"
+ },
+ {
+  "id": "4fcda6a2",
+  "de": "trenes.html",
+  "texto": "Difference"
+ },
+ {
+  "id": "1fd55791",
+  "de": "trenes.html",
+  "texto": "To match the others"
+ },
+ {
+  "id": "7d713a0a",
+  "de": "trenes.html",
+  "texto": "A difference of up to 2 dB is barely noticeable. The test doesn't change any volume settings."
+ },
+ {
+  "id": "4536605b",
+  "de": "trenes.html",
+  "texto": "Repeat"
+ },
+ {
+  "id": "5300a702",
+  "de": "trenes.html",
+  "texto": "Your own photo, on the microSD"
+ },
+ {
+  "id": "37c67de5",
+  "de": "trenes.html",
+  "texto": "Photo: {0}"
+ },
+ {
+  "id": "b287d108",
+  "de": "trenes.html",
+  "texto": "Change photo"
+ },
+ {
+  "id": "0ed9052b",
+  "de": "trenes.html",
+  "texto": "Add photo"
+ },
+ {
+  "id": "f5689441",
+  "de": "trenes.html",
+  "texto": "Restore default photo"
+ },
+ {
+  "id": "58adebcf",
+  "de": "trenes.html",
+  "texto": "Remove photo"
+ },
+ {
+  "id": "cf10cc7a",
+  "de": "trenes.html",
+  "texto": "The board couldn't complete the operation."
+ },
+ {
+  "id": "13aeb519",
+  "de": "trenes.html",
+  "texto": "The board isn't responding. Try again."
+ },
+ {
+  "id": "a593ceb4",
+  "de": "trenes.html",
+  "texto": "Removing photo…"
+ },
+ {
+  "id": "14405211",
+  "de": "trenes.html",
+  "texto": "Preparing photo…"
+ },
+ {
+  "id": "bb887bc9",
+  "de": "trenes.html",
+  "texto": "That file can't be opened as a photo."
+ },
+ {
+  "id": "ae15b99c",
+  "de": "trenes.html",
+  "texto": "Saving photo…"
+ },
+ {
+  "id": "93eea85e",
+  "de": "trenes.html",
+  "texto": "Pending: change to address {0}."
+ },
+ {
+  "id": "95a7ca4e",
+  "de": "trenes.html",
+  "texto": "Manufacturer"
+ },
+ {
+  "id": "0a1628f5",
+  "de": "trenes.html",
+  "texto": "Scale"
+ },
+ {
+  "id": "63c70961",
+  "de": "trenes.html",
+  "texto": "Era"
+ },
+ {
+  "id": "ce6ec414",
+  "de": "trenes.html",
+  "texto": "Purchased"
+ },
+ {
+  "id": "7be2f0f1",
+  "de": "trenes.html",
+  "texto": "Decoder"
+ },
+ {
+  "id": "82d9f320",
+  "de": "trenes.html",
+  "texto": "Minimum radius"
+ },
+ {
+  "id": "228e4ea0",
+  "de": "trenes.html",
+  "texto": "{0} mm"
+ },
+ {
+  "id": "1a345dc9",
+  "de": "trenes.html",
+  "texto": "Master volume"
+ },
+ {
+  "id": "9d29a90a",
+  "de": "trenes.html",
+  "texto": "CV {0} = {1} out of {2} ({3})"
+ },
+ {
+  "id": "ddef8080",
+  "de": "trenes.html",
+  "texto": "CVs read"
+ },
+ {
+  "id": "f988ad5e",
+  "de": "trenes.html",
+  "texto": "Functions ({0})"
+ },
+ {
+  "id": "08ece533",
+  "de": "trenes.html",
+  "texto": "Function"
+ },
+ {
+  "id": "1a6b7be7",
+  "de": "trenes.html",
+  "texto": "Note"
+ },
+ {
+  "id": "b103767e",
+  "de": "trenes.html",
+  "texto": "CV ({0}{1})"
+ },
+ {
+  "id": "9f1f08f9",
+  "de": "trenes.html",
+  "texto": ", {0} different from the PDF"
+ },
+ {
+  "id": "25dc6a95",
+  "de": "trenes.html",
+  "texto": "Description"
+ },
+ {
+  "id": "7c6f24f0",
+  "de": "trenes.html",
+  "texto": "Value read"
+ },
+ {
+  "id": "9f0bcdeb",
+  "de": "trenes.html",
+  "texto": "Couldn't load the roster. Reload the page."
+ },
+ {
+  "id": "053e743f",
+  "de": "tracks.html",
+  "texto": "Layout"
+ },
+ {
+  "id": "462d2dd3",
+  "de": "tracks.html",
+  "texto": "View"
+ },
+ {
+  "id": "87ea79b0",
+  "de": "tracks.html",
+  "texto": "When you tap the track"
+ },
+ {
+  "id": "09d27bf7",
+  "de": "tracks.html",
+  "texto": "When you tap a point"
+ },
+ {
+  "id": "5b7df62b",
+  "de": "tracks.html",
+  "texto": "Track plan size"
+ },
+ {
+  "id": "b2ff5750",
+  "de": "tracks.html",
+  "texto": "Zoom out"
+ },
+ {
+  "id": "f6092204",
+  "de": "tracks.html",
+  "texto": "Zoom in"
+ },
+ {
+  "id": "ea17a400",
+  "de": "tracks.html",
+  "texto": "Track plan"
+ },
+ {
+  "id": "3783b9c3",
+  "de": "tracks.html",
+  "texto": "Selected block"
+ },
+ {
+  "id": "d59e7c6e",
+  "de": "tracks.html",
+  "texto": "Selected point"
+ },
+ {
+  "id": "2798d36c",
+  "de": "tracks.html",
+  "texto": "Normal position"
+ },
+ {
+  "id": "73ad5b56",
+  "de": "tracks.html",
+  "texto": "Speed"
+ },
+ {
+  "id": "bdd937e9",
+  "de": "tracks.html",
+  "texto": "Set detector ID"
+ },
+ {
+  "id": "aa9a7019",
+  "de": "tracks.html",
+  "texto": "Routes"
+ },
+ {
+  "id": "35fe47f0",
+  "de": "tracks.html",
+  "texto": "Layout data"
+ },
+ {
+  "id": "81596c75",
+  "de": "tracks.html",
+  "texto": "Paste layout data here"
+ },
+ {
+  "id": "4a15d86f",
+  "de": "tracks.html",
+  "texto": "Tren · Tracks"
+ },
+ {
+  "id": "c768822d",
+  "de": "tracks.html",
+  "texto": "Duplicate"
+ },
+ {
+  "id": "26060e2b",
+  "de": "tracks.html",
+  "texto": "Undo"
+ },
+ {
+  "id": "31ab0850",
+  "de": "tracks.html",
+  "texto": "Blocks"
+ },
+ {
+  "id": "2927e9c4",
+  "de": "tracks.html",
+  "texto": "Points"
+ },
+ {
+  "id": "8a6ff6c0",
+  "de": "tracks.html",
+  "texto": "Detectors"
+ },
+ {
+  "id": "f62c7902",
+  "de": "tracks.html",
+  "texto": "Programs"
+ },
+ {
+  "id": "1c4c8859",
+  "de": "tracks.html",
+  "texto": "Select"
+ },
+ {
+  "id": "39e024a1",
+  "de": "tracks.html",
+  "texto": "Cut"
+ },
+ {
+  "id": "e2cc1f19",
+  "de": "tracks.html",
+  "texto": "Place +"
+ },
+ {
+  "id": "43a37bda",
+  "de": "tracks.html",
+  "texto": "Place −"
+ },
+ {
+  "id": "ad859dc1",
+  "de": "tracks.html",
+  "texto": "Move"
+ },
+ {
+  "id": "ead82c60",
+  "de": "tracks.html",
+  "texto": "Define"
+ },
+ {
+  "id": "ba7ed2d2",
+  "de": "tracks.html",
+  "texto": "Block name"
+ },
+ {
+  "id": "1f326ef4",
+  "de": "tracks.html",
+  "texto": "Programming track"
+ },
+ {
+  "id": "14cd4c83",
+  "de": "tracks.html",
+  "texto": "Point name"
+ },
+ {
+  "id": "2f534063",
+  "de": "tracks.html",
+  "texto": "Normal position:"
+ },
+ {
+  "id": "b62881ac",
+  "de": "tracks.html",
+  "texto": "Straight"
+ },
+ {
+  "id": "6f7ae719",
+  "de": "tracks.html",
+  "texto": "Diverging"
+ },
+ {
+  "id": "3b9c29ad",
+  "de": "tracks.html",
+  "texto": "Motorised"
+ },
+ {
+  "id": "5f17dd37",
+  "de": "tracks.html",
+  "texto": "Reversed"
+ },
+ {
+  "id": "a72e1661",
+  "de": "tracks.html",
+  "texto": "Simulate"
+ },
+ {
+  "id": "80dc5561",
+  "de": "tracks.html",
+  "texto": "At the start"
+ },
+ {
+  "id": "05c7591f",
+  "de": "tracks.html",
+  "texto": "With the track power on and the trains stationary, hold down the programming button for one second. The white light will flash."
+ },
+ {
+  "id": "bc96e522",
+  "de": "tracks.html",
+  "texto": "Within a minute, enter its number here and send it."
+ },
+ {
+  "id": "89f89c02",
+  "de": "tracks.html",
+  "texto": "ID"
+ },
+ {
+  "id": "dd52ffd8",
+  "de": "tracks.html",
+  "texto": "Send ID"
+ },
+ {
+  "id": "36e89fa1",
+  "de": "tracks.html",
+  "texto": "A route sets all the points along a path in one go."
+ },
+ {
+  "id": "6b98c9b5",
+  "de": "tracks.html",
+  "texto": "From"
+ },
+ {
+  "id": "213a4309",
+  "de": "tracks.html",
+  "texto": "Create route"
+ },
+ {
+  "id": "368ae46a",
+  "de": "tracks.html",
+  "texto": "Create from current positions"
+ },
+ {
+  "id": "29488772",
+  "de": "tracks.html",
+  "texto": "Name, copy and delete"
+ },
+ {
+  "id": "8c81e7e1",
+  "de": "tracks.html",
+  "texto": "Layout name"
+ },
+ {
+  "id": "4d08c969",
+  "de": "tracks.html",
+  "texto": "Revert to saved version"
+ },
+ {
+  "id": "247db7fc",
+  "de": "tracks.html",
+  "texto": "Revert to suggested layout"
+ },
+ {
+  "id": "3bef98bb",
+  "de": "tracks.html",
+  "texto": "Delete layout"
+ },
+ {
+  "id": "04f28262",
+  "de": "tracks.html",
+  "texto": "To transfer the layout to another device, copy its data and paste it there."
+ },
+ {
+  "id": "9dd2047f",
+  "de": "tracks.html",
+  "texto": "Copy data"
+ },
+ {
+  "id": "766d0341",
+  "de": "tracks.html",
+  "texto": "Import pasted data"
+ },
+ {
+  "id": "a5c2f4a9",
+  "de": "tracks.html",
+  "texto": "id="
+ },
+ {
+  "id": "785f9b3d",
+  "de": "tracks.html",
+  "texto": "You need to sign in again. Reload the page."
+ },
+ {
+  "id": "33e25807",
+  "de": "tracks.html",
+  "texto": "Track4"
+ },
+ {
+  "id": "bccf88f2",
+  "de": "tracks.html",
+  "texto": "Upper siding, next to the platform"
+ },
+ {
+  "id": "4373399b",
+  "de": "tracks.html",
+  "texto": "Route"
+ },
+ {
+  "id": "be62ddc9",
+  "de": "tracks.html",
+  "texto": "Program"
+ },
+ {
+  "id": "98b97811",
+  "de": "tracks.html",
+  "texto": "Unsaved"
+ },
+ {
+  "id": "8afabd55",
+  "de": "tracks.html",
+  "texto": "Saved on the board"
+ },
+ {
+  "id": "63b7cd05",
+  "de": "tracks.html",
+  "texto": "Saved in this browser"
+ },
+ {
+  "id": "439540e7",
+  "de": "tracks.html",
+  "texto": "New points"
+ },
+ {
+  "id": "64a00638",
+  "de": "tracks.html",
+  "texto": "New block"
+ },
+ {
+  "id": "afd15cfa",
+  "de": "tracks.html",
+  "texto": "Train {0}"
+ },
+ {
+  "id": "0601295f",
+  "de": "tracks.html",
+  "texto": "No data"
+ },
+ {
+  "id": "43bb96a4",
+  "de": "tracks.html",
+  "texto": "Occupied"
+ },
+ {
+  "id": "a6885111",
+  "de": "tracks.html",
+  "texto": "Clear"
+ },
+ {
+  "id": "3a05dadc",
+  "de": "tracks.html",
+  "texto": ", overloaded"
+ },
+ {
+  "id": "bed92708",
+  "de": "tracks.html",
+  "texto": ", no power"
+ },
+ {
+  "id": "4d904cfe",
+  "de": "tracks.html",
+  "texto": "This version of the board cannot read detectors."
+ },
+ {
+  "id": "5975636a",
+  "de": "tracks.html",
+  "texto": "You can only view detectors on the board's web interface."
+ },
+ {
+  "id": "fb9bd63f",
+  "de": "tracks.html",
+  "texto": "The detector learns its number from a point command. On your track plan, address {0} belongs to {1}. If connected, the points may move."
+ },
+ {
+  "id": "1c68074c",
+  "de": "tracks.html",
+  "texto": "The detector learns its number from a point command. Any points connected at that address will also move."
+ },
+ {
+  "id": "9b33bcad",
+  "de": "tracks.html",
+  "texto": "Track power is off. The detectors may not respond."
+ },
+ {
+  "id": "183250a1",
+  "de": "tracks.html",
+  "texto": "More than one detector has the ID {0}. Give each one a different number."
+ },
+ {
+  "id": "b5075a83",
+  "de": "tracks.html",
+  "texto": "detector responding"
+ },
+ {
+  "id": "f3008542",
+  "de": "tracks.html",
+  "texto": "detectors responding"
+ },
+ {
+  "id": "a795f180",
+  "de": "tracks.html",
+  "texto": "blocks occupied"
+ },
+ {
+  "id": "e0919c92",
+  "de": "tracks.html",
+  "texto": "no data"
+ },
+ {
+  "id": "b8fdb22b",
+  "de": "tracks.html",
+  "texto": "card det"
+ },
+ {
+  "id": "2a96a71b",
+  "de": "tracks.html",
+  "texto": "via CAN · serial no. {0}"
+ },
+ {
+  "id": "cf37f068",
+  "de": "tracks.html",
+  "texto": "via R-BUS"
+ },
+ {
+  "id": "e032a87d",
+  "de": "tracks.html",
+  "texto": "· no longer responding"
+ },
+ {
+  "id": "04d2f0d8",
+  "de": "tracks.html",
+  "texto": "· not on the track plan"
+ },
+ {
+  "id": "818333d6",
+  "de": "tracks.html",
+  "texto": "Detector {0}"
+ },
+ {
+  "id": "0dae3949",
+  "de": "tracks.html",
+  "texto": "Input {0}{1}: {2}{3}"
+ },
+ {
+  "id": "e797eb6e",
+  "de": "tracks.html",
+  "texto": ". Block {0}, {1}"
+ },
+ {
+  "id": "9a22c6ea",
+  "de": "tracks.html",
+  "texto": "The Z21 is responding, but no detectors have reported in yet. CAN detectors appear automatically. R-BUS detectors appear when one of their inputs detects occupancy."
+ },
+ {
+  "id": "b598014d",
+  "de": "tracks.html",
+  "texto": "Turntable bridge"
+ },
+ {
+  "id": "54bf4f2b",
+  "de": "tracks.html",
+  "texto": "The turntable bridge."
+ },
+ {
+  "id": "f671deff",
+  "de": "tracks.html",
+  "texto": "The ID must be between 1 and 255."
+ },
+ {
+  "id": "6b97d32b",
+  "de": "tracks.html",
+  "texto": "ID {0} sent. Checking whether any detector has accepted it…"
+ },
+ {
+  "id": "f8c91d32",
+  "de": "tracks.html",
+  "texto": "Done: the detector with serial number {0} now has ID {1}."
+ },
+ {
+  "id": "ece4e21d",
+  "de": "tracks.html",
+  "texto": "The detector with serial number {0} already had ID {1}. No other detector has changed."
+ },
+ {
+  "id": "16d618bd",
+  "de": "tracks.html",
+  "texto": "No detector appears to have changed. If its white light has gone out, it has accepted the ID. On R-BUS, the Z21 only reports the change when an input detects occupancy. If the light is still flashing, send the ID again."
+ },
+ {
+  "id": "ae1a12e0",
+  "de": "tracks.html",
+  "texto": "Three-way"
+ },
+ {
+  "id": "4e074f86",
+  "de": "tracks.html",
+  "texto": "Track 1"
+ },
+ {
+  "id": "2e339b4e",
+  "de": "tracks.html",
+  "texto": "Track 2"
+ },
+ {
+  "id": "a052c432",
+  "de": "tracks.html",
+  "texto": "Track 3"
+ },
+ {
+  "id": "40b58c10",
+  "de": "tracks.html",
+  "texto": "None of those points have both a motor and an address. Set them in ‘Define’."
+ },
+ {
+  "id": "97c49eb5",
+  "de": "tracks.html",
+  "texto": "Trains are running. Tap again to move: {0}."
+ },
+ {
+  "id": "8b4d47d6",
+  "de": "tracks.html",
+  "texto": "{0}: command sent.{1}"
+ },
+ {
+  "id": "1f688722",
+  "de": "tracks.html",
+  "texto": "Manual: {0}."
+ },
+ {
+  "id": "357c811f",
+  "de": "tracks.html",
+  "texto": "‘{0}’ needs a motor and an address. Set them in ‘Define’."
+ },
+ {
+  "id": "3c34092c",
+  "de": "tracks.html",
+  "texto": "This version of the board cannot operate points."
+ },
+ {
+  "id": "8bb8519d",
+  "de": "tracks.html",
+  "texto": "You can only operate points from the board’s web interface."
+ },
+ {
+  "id": "96ff6f60",
+  "de": "tracks.html",
+  "texto": "Track power is off or running has been stopped. The points cannot move. Resume running in Throttles."
+ },
+ {
+  "id": "118a1625",
+  "de": "tracks.html",
+  "texto": "Address missing"
+ },
+ {
+  "id": "616b585f",
+  "de": "tracks.html",
+  "texto": "Manual"
+ },
+ {
+  "id": "5c8da6d0",
+  "de": "tracks.html",
+  "texto": "Address {0}{1}"
+ },
+ {
+  "id": "b65013db",
+  "de": "tracks.html",
+  "texto": "· moving"
+ },
+ {
+  "id": "4993e35d",
+  "de": "tracks.html",
+  "texto": "· no data: not moved yet"
+ },
+ {
+  "id": "dae84a2c",
+  "de": "tracks.html",
+  "texto": "manual, {0}"
+ },
+ {
+  "id": "cff9fdea",
+  "de": "tracks.html",
+  "texto": "Set"
+ },
+ {
+  "id": "be78bcf6",
+  "de": "tracks.html",
+  "texto": "Remove"
+ },
+ {
+  "id": "ea008d15",
+  "de": "tracks.html",
+  "texto": "Route ‘{0}’ removed. Select ‘Undo’ to restore it."
+ },
+ {
+  "id": "2a62bf66",
+  "de": "tracks.html",
+  "texto": "Set"
+ },
+ {
+  "id": "6dc0c0c6",
+  "de": "tracks.html",
+  "texto": "Remove route {0}"
+ },
+ {
+  "id": "e6028875",
+  "de": "tracks.html",
+  "texto": "You already have 30 routes. Remove one first."
+ },
+ {
+  "id": "f51c099a",
+  "de": "tracks.html",
+  "texto": "Route ‘{0}’ created. Press ‘Save’ to store it on the board."
+ },
+ {
+  "id": "69bc7065",
+  "de": "tracks.html",
+  "texto": "Choose two different blocks."
+ },
+ {
+  "id": "2550f9f0",
+  "de": "tracks.html",
+  "texto": "No continuous path found from {0} to {1} without setting the same points both ways."
+ },
+ {
+  "id": "c55d3035",
+  "de": "tracks.html",
+  "texto": "There are no points to move between {0} and {1}."
+ },
+ {
+  "id": "e442f119",
+  "de": "tracks.html",
+  "texto": "From {0} to {1}"
+ },
+ {
+  "id": "4325fed0",
+  "de": "tracks.html",
+  "texto": "No point positions are known yet."
+ },
+ {
+  "id": "70e8c51f",
+  "de": "tracks.html",
+  "texto": "Current position of {0}{1}"
+ },
+ {
+  "id": "c712e11a",
+  "de": "tracks.html",
+  "texto": "stroke-dasharray=\"1.2 1\""
+ },
+ {
+  "id": "31ab6612",
+  "de": "tracks.html",
+  "texto": "Turntable"
+ },
+ {
+  "id": "6416a1ad",
+  "de": "tracks.html",
+  "texto": "Pr+"
+ },
+ {
+  "id": "f8d6e773",
+  "de": "tracks.html",
+  "texto": "light-dark(#fff,#1a0503)"
+ },
+ {
+  "id": "827aa567",
+  "de": "tracks.html",
+  "texto": "321-022 Taxi"
+ },
+ {
+  "id": "2949571e",
+  "de": "tracks.html",
+  "texto": "2150 ALSA"
+ },
+ {
+  "id": "09f98d5d",
+  "de": "tracks.html",
+  "texto": "193 736 SETG"
+ },
+ {
+  "id": "2ec23955",
+  "de": "tracks.html",
+  "texto": "340-020 Renfe"
+ },
+ {
+  "id": "6576f7e6",
+  "de": "tracks.html",
+  "texto": "140 037 DB"
+ },
+ {
+  "id": "d573a548",
+  "de": "tracks.html",
+  "texto": "The two motors on the three-way point need different addresses."
+ },
+ {
+  "id": "084b42f0",
+  "de": "tracks.html",
+  "texto": "Three-way point: track 1, {0} diverging and {1} straight. Track 2, both straight. Track 3, {2} straight and {3} diverging. Never set both to diverging."
+ },
+ {
+  "id": "a75423ff",
+  "de": "tracks.html",
+  "texto": "This program switches {0} without point motors: {1}. On the layout, you’d need to fit point motors or switch them by hand."
+ },
+ {
+  "id": "c9fbed61",
+  "de": "tracks.html",
+  "texto": "{0} marked turnouts"
+ },
+ {
+  "id": "f80c668e",
+  "de": "tracks.html",
+  "texto": "one marked turnout"
+ },
+ {
+  "id": "7979042d",
+  "de": "tracks.html",
+  "texto": "fit point motors or switch them"
+ },
+ {
+  "id": "6d46f9fd",
+  "de": "tracks.html",
+  "texto": "fit a point motor or switch it"
+ },
+ {
+  "id": "77b70c3e",
+  "de": "tracks.html",
+  "texto": "Pause"
+ },
+ {
+  "id": "4d8148a7",
+  "de": "tracks.html",
+  "texto": "· Deadlock: each train is waiting for another train’s track"
+ },
+ {
+  "id": "119e1a6f",
+  "de": "tracks.html",
+  "texto": "· Finished"
+ },
+ {
+  "id": "ad1bf3be",
+  "de": "tracks.html",
+  "texto": "Signal for block {0}: {1}"
+ },
+ {
+  "id": "986464f2",
+  "de": "tracks.html",
+  "texto": "clear"
+ },
+ {
+  "id": "fe971389",
+  "de": "tracks.html",
+  "texto": "Running"
+ },
+ {
+  "id": "4a9567bf",
+  "de": "tracks.html",
+  "texto": "Waiting for track"
+ },
+ {
+  "id": "511c52a8",
+  "de": "tracks.html",
+  "texto": "Stopped"
+ },
+ {
+  "id": "132c98f3",
+  "de": "tracks.html",
+  "texto": "Finished"
+ },
+ {
+  "id": "40bdc263",
+  "de": "tracks.html",
+  "texto": "at {0} km/h"
+ },
+ {
+  "id": "2cfd1f0b",
+  "de": "tracks.html",
+  "texto": "turntable"
+ },
+ {
+  "id": "d39c0d36",
+  "de": "tracks.html",
+  "texto": "block {0}"
+ },
+ {
+  "id": "45962bba",
+  "de": "tracks.html",
+  "texto": "Choose…"
+ },
+ {
+  "id": "e1a1c8aa",
+  "de": "tracks.html",
+  "texto": "{0}: between {1} and {2}."
+ },
+ {
+  "id": "b4d5114f",
+  "de": "tracks.html",
+  "texto": "{0}. {1} ({2} cm)"
+ },
+ {
+  "id": "b2e825af",
+  "de": "tracks.html",
+  "texto": "Two trains, two levels"
+ },
+ {
+  "id": "1000f8a3",
+  "de": "tracks.html",
+  "texto": "New program"
+ },
+ {
+  "id": "229a4b05",
+  "de": "tracks.html",
+  "texto": "Program {0}{1}"
+ },
+ {
+  "id": "2e2d56f2",
+  "de": "tracks.html",
+  "texto": "Program created. Add a train."
+ },
+ {
+  "id": "833aebfa",
+  "de": "tracks.html",
+  "texto": "Turntable example"
+ },
+ {
+  "id": "2dead644",
+  "de": "tracks.html",
+  "texto": "I can’t find a route via the turntable on this layout."
+ },
+ {
+  "id": "2165a4e6",
+  "de": "tracks.html",
+  "texto": "A single locomotive: the bridge (18.3 cm) is too short for a train. Press ‘Simulate’."
+ },
+ {
+  "id": "f9b70054",
+  "de": "tracks.html",
+  "texto": "Load an example"
+ },
+ {
+  "id": "588a0c31",
+  "de": "tracks.html",
+  "texto": "Press ‘Simulate’ to see it."
+ },
+ {
+  "id": "b5dffc51",
+  "de": "tracks.html",
+  "texto": "Program name"
+ },
+ {
+  "id": "2b062f19",
+  "de": "tracks.html",
+  "texto": "280px"
+ },
+ {
+  "id": "426bbb23",
+  "de": "tracks.html",
+  "texto": "Delete program"
+ },
+ {
+  "id": "3242bcb7",
+  "de": "tracks.html",
+  "texto": "Program deleted. Press ‘Undo’ to restore it."
+ },
+ {
+  "id": "32a74b64",
+  "de": "tracks.html",
+  "texto": "{0} ago"
+ },
+ {
+  "id": "6d541c1c",
+  "de": "tracks.html",
+  "texto": "2px 0"
+ },
+ {
+  "id": "36d3043d",
+  "de": "tracks.html",
+  "texto": "Repeats"
+ },
+ {
+  "id": "16297dc4",
+  "de": "tracks.html",
+  "texto": "Train"
+ },
+ {
+  "id": "693b4998",
+  "de": "tracks.html",
+  "texto": "Starts from block"
+ },
+ {
+  "id": "bdc38de3",
+  "de": "tracks.html",
+  "texto": "Length (cm)"
+ },
+ {
+  "id": "bbf56e15",
+  "de": "tracks.html",
+  "texto": "Length"
+ },
+ {
+  "id": "c12ec4af",
+  "de": "tracks.html",
+  "texto": "Reverse direction"
+ },
+ {
+  "id": "2dba890e",
+  "de": "tracks.html",
+  "texto": "Remove train"
+ },
+ {
+  "id": "886a251b",
+  "de": "tracks.html",
+  "texto": "Go to block"
+ },
+ {
+  "id": "ecd7a26a",
+  "de": "tracks.html",
+  "texto": "Go to a free track"
+ },
+ {
+  "id": "58a840e0",
+  "de": "tracks.html",
+  "texto": "Go via the turntable"
+ },
+ {
+  "id": "e474eca4",
+  "de": "tracks.html",
+  "texto": "Reverse direction"
+ },
+ {
+  "id": "fc95127b",
+  "de": "tracks.html",
+  "texto": "Wait"
+ },
+ {
+  "id": "c29c731f",
+  "de": "tracks.html",
+  "texto": "Step {0}{1}"
+ },
+ {
+  "id": "6823b6f4",
+  "de": "tracks.html",
+  "texto": "Remove block {0}"
+ },
+ {
+  "id": "904c671f",
+  "de": "tracks.html",
+  "texto": "Add a track"
+ },
+ {
+  "id": "04361d11",
+  "de": "tracks.html",
+  "texto": "Add track…"
+ },
+ {
+  "id": "c9a5638a",
+  "de": "tracks.html",
+  "texto": "Speed"
+ },
+ {
+  "id": "010f8633",
+  "de": "tracks.html",
+  "texto": "km/h"
+ },
+ {
+  "id": "e393e436",
+  "de": "tracks.html",
+  "texto": "The rear becomes the front"
+ },
+ {
+  "id": "6de9df82",
+  "de": "tracks.html",
+  "texto": "Seconds"
+ },
+ {
+  "id": "210bea8b",
+  "de": "tracks.html",
+  "texto": "Move step up"
+ },
+ {
+  "id": "db006ac9",
+  "de": "tracks.html",
+  "texto": "Remove step"
+ },
+ {
+  "id": "60685c77",
+  "de": "tracks.html",
+  "texto": "+ Go to"
+ },
+ {
+  "id": "4fa4bba1",
+  "de": "tracks.html",
+  "texto": "+ Wait"
+ },
+ {
+  "id": "07ab999e",
+  "de": "tracks.html",
+  "texto": "+ Reverse direction"
+ },
+ {
+  "id": "20995d93",
+  "de": "tracks.html",
+  "texto": "+ Function"
+ },
+ {
+  "id": "ed053f9b",
+  "de": "tracks.html",
+  "texto": "Add train"
+ },
+ {
+  "id": "41fbd8a1",
+  "de": "tracks.html",
+  "texto": "Add detector"
+ },
+ {
+  "id": "6de176db",
+  "de": "tracks.html",
+  "texto": "Remove detector"
+ },
+ {
+  "id": "89a305d3",
+  "de": "tracks.html",
+  "texto": "Restore block"
+ },
+ {
+  "id": "e63074ae",
+  "de": "tracks.html",
+  "texto": "Delete block"
+ },
+ {
+  "id": "c0e7625c",
+  "de": "tracks.html",
+  "texto": "Merge with block {0}: {1}"
+ },
+ {
+  "id": "83200d4a",
+  "de": "tracks.html",
+  "texto": "Fleischmann track piece {0} on the plan.{1}"
+ },
+ {
+  "id": "5bef888c",
+  "de": "tracks.html",
+  "texto": "Moves together with {0}: both straight or both diverging."
+ },
+ {
+  "id": "3e963ec3",
+  "de": "tracks.html",
+  "texto": "blocks with detectors"
+ },
+ {
+  "id": "66bdfffd",
+  "de": "tracks.html",
+  "texto": "input for the turntable bridge"
+ },
+ {
+  "id": "3028ebde",
+  "de": "tracks.html",
+  "texto": "for programming"
+ },
+ {
+  "id": "022cbb54",
+  "de": "tracks.html",
+  "texto": "pointwork areas without detectors"
+ },
+ {
+  "id": "4b2d15dd",
+  "de": "tracks.html",
+  "texto": "10808 detectors{0}"
+ },
+ {
+  "id": "b4e850cc",
+  "de": "tracks.html",
+  "texto": ", with {0} {1}"
+ },
+ {
+  "id": "94da8157",
+  "de": "tracks.html",
+  "texto": "spare input"
+ },
+ {
+  "id": "9468fc99",
+  "de": "tracks.html",
+  "texto": "spare inputs"
+ },
+ {
+  "id": "4bffcfbb",
+  "de": "tracks.html",
+  "texto": "cuts, {0} requiring a saw"
+ },
+ {
+  "id": "af3629c5",
+  "de": "tracks.html",
+  "texto": "Renumber"
+ },
+ {
+  "id": "6ee87ceb",
+  "de": "tracks.html",
+  "texto": "Renumbered, with deleted blocks at the end."
+ },
+ {
+  "id": "451d15ab",
+  "de": "tracks.html",
+  "texto": "Deleted: powered, no detector"
+ },
+ {
+  "id": "0b25a282",
+  "de": "tracks.html",
+  "texto": "Z21 «Prog. Track» output, no detector"
+ },
+ {
+  "id": "e42e8cc3",
+  "de": "tracks.html",
+  "texto": "Points: direct feed, no detector"
+ },
+ {
+  "id": "b43e2910",
+  "de": "tracks.html",
+  "texto": "Detector {0}{1}, input {2}{3}{4}"
+ },
+ {
+  "id": "bb0dd13d",
+  "de": "tracks.html",
+  "texto": ". Includes points"
+ },
+ {
+  "id": "a80a32e9",
+  "de": "tracks.html",
+  "texto": "{0} cm"
+ },
+ {
+  "id": "abe125fd",
+  "de": "tracks.html",
+  "texto": "No + feed: {0} {1}."
+ },
+ {
+  "id": "09b84cfa",
+  "de": "tracks.html",
+  "texto": "block"
+ },
+ {
+  "id": "81618ab9",
+  "de": "tracks.html",
+  "texto": "No − feed: {0} {1}."
+ },
+ {
+  "id": "1f00ed45",
+  "de": "tracks.html",
+  "texto": "+ feeds (terminal P)"
+ },
+ {
+  "id": "44f629d5",
+  "de": "tracks.html",
+  "texto": "− feeds (terminal N)"
+ },
+ {
+  "id": "b11ae0b9",
+  "de": "tracks.html",
+  "texto": "10808 detectors"
+ },
+ {
+  "id": "20448379",
+  "de": "tracks.html",
+  "texto": "Suggest feeds"
+ },
+ {
+  "id": "d4cb17e2",
+  "de": "tracks.html",
+  "texto": "One + feed and one − feed in the middle of each block."
+ },
+ {
+  "id": "f757793e",
+  "de": "tracks.html",
+  "texto": "Remove all"
+ },
+ {
+  "id": "45c79a11",
+  "de": "tracks.html",
+  "texto": "No feeds. Tap the plan to add them or press «Suggest feeds»."
+ },
+ {
+  "id": "a820ff85",
+  "de": "tracks.html",
+  "texto": "Pr"
+ },
+ {
+  "id": "40bc3e8f",
+  "de": "tracks.html",
+  "texto": "+ to P and − to N on «Prog. Track»"
+ },
+ {
+  "id": "c9ea69fd",
+  "de": "tracks.html",
+  "texto": "+ directly to P on «Main Track», − to N"
+ },
+ {
+  "id": "48d8857c",
+  "de": "tracks.html",
+  "texto": "+ to terminal {0}{1} on detector {2}{3}, − to N"
+ },
+ {
+  "id": "cb6430a0",
+  "de": "tracks.html",
+  "texto": "Input {0}{1} on detector {2}{3}. Connection still to be checked"
+ },
+ {
+  "id": "59336f66",
+  "de": "tracks.html",
+  "texto": "The bridge rotates: check the 9152 manual for wiring details."
+ },
+ {
+  "id": "04645251",
+  "de": "tracks.html",
+  "texto": "Address {0} operates {1} together: all straight or all diverging."
+ },
+ {
+  "id": "e3461752",
+  "de": "tracks.html",
+  "texto": "points"
+ },
+ {
+  "id": "bb275658",
+  "de": "tracks.html",
+  "texto": "with point motors"
+ },
+ {
+  "id": "caa33102",
+  "de": "tracks.html",
+  "texto": "with addresses"
+ },
+ {
+  "id": "d8398d39",
+  "de": "tracks.html",
+  "texto": "10836 decoders for all points"
+ },
+ {
+  "id": "0dc0efc5",
+  "de": "tracks.html",
+  "texto": "Suggest addresses"
+ },
+ {
+  "id": "14a1cb3b",
+  "de": "tracks.html",
+  "texto": "Addresses from 1 to {0}."
+ },
+ {
+  "id": "00a6db6c",
+  "de": "tracks.html",
+  "texto": "{0}{1}. Normal: {2}"
+ },
+ {
+  "id": "bf158671",
+  "de": "tracks.html",
+  "texto": "No address."
+ },
+ {
+  "id": "e75277a4",
+  "de": "tracks.html",
+  "texto": "{0}. The normal position is shown in green."
+ },
+ {
+  "id": "e01487d4",
+  "de": "tracks.html",
+  "texto": "Block {0}, {1}: {2}."
+ },
+ {
+  "id": "0e0e2eac",
+  "de": "tracks.html",
+  "texto": "no detector"
+ },
+ {
+  "id": "b9977938",
+  "de": "tracks.html",
+  "texto": "detector {0}{1}, input {2}{3}. {4}"
+ },
+ {
+  "id": "816009ab",
+  "de": "tracks.html",
+  "texto": "Block {0}: pointwork area, no detector."
+ },
+ {
+  "id": "b132bb47",
+  "de": "tracks.html",
+  "texto": "Block {0}: {1} cm."
+ },
+ {
+  "id": "cdfb3548",
+  "de": "tracks.html",
+  "texto": "Red means occupied, green means clear and grey means no data. To identify each detector, place a locomotive on a track and see which input lights up."
+ },
+ {
+  "id": "44994ed3",
+  "de": "tracks.html",
+  "texto": "Tap a block to merge, delete or rename it."
+ },
+ {
+  "id": "c5deb900",
+  "de": "tracks.html",
+  "texto": "Tap the track to add a cut, or tap a cut to remove it. Large dots mark rail joints. Small dots indicate where you'd need to saw through the rail."
+ },
+ {
+  "id": "8877ef38",
+  "de": "tracks.html",
+  "texto": "Red, +: cut this rail and connect it to the detector (detector.input). «+» alone: direct feed from the Z21, no detector. Tap the track to add a feed, or tap a feed to remove it."
+ },
+ {
+  "id": "0d39fa66",
+  "de": "tracks.html",
+  "texto": "This is only a simulation: it doesn't move the actual trains. Signals turn green when the route has been reserved for the train."
+ },
+ {
+  "id": "6dbf9bdf",
+  "de": "tracks.html",
+  "texto": "Tap a set of points to assign an address. The normal position is shown in green."
+ },
+ {
+  "id": "7e339c95",
+  "de": "tracks.html",
+  "texto": "Tap a set of points to change them. Green shows the current position. The web interface can't tell if there's a train on them, so check first."
+ },
+ {
+  "id": "5c128f94",
+  "de": "tracks.html",
+  "texto": "Black (white in dark mode), −: the common rail is left uncut. Tap the track to add a feed, or tap a feed to remove it."
+ },
+ {
+  "id": "cda91a73",
+  "de": "tracks.html",
+  "texto": "Joined: {0} becomes part of {1}{2}."
+ },
+ {
+  "id": "6812bf1d",
+  "de": "tracks.html",
+  "texto": ", which is {0} cm long"
+ },
+ {
+  "id": "2cef2b71",
+  "de": "tracks.html",
+  "texto": "{0} feed removed."
+ },
+ {
+  "id": "38fb11cb",
+  "de": "tracks.html",
+  "texto": "There's no track there. Tap directly on the track."
+ },
+ {
+  "id": "24bdf49d",
+  "de": "tracks.html",
+  "texto": "There's already a feed of that type at this point."
+ },
+ {
+  "id": "7b235968",
+  "de": "tracks.html",
+  "texto": "{0} feed in block {1}{2}."
+ },
+ {
+  "id": "9f77cb9a",
+  "de": "tracks.html",
+  "texto": ": detector {0}{1}, input {2}{3}"
+ },
+ {
+  "id": "fc29097f",
+  "de": "tracks.html",
+  "texto": "You can't add a gap there. Tap directly on the track, away from the points."
+ },
+ {
+  "id": "78409595",
+  "de": "tracks.html",
+  "texto": "(points)"
+ },
+ {
+  "id": "d1906fe1",
+  "de": "tracks.html",
+  "texto": "({0} cm)"
+ },
+ {
+  "id": "08101e57",
+  "de": "tracks.html",
+  "texto": "Gap removed: block {0} remains."
+ },
+ {
+  "id": "23678b77",
+  "de": "tracks.html",
+  "texto": "Gap {0}: separates blocks {1}. Check their feeds under «Power»."
+ },
+ {
+  "id": "7a8056e5",
+  "de": "tracks.html",
+  "texto": "at a rail joint"
+ },
+ {
+  "id": "3780260c",
+  "de": "tracks.html",
+  "texto": "by sawing through the rail"
+ },
+ {
+  "id": "8053cbad",
+  "de": "tracks.html",
+  "texto": "Gap added, but the two sections are still connected elsewhere."
+ },
+ {
+  "id": "2b9eceb7",
+  "de": "tracks.html",
+  "texto": "Enter"
+ },
+ {
+  "id": "204c8620",
+  "de": "tracks.html",
+  "texto": "The address must be between 1 and 2048."
+ },
+ {
+  "id": "5245374b",
+  "de": "tracks.html",
+  "texto": "Address {0}."
+ },
+ {
+  "id": "8a9b8ed2",
+  "de": "tracks.html",
+  "texto": "Block {0}: points {1} detector."
+ },
+ {
+  "id": "75242fc2",
+  "de": "tracks.html",
+  "texto": "Block {0} deleted: the track is still powered but has no detector."
+ },
+ {
+  "id": "80892acb",
+  "de": "tracks.html",
+  "texto": "Block {0} restored."
+ },
+ {
+  "id": "bca7bae6",
+  "de": "tracks.html",
+  "texto": "{0} is now the programming track."
+ },
+ {
+  "id": "cb4c78ff",
+  "de": "tracks.html",
+  "texto": "{0} is a normal block again."
+ },
+ {
+  "id": "5a5623aa",
+  "de": "tracks.html",
+  "texto": "Swaps the two commands. Use this if the straight command sets the points to diverge."
+ },
+ {
+  "id": "ba9671c9",
+  "de": "tracks.html",
+  "texto": "Using the normal commands."
+ },
+ {
+  "id": "447a86bf",
+  "de": "tracks.html",
+  "texto": "Undone."
+ },
+ {
+  "id": "4e73ef32",
+  "de": "tracks.html",
+  "texto": "Suggested layout restored. Use «Undo» to get yours back."
+ },
+ {
+  "id": "15cffc6d",
+  "de": "tracks.html",
+  "texto": "Saved version restored."
+ },
+ {
+  "id": "e48ef023",
+  "de": "tracks.html",
+  "texto": "Here are your unsaved changes, just as you left them."
+ },
+ {
+  "id": "61961f71",
+  "de": "tracks.html",
+  "texto": "Couldn't do that."
+ },
+ {
+  "id": "8c195e97",
+  "de": "tracks.html",
+  "texto": "«{0}» saved on the board."
+ },
+ {
+  "id": "2ffa3c20",
+  "de": "tracks.html",
+  "texto": "«{0}» saved in this browser."
+ },
+ {
+  "id": "acedfce4",
+  "de": "tracks.html",
+  "texto": "{0} copy"
+ },
+ {
+  "id": "6c16d9c5",
+  "de": "tracks.html",
+  "texto": "«{0}» created. Rename it below under «Name, copy and delete»."
+ },
+ {
+  "id": "11a66167",
+  "de": "tracks.html",
+  "texto": "Press again to delete «{0}»"
+ },
+ {
+  "id": "54ccad45",
+  "de": "tracks.html",
+  "texto": "«{0}» deleted."
+ },
+ {
+  "id": "97bb34ab",
+  "de": "tracks.html",
+  "texto": "{0}. {1}: {2} cm{3}"
+ },
+ {
+  "id": "22048f9f",
+  "de": "tracks.html",
+  "texto": "(deleted)"
+ },
+ {
+  "id": "268513c1",
+  "de": "tracks.html",
+  "texto": "(programming)"
+ },
+ {
+  "id": "d6251f34",
+  "de": "tracks.html",
+  "texto": "(points, no detector)"
+ },
+ {
+  "id": "511b96cc",
+  "de": "tracks.html",
+  "texto": "· detector {0}"
+ },
+ {
+  "id": "2661e3f1",
+  "de": "tracks.html",
+  "texto": "{0} Blocks {1} Points {2} Data: {3}"
+ },
+ {
+  "id": "c998b037",
+  "de": "tracks.html",
+  "texto": "Data copied."
+ },
+ {
+  "id": "c6284e1b",
+  "de": "tracks.html",
+  "texto": "Copy the selected text below."
+ },
+ {
+  "id": "cc2f9da5",
+  "de": "tracks.html",
+  "texto": "That text doesn't contain any layout data."
+ },
+ {
+  "id": "ee0593e5",
+  "de": "tracks.html",
+  "texto": "Layout imported. Check it and press «Save»."
+ },
+ {
+  "id": "cc8c4b6d",
+  "de": "demo.html",
+  "texto": "Running"
+ },
+ {
+  "id": "29a0f590",
+  "de": "demo.html",
+  "texto": "Each departure"
+ },
+ {
+  "id": "7fc0cb75",
+  "de": "demo.html",
+  "texto": "Stop"
+ },
+ {
+  "id": "4c061d11",
+  "de": "demo.html",
+  "texto": "Total duration"
+ },
+ {
+  "id": "5ca7d31d",
+  "de": "demo.html",
+  "texto": "Tren · Demo"
+ },
+ {
+  "id": "074ed8d7",
+  "de": "demo.html",
+  "texto": "Connecting to the board…"
+ },
+ {
+  "id": "5e9103bd",
+  "de": "demo.html",
+  "texto": "Bring to a gentle stop"
+ },
+ {
+  "id": "f512d590",
+  "de": "demo.html",
+  "texto": "Departing trains"
+ },
+ {
+  "id": "5ec3b236",
+  "de": "demo.html",
+  "texto": "In turns"
+ },
+ {
+  "id": "fd952273",
+  "de": "demo.html",
+  "texto": "Together"
+ },
+ {
+  "id": "3eb8a908",
+  "de": "demo.html",
+  "texto": "1 min"
+ },
+ {
+  "id": "47742d68",
+  "de": "demo.html",
+  "texto": "2 min"
+ },
+ {
+  "id": "5fd01ff9",
+  "de": "demo.html",
+  "texto": "Pause between departures"
+ },
+ {
+  "id": "b45ebd80",
+  "de": "demo.html",
+  "texto": "5 min"
+ },
+ {
+  "id": "1028d69a",
+  "de": "demo.html",
+  "texto": "15 min"
+ },
+ {
+  "id": "d3ddf7a3",
+  "de": "demo.html",
+  "texto": "30 min"
+ },
+ {
+  "id": "d1ab6661",
+  "de": "demo.html",
+  "texto": "Keep running even if this screen turns off"
+ },
+ {
+  "id": "a9bd7e3f",
+  "de": "demo.html",
+  "texto": "Without detectors, the board doesn't know where the trains are, so it relies on timing. Each train must run round a closed loop with nothing stationary ahead of it. Stay close by."
+ },
+ {
+  "id": "7bc06483",
+  "de": "demo.html",
+  "texto": "Start demo"
+ },
+ {
+  "id": "69619e4c",
+  "de": "demo.html",
+  "texto": "· no horn"
+ },
+ {
+  "id": "dd80e446",
+  "de": "demo.html",
+  "texto": "Forward"
+ },
+ {
+  "id": "0e715a72",
+  "de": "demo.html",
+  "texto": "Reverse"
+ },
+ {
+  "id": "9771b6a4",
+  "de": "demo.html",
+  "texto": "Direction of {0}"
+ },
+ {
+  "id": "7a10b7dd",
+  "de": "demo.html",
+  "texto": "Up to four trains."
+ },
+ {
+  "id": "31144e52",
+  "de": "demo.html",
+  "texto": "The demo runs until the time is up. To stop it, press STOP on any device or switch off the Z21."
+ },
+ {
+  "id": "d284d316",
+  "de": "demo.html",
+  "texto": "If you close this page or the screen turns off, the trains slow down and stop."
+ },
+ {
+  "id": "42338a15",
+  "de": "demo.html",
+  "texto": "Only one train moves at a time. Waiting trains must be on a different track."
+ },
+ {
+  "id": "7d0d46c1",
+  "de": "demo.html",
+  "texto": "All at once: each train on its own closed loop."
+ },
+ {
+  "id": "ce85761b",
+  "de": "demo.html",
+  "texto": "Waiting its turn"
+ },
+ {
+  "id": "46f9baeb",
+  "de": "demo.html",
+  "texto": "About to depart"
+ },
+ {
+  "id": "9100259a",
+  "de": "demo.html",
+  "texto": "Accelerating"
+ },
+ {
+  "id": "92d2f004",
+  "de": "demo.html",
+  "texto": "Braking"
+ },
+ {
+  "id": "61f9aed7",
+  "de": "demo.html",
+  "texto": "Finished"
+ },
+ {
+  "id": "354284d2",
+  "de": "demo.html",
+  "texto": "The demo has ended."
+ },
+ {
+  "id": "f83ef3a7",
+  "de": "demo.html",
+  "texto": "The demo has finished."
+ },
+ {
+  "id": "933210e9",
+  "de": "demo.html",
+  "texto": "The demo stopped because STOP was pressed or the power was cut."
+ },
+ {
+  "id": "daa291c4",
+  "de": "demo.html",
+  "texto": "The board lost its connection to the Z21 and the demo stopped."
+ },
+ {
+  "id": "c49956c2",
+  "de": "demo.html",
+  "texto": "The page was closed or the screen turned off, so the trains slowed down."
+ },
+ {
+  "id": "756730f7",
+  "de": "demo.html",
+  "texto": "The demo couldn't continue because a loco isn't responding or was already moving."
+ },
+ {
+  "id": "72e5ba52",
+  "de": "demo.html",
+  "texto": "Checking with the locos…"
+ },
+ {
+  "id": "ba1042fa",
+  "de": "demo.html",
+  "texto": "Finishing: trains braking"
+ },
+ {
+  "id": "001aa716",
+  "de": "demo.html",
+  "texto": "Demo running"
+ },
+ {
+  "id": "99decc9b",
+  "de": "demo.html",
+  "texto": "Keeps running even if you turn off the screen."
+ },
+ {
+  "id": "39e156b4",
+  "de": "demo.html",
+  "texto": "Keep this page open."
+ },
+ {
+  "id": "15906e1b",
+  "de": "demo.html",
+  "texto": "All trains stopped. Press «Resume» to restore track power. No trains will start moving."
+ },
+ {
+  "id": "ff48b774",
+  "de": "demo.html",
+  "texto": "Track power is off."
+ },
+ {
+  "id": "a06f6749",
+  "de": "demo.html",
+  "texto": "Choose the trains and press «Start demo»."
+ },
+ {
+  "id": "19c9cdf8",
+  "de": "demo.html",
+  "texto": "Starting…"
+ },
+ {
+  "id": "bca4babd",
+  "de": "demo.html",
+  "texto": "Stopping…"
+ },
+ {
+  "id": "c5434ffb",
+  "de": "demo.html",
+  "texto": "{0} Still trying: if it doesn't stop, cut the power to the Z21."
+ },
+ {
+  "id": "c0b3b282",
+  "de": "tele.html",
+  "texto": "Tren · TV"
+ },
+ {
+  "id": "c6e17e51",
+  "de": "tele.html",
+  "texto": "A Industriosa · Tren"
+ },
+ {
+  "id": "7808857f",
+  "de": "tele.html",
+  "texto": "Full screen"
+ },
+ {
+  "id": "e089c649",
+  "de": "tele.html",
+  "texto": "Exit"
+ },
+ {
+  "id": "a69f0288",
+  "de": "registro.cpp",
+  "texto": "Emergency stop"
+ },
+ {
+  "id": "eba0319e",
+  "de": "registro.cpp",
+  "texto": "Track power off"
+ },
+ {
+  "id": "6f2bd02f",
+  "de": "registro.cpp",
+  "texto": "Short circuit on the track"
+ },
+ {
+  "id": "75ff994f",
+  "de": "tele.html",
+  "texto": "min(100%,{0}px)"
+ },
+ {
+  "id": "6b6cf2d9",
+  "de": "tele.html",
+  "texto": "Running forwards"
+ },
+ {
+  "id": "7903d56e",
+  "de": "tele.html",
+  "texto": "Running in reverse"
+ },
+ {
+  "id": "37c4a2c6",
+  "de": "tele.html",
+  "texto": "Our trains"
+ },
+ {
+  "id": "88e6b09b",
+  "de": "index.html",
+  "texto": "2-digit"
+ },
+ {
+  "id": "029b393a",
+  "de": "tele.html",
+  "texto": "Reload the page and sign in with your username."
+ },
+ {
+  "id": "71dfd49e",
+  "de": "tele.html",
+  "texto": "No connection to the board"
+ },
+ {
+  "id": "b3b8fac3",
+  "de": "index.html",
+  "texto": "WiFi networks found"
+ },
+ {
+  "id": "71732b6b",
+  "de": "index.html",
+  "texto": "Z21 command stations found"
+ },
+ {
+  "id": "2ebadfe5",
+  "de": "index.html",
+  "texto": "Tren · Settings"
+ },
+ {
+  "id": "81a821c6",
+  "de": "index.html",
+  "texto": "Reading saved settings."
+ },
+ {
+  "id": "1f3719e5",
+  "de": "index.html",
+  "texto": "Try again"
+ },
+ {
+  "id": "87cf2a84",
+  "de": "index.html",
+  "texto": "Status"
+ },
+ {
+  "id": "feeb9a4d",
+  "de": "index.html",
+  "texto": "Waiting for data…"
+ },
+ {
+  "id": "adec7b4f",
+  "de": "index.html",
+  "texto": "Retry"
+ },
+ {
+  "id": "ea1bd070",
+  "de": "index.html",
+  "texto": "Wired"
+ },
+ {
+  "id": "89c85114",
+  "de": "index.html",
+  "texto": "Board IP address"
+ },
+ {
+  "id": "a8df7b67",
+  "de": "index.html",
+  "texto": "MAC"
+ },
+ {
+  "id": "ba2e481e",
+  "de": "index.html",
+  "texto": "No wired connection. Check the cable and the Z21 power supply."
+ },
+ {
+  "id": "8f8ef948",
+  "de": "index.html",
+  "texto": "WiFi"
+ },
+ {
+  "id": "cc9db3a7",
+  "de": "index.html",
+  "texto": "Network"
+ },
+ {
+  "id": "ea424d38",
+  "de": "index.html",
+  "texto": "IP"
+ },
+ {
+  "id": "c6118009",
+  "de": "index.html",
+  "texto": "Signal"
+ },
+ {
+  "id": "b3a01bef",
+  "de": "index.html",
+  "texto": "Model"
+ },
+ {
+  "id": "af05ae6a",
+  "de": "index.html",
+  "texto": "Track"
+ },
+ {
+  "id": "df12789a",
+  "de": "index.html",
+  "texto": "Temperature"
+ },
+ {
+  "id": "dba6a468",
+  "de": "index.html",
+  "texto": "Setup access point active"
+ },
+ {
+  "id": "0798d534",
+  "de": "index.html",
+  "texto": "Some changes require a restart."
+ },
+ {
+  "id": "e5cbd9fb",
+  "de": "index.html",
+  "texto": "After restarting, open"
+ },
+ {
+  "id": "105355d4",
+  "de": "index.html",
+  "texto": "the settings page"
+ },
+ {
+  "id": "c632c050",
+  "de": "index.html",
+  "texto": "using your home WiFi."
+ },
+ {
+  "id": "1bf8a349",
+  "de": "index.html",
+  "texto": "Restart now"
+ },
+ {
+  "id": "325ae6f2",
+  "de": "index.html",
+  "texto": "WiFi settings"
+ },
+ {
+  "id": "8f3c4a01",
+  "de": "index.html",
+  "texto": "Enable WiFi"
+ },
+ {
+  "id": "24f1f779",
+  "de": "index.html",
+  "texto": "Connect the board to your home network. The IP address is assigned automatically."
+ },
+ {
+  "id": "27a6f97c",
+  "de": "index.html",
+  "texto": "Scan for networks"
+ },
+ {
+  "id": "4746af62",
+  "de": "index.html",
+  "texto": "Network name (SSID)"
+ },
+ {
+  "id": "b2488e65",
+  "de": "index.html",
+  "texto": "You can also enter the name of a hidden network. 1 to 32 bytes."
+ },
+ {
+  "id": "58426278",
+  "de": "index.html",
+  "texto": "WiFi password"
+ },
+ {
+  "id": "906dc617",
+  "de": "index.html",
+  "texto": "Show"
+ },
+ {
+  "id": "48665e96",
+  "de": "index.html",
+  "texto": "Open network (no password)"
+ },
+ {
+  "id": "8f5541f6",
+  "de": "index.html",
+  "texto": "Saving will remove the previous WiFi password."
+ },
+ {
+  "id": "3ab2bde1",
+  "de": "index.html",
+  "texto": "Save WiFi settings"
+ },
+ {
+  "id": "6c31dca5",
+  "de": "index.html",
+  "texto": "Z21 settings"
+ },
+ {
+  "id": "040d25fe",
+  "de": "index.html",
+  "texto": "The Z21 connects directly to the board via an Ethernet cable, without a router."
+ },
+ {
+  "id": "ea0c1f11",
+  "de": "index.html",
+  "texto": "Active command station"
+ },
+ {
+  "id": "2543ce44",
+  "de": "index.html",
+  "texto": "Command station name"
+ },
+ {
+  "id": "a49bf6f8",
+  "de": "index.html",
+  "texto": "Z21 IP address"
+ },
+ {
+  "id": "846c0abd",
+  "de": "index.html",
+  "texto": "Remove this command station"
+ },
+ {
+  "id": "3959401e",
+  "de": "index.html",
+  "texto": "Find the Z21"
+ },
+ {
+  "id": "980a92c1",
+  "de": "index.html",
+  "texto": "Advanced"
+ },
+ {
+  "id": "c080c76c",
+  "de": "index.html",
+  "texto": "Static IP address for the wired connection. The board and the Z21 must have different addresses on the same subnet."
+ },
+ {
+  "id": "4a33de53",
+  "de": "index.html",
+  "texto": "Board Ethernet IP address"
+ },
+ {
+  "id": "358838e6",
+  "de": "index.html",
+  "texto": "Subnet mask"
+ },
+ {
+  "id": "f194f57a",
+  "de": "index.html",
+  "texto": "Save Z21 settings"
+ },
+ {
+  "id": "db6690b1",
+  "de": "index.html",
+  "texto": "Background and language"
+ },
+ {
+  "id": "2ae880e4",
+  "de": "index.html",
+  "texto": "Changes only apply to this device. Automatic mode follows your device settings."
+ },
+ {
+  "id": "58506a9a",
+  "de": "index.html",
+  "texto": "Board settings"
+ },
+ {
+  "id": "9661c631",
+  "de": "index.html",
+  "texto": "Board"
+ },
+ {
+  "id": "61721314",
+  "de": "index.html",
+  "texto": "Web access"
+ },
+ {
+  "id": "83a7ab9f",
+  "de": "index.html",
+  "texto": "Board name"
+ },
+ {
+  "id": "723b8ed7",
+  "de": "index.html",
+  "texto": "1 to 24 lower-case letters, numbers or hyphens. No hyphens at the start or end."
+ },
+ {
+  "id": "d31b2b4a",
+  "de": "index.html",
+  "texto": "Web password"
+ },
+ {
+  "id": "c009c6e8",
+  "de": "index.html",
+  "texto": "Remove web password"
+ },
+ {
+  "id": "34937ccd",
+  "de": "index.html",
+  "texto": "Admin password"
+ },
+ {
+  "id": "812fa714",
+  "de": "index.html",
+  "texto": "Save board settings"
+ },
+ {
+  "id": "2e3a450a",
+  "de": "index.html",
+  "texto": "Update software"
+ },
+ {
+  "id": "43ee7e25",
+  "de": "index.html",
+  "texto": "Your current version is"
+ },
+ {
+  "id": "2f7925a7",
+  "de": "index.html",
+  "texto": ". With the trains stopped, check for a new version online or select the update file (.zip or .bin)."
+ },
+ {
+  "id": "bd8ece61",
+  "de": "index.html",
+  "texto": "Check for updates"
+ },
+ {
+  "id": "a4b9b18a",
+  "de": "index.html",
+  "texto": "Download and install"
+ },
+ {
+  "id": "f6b60c9d",
+  "de": "index.html",
+  "texto": "Layout backup"
+ },
+ {
+  "id": "a2c2702e",
+  "de": "index.html",
+  "texto": "A file containing the blocks, detector inputs, points, routes and programmes saved on the board. It excludes passwords and network settings."
+ },
+ {
+  "id": "4cbbf348",
+  "de": "index.html",
+  "texto": "Download backup"
+ },
+ {
+  "id": "9ac4c59f",
+  "de": "index.html",
+  "texto": "Restore backup"
+ },
+ {
+  "id": "3a26c308",
+  "de": "index.html",
+  "texto": "Alerts since power-up"
+ },
+ {
+  "id": "31d76eea",
+  "de": "index.html",
+  "texto": "Download diagnostics"
+ },
+ {
+  "id": "4b0471d7",
+  "de": "index.html",
+  "texto": "A text file containing the microSD log and the status of the board and the Z21. It excludes passwords and the WiFi network name."
+ },
+ {
+  "id": "d7ebb100",
+  "de": "index.html",
+  "texto": "microSD card"
+ },
+ {
+  "id": "e0de0552",
+  "de": "index.html",
+  "texto": "No data yet."
+ },
+ {
+  "id": "465d15cc",
+  "de": "index.html",
+  "texto": "Format"
+ },
+ {
+  "id": "b157a132",
+  "de": "index.html",
+  "texto": "Restart the board"
+ },
+ {
+  "id": "4d2ae9eb",
+  "de": "index.html",
+  "texto": "Your saved settings will be kept."
+ },
+ {
+  "id": "8e25a0e3",
+  "de": "index.html",
+  "texto": "Restart"
+ },
+ {
+  "id": "9951783a",
+  "de": "index.html",
+  "texto": "Factory reset"
+ },
+ {
+  "id": "fa8e1613",
+  "de": "index.html",
+  "texto": "Erases all settings and restarts the board. A new access point password will be generated and made available via the USB serial port."
+ },
+ {
+  "id": "a3681c2b",
+  "de": "index.html",
+  "texto": "Erase settings"
+ },
+ {
+  "id": "7ebf808c",
+  "de": "index.html",
+  "texto": "Unsaved changes will be lost."
+ },
+ {
+  "id": "f5ef42c1",
+  "de": "index.html",
+  "texto": "Type BORRAR to confirm"
+ },
+ {
+  "id": "6abde46a",
+  "de": "index.html",
+  "texto": "badge{0}"
+ },
+ {
+  "id": "97343e03",
+  "de": "index.html",
+  "texto": "The board is not responding. Check the connection and try again."
+ },
+ {
+  "id": "f000bec5",
+  "de": "index.html",
+  "texto": "Cancelled"
+ },
+ {
+  "id": "ef94890d",
+  "de": "index.html",
+  "texto": "X-Tren"
+ },
+ {
+  "id": "77d12b97",
+  "de": "index.html",
+  "texto": "Content-Type"
+ },
+ {
+  "id": "3573679b",
+  "de": "index.html",
+  "texto": "Check the details you entered."
+ },
+ {
+  "id": "7b3a62b3",
+  "de": "index.html",
+  "texto": "The web password is required."
+ },
+ {
+  "id": "29814c76",
+  "de": "index.html",
+  "texto": "The board rejected the request."
+ },
+ {
+  "id": "70db0e85",
+  "de": "index.html",
+  "texto": "The data exceeds the 4 KB limit."
+ },
+ {
+  "id": "7bec77b7",
+  "de": "index.html",
+  "texto": "The board could not complete the operation."
+ },
+ {
+  "id": "78dbb954",
+  "de": "index.html",
+  "texto": "The board is busy. Try again."
+ },
+ {
+  "id": "5fd9bef6",
+  "de": "index.html",
+  "texto": "Board error ({0})."
+ },
+ {
+  "id": "eb103f12",
+  "de": "index.html",
+  "texto": "No valid data received from the board."
+ },
+ {
+  "id": "4f58415a",
+  "de": "index.html",
+  "texto": "Hide"
+ },
+ {
+  "id": "8642dc17",
+  "de": "index.html",
+  "texto": "Saved. Type to change it"
+ },
+ {
+  "id": "7691e55d",
+  "de": "index.html",
+  "texto": "The network will be saved without a password."
+ },
+ {
+  "id": "21762b2f",
+  "de": "index.html",
+  "texto": "To switch networks, enter the new network’s password (8 to 63 characters) or tick ‘Open network’."
+ },
+ {
+  "id": "b7b8fcbc",
+  "de": "index.html",
+  "texto": "Saved. Type to change it. 8 to 63 characters."
+ },
+ {
+  "id": "818020de",
+  "de": "index.html",
+  "texto": "8 to 63 characters. If the network has no password, tick ‘Open network’."
+ },
+ {
+  "id": "ca8b1a9e",
+  "de": "index.html",
+  "texto": "The web interface will be accessible without a password."
+ },
+ {
+  "id": "4d82bbff",
+  "de": "index.html",
+  "texto": "{0}8 to 64 characters. Username ‘tren’."
+ },
+ {
+  "id": "6db0e833",
+  "de": "index.html",
+  "texto": "The password is saved."
+ },
+ {
+  "id": "dc074c18",
+  "de": "index.html",
+  "texto": "Optional."
+ },
+ {
+  "id": "048694be",
+  "de": "index.html",
+  "texto": "Web interface protected"
+ },
+ {
+  "id": "84b904e9",
+  "de": "index.html",
+  "texto": "No web password"
+ },
+ {
+  "id": "98ae8ab2",
+  "de": "index.html",
+  "texto": "WiFi address · {0}"
+ },
+ {
+  "id": "8ed8dbab",
+  "de": "index.html",
+  "texto": "no IP address"
+ },
+ {
+  "id": "212eba4c",
+  "de": "index.html",
+  "texto": "Add another command station…"
+ },
+ {
+  "id": "4b9a18b3",
+  "de": "index.html",
+  "texto": "Unnamed"
+ },
+ {
+  "id": "84cf222f",
+  "de": "index.html",
+  "texto": "Username ‘cybermode’. Can change settings. ‘tren’ can only drive trains."
+ },
+ {
+  "id": "510b51a3",
+  "de": "index.html",
+  "texto": "Username ‘cybermode’. Once you set this password, ‘tren’ will only be able to drive trains and only the administrator will be able to change settings."
+ },
+ {
+  "id": "ebc06692",
+  "de": "index.html",
+  "texto": "Unsaved changes"
+ },
+ {
+  "id": "9870b9e5",
+  "de": "index.html",
+  "texto": "Searching…"
+ },
+ {
+  "id": "6b6233d5",
+  "de": "index.html",
+  "texto": "Enter a network name between 1 and 32 bytes long."
+ },
+ {
+  "id": "189bf409",
+  "de": "index.html",
+  "texto": "The WiFi password must be between 8 and 63 bytes long."
+ },
+ {
+  "id": "5ce0fb94",
+  "de": "index.html",
+  "texto": "Enter the password for this network or tick ‘Open network’."
+ },
+ {
+  "id": "78fc7776",
+  "de": "index.html",
+  "texto": "Give the command station a name."
+ },
+ {
+  "id": "a462df80",
+  "de": "index.html",
+  "texto": "Enter a valid IPv4 address."
+ },
+ {
+  "id": "00b48ed5",
+  "de": "index.html",
+  "texto": "Another command station already has that IP address."
+ },
+ {
+  "id": "d4d9714c",
+  "de": "index.html",
+  "texto": "Enter a valid subnet mask that accommodates both addresses."
+ },
+ {
+  "id": "85977003",
+  "de": "index.html",
+  "texto": "The board’s IP address cannot be the network or broadcast address."
+ },
+ {
+  "id": "8c91ac42",
+  "de": "index.html",
+  "texto": "The Z21 must be on the same subnet as the board."
+ },
+ {
+  "id": "6287d5e4",
+  "de": "index.html",
+  "texto": "The Z21’s IP address cannot be the network or broadcast address."
+ },
+ {
+  "id": "f14ba3d9",
+  "de": "index.html",
+  "texto": "The Z21’s IP address must be different from the board’s IP address."
+ },
+ {
+  "id": "b859c51f",
+  "de": "index.html",
+  "texto": "That IP address conflicts with the board’s WiFi IP address ({0})."
+ },
+ {
+  "id": "fac32242",
+  "de": "index.html",
+  "texto": "Use 1 to 24 lower-case letters, digits or hyphens, with no hyphens at either end."
+ },
+ {
+  "id": "99247c2c",
+  "de": "index.html",
+  "texto": "The web password must be between 8 and 64 bytes long."
+ },
+ {
+  "id": "5b1c7867",
+  "de": "index.html",
+  "texto": "The administrator password must be between 8 and 64 bytes long."
+ },
+ {
+  "id": "22136736",
+  "de": "index.html",
+  "texto": "Use a different password from the web password."
+ },
+ {
+  "id": "8601e397",
+  "de": "index.html",
+  "texto": "Black Z21"
+ },
+ {
+  "id": "d61b048b",
+  "de": "index.html",
+  "texto": "Saving…"
+ },
+ {
+  "id": "f8a51fb0",
+  "de": "index.html",
+  "texto": "Could not confirm that the settings were saved."
+ },
+ {
+  "id": "06111673",
+  "de": "index.html",
+  "texto": "Settings saved."
+ },
+ {
+  "id": "2c5765c4",
+  "de": "index.html",
+  "texto": "Restart the board to apply them."
+ },
+ {
+  "id": "280b7695",
+  "de": "index.html",
+  "texto": "If your browser asks you to sign in, use ‘tren’ and the new password."
+ },
+ {
+  "id": "55914568",
+  "de": "index.html",
+  "texto": "From now on, sign in as «cybermode» with your new password to change the settings."
+ },
+ {
+  "id": "a7996907",
+  "de": "index.html",
+  "texto": "Check the highlighted field."
+ },
+ {
+  "id": "b53a8982",
+  "de": "index.html",
+  "texto": "{0} MB"
+ },
+ {
+  "id": "9a27e458",
+  "de": "index.html",
+  "texto": "{0} GB"
+ },
+ {
+  "id": "21a0c7a3",
+  "de": "index.html",
+  "texto": "{0} h {1} min"
+ },
+ {
+  "id": "3f40e738",
+  "de": "index.html",
+  "texto": "{0} min {1} s"
+ },
+ {
+  "id": "cb13b84c",
+  "de": "index.html",
+  "texto": "The status information received is incomplete."
+ },
+ {
+  "id": "8927b6bd",
+  "de": "index.html",
+  "texto": "{0}.local"
+ },
+ {
+  "id": "eea610ff",
+  "de": "index.html",
+  "texto": "Link up"
+ },
+ {
+  "id": "e405ccac",
+  "de": "index.html",
+  "texto": "Link down"
+ },
+ {
+  "id": "e1888363",
+  "de": "index.html",
+  "texto": "Connected"
+ },
+ {
+  "id": "9e1370d7",
+  "de": "index.html",
+  "texto": "Disconnected"
+ },
+ {
+  "id": "d2d691cb",
+  "de": "index.html",
+  "texto": "Responding"
+ },
+ {
+  "id": "a54b21ac",
+  "de": "index.html",
+  "texto": "No response"
+ },
+ {
+  "id": "a615c63e",
+  "de": "index.html",
+  "texto": "On"
+ },
+ {
+  "id": "129d82bb",
+  "de": "index.html",
+  "texto": "Off"
+ },
+ {
+  "id": "cca58449",
+  "de": "index.html",
+  "texto": "Programming"
+ },
+ {
+  "id": "60fa6aed",
+  "de": "index.html",
+  "texto": "Unknown"
+ },
+ {
+  "id": "51474730",
+  "de": "index.html",
+  "texto": "The command station hasn't responded yet."
+ },
+ {
+  "id": "68eba4dd",
+  "de": "index.html",
+  "texto": "Last response {0} ago."
+ },
+ {
+  "id": "e609ebc7",
+  "de": "index.html",
+  "texto": "dated {0}"
+ },
+ {
+  "id": "42269131",
+  "de": "index.html",
+  "texto": "Tren · v{0}"
+ },
+ {
+  "id": "35b246be",
+  "de": "index.html",
+  "texto": "{0} used out of {1}."
+ },
+ {
+  "id": "2ad62376",
+  "de": "index.html",
+  "texto": "A card is inserted, but it can't be read. It needs formatting."
+ },
+ {
+  "id": "800891fd",
+  "de": "index.html",
+  "texto": "No card inserted."
+ },
+ {
+  "id": "e9d78e6c",
+  "de": "index.html",
+  "texto": "Updated at {0}"
+ },
+ {
+  "id": "b05d5711",
+  "de": "index.html",
+  "texto": "{0} Press «Retry» to sign in."
+ },
+ {
+  "id": "37c00af3",
+  "de": "index.html",
+  "texto": "The board isn't responding. We'll try again automatically. The data shown may be out of date."
+ },
+ {
+  "id": "b8775301",
+  "de": "index.html",
+  "texto": "Latest data · {0}"
+ },
+ {
+  "id": "02830bdf",
+  "de": "index.html",
+  "texto": "Open network"
+ },
+ {
+  "id": "eb1fb8af",
+  "de": "index.html",
+  "texto": "Secured network"
+ },
+ {
+  "id": "12125a02",
+  "de": "index.html",
+  "texto": "Serial number {0}"
+ },
+ {
+  "id": "1a74418c",
+  "de": "index.html",
+  "texto": "Responding over the wired connection"
+ },
+ {
+  "id": "9422ec18",
+  "de": "index.html",
+  "texto": "Network selected. To connect without a password, tick «Open network»."
+ },
+ {
+  "id": "24d199b3",
+  "de": "index.html",
+  "texto": "Network selected."
+ },
+ {
+  "id": "a00111a7",
+  "de": "index.html",
+  "texto": "Command station selected. Save the settings to use this address."
+ },
+ {
+  "id": "0c052a59",
+  "de": "index.html",
+  "texto": "The search is taking too long. Try again."
+ },
+ {
+  "id": "3b103b44",
+  "de": "index.html",
+  "texto": "{0}{1} Choose a network."
+ },
+ {
+  "id": "6bc54258",
+  "de": "index.html",
+  "texto": "network found."
+ },
+ {
+  "id": "eaa68d26",
+  "de": "index.html",
+  "texto": "networks found."
+ },
+ {
+  "id": "d2158bcf",
+  "de": "index.html",
+  "texto": "No networks found. You can enter the name manually."
+ },
+ {
+  "id": "3257a917",
+  "de": "index.html",
+  "texto": "{0}{1} Choose a command station."
+ },
+ {
+  "id": "cf4431ed",
+  "de": "index.html",
+  "texto": "command station found."
+ },
+ {
+  "id": "67549a67",
+  "de": "index.html",
+  "texto": "command stations found."
+ },
+ {
+  "id": "9f4a9b61",
+  "de": "index.html",
+  "texto": "No wired connection. Check the Z21 connection."
+ },
+ {
+  "id": "22d2ce20",
+  "de": "index.html",
+  "texto": "No command station is responding over the wired connection. Check that yours is switched on."
+ },
+ {
+  "id": "29d5a706",
+  "de": "index.html",
+  "texto": "No wired connection. Connect the Z21 to the board before searching."
+ },
+ {
+  "id": "fec27f06",
+  "de": "index.html",
+  "texto": "Searching for nearby WiFi networks…"
+ },
+ {
+  "id": "d68e88d8",
+  "de": "index.html",
+  "texto": "Searching for the command station over the wired connection. This may take up to two minutes…"
+ },
+ {
+  "id": "f1046452",
+  "de": "index.html",
+  "texto": "The .zip file is corrupt."
+ },
+ {
+  "id": "2810b882",
+  "de": "index.html",
+  "texto": "The .zip file doesn't contain a program."
+ },
+ {
+  "id": "c9ec2416",
+  "de": "index.html",
+  "texto": "That file is too large to be a Tren program."
+ },
+ {
+  "id": "0131b2ef",
+  "de": "index.html",
+  "texto": "Couldn't open the .zip file."
+ },
+ {
+  "id": "1c5c3ef5",
+  "de": "index.html",
+  "texto": "TREN-FW1"
+ },
+ {
+  "id": "162d2ceb",
+  "de": "index.html",
+  "texto": "That file isn't a Tren program."
+ },
+ {
+  "id": "64c9137b",
+  "de": "index.html",
+  "texto": "{0}version.json"
+ },
+ {
+  "id": "aee006ab",
+  "de": "index.html",
+  "texto": "New version available: {0}"
+ },
+ {
+  "id": "7e1a98d5",
+  "de": "index.html",
+  "texto": "You already have the latest version."
+ },
+ {
+  "id": "f735d62a",
+  "de": "index.html",
+  "texto": "Couldn't check for updates. You need an internet connection."
+ },
+ {
+  "id": "5ab64183",
+  "de": "index.html",
+  "texto": "Downloading version {0}…"
+ },
+ {
+  "id": "bbd177cb",
+  "de": "index.html",
+  "texto": "Could not download the new version."
+ },
+ {
+  "id": "eca7112f",
+  "de": "index.html",
+  "texto": "The downloaded file is not version {0}."
+ },
+ {
+  "id": "e0e07480",
+  "de": "index.html",
+  "texto": "No layouts saved on the board."
+ },
+ {
+  "id": "da717361",
+  "de": "index.html",
+  "texto": "tren-circuitos-{0}.json"
+ },
+ {
+  "id": "9baa68ce",
+  "de": "index.html",
+  "texto": "Backup of 1 layout."
+ },
+ {
+  "id": "5d03850f",
+  "de": "index.html",
+  "texto": "Backup of {0} layouts."
+ },
+ {
+  "id": "317b47d7",
+  "de": "index.html",
+  "texto": "Could not create the backup."
+ },
+ {
+  "id": "755b3a6a",
+  "de": "index.html",
+  "texto": "1 layout restored."
+ },
+ {
+  "id": "27b49369",
+  "de": "index.html",
+  "texto": "{0} layouts restored."
+ },
+ {
+  "id": "3980fab2",
+  "de": "index.html",
+  "texto": "Restored {0} of {1}. {2}"
+ },
+ {
+  "id": "9c76833e",
+  "de": "index.html",
+  "texto": "Replace layouts"
+ },
+ {
+  "id": "a08e1e79",
+  "de": "index.html",
+  "texto": "The backup contains {0}. It will replace any layouts with the same ID. Press ‘Replace layouts’ to continue."
+ },
+ {
+  "id": "540d10d9",
+  "de": "index.html",
+  "texto": "That file is not a Tren layout backup."
+ },
+ {
+  "id": "e2bb4829",
+  "de": "index.html",
+  "texto": "Peaks: {0} on the track, {1} on the Z21 and {2} without responding to web requests."
+ },
+ {
+  "id": "1cd29e5a",
+  "de": "index.html",
+  "texto": "Could not read the alerts."
+ },
+ {
+  "id": "b1779b8c",
+  "de": "index.html",
+  "texto": "The board did not return the log. Sign in as ‘cybermode’ and try again."
+ },
+ {
+  "id": "b0b8a5ea",
+  "de": "index.html",
+  "texto": "X-Long"
+ },
+ {
+  "id": "774cb8fc",
+  "de": "index.html",
+  "texto": "Reading…"
+ },
+ {
+  "id": "540b576f",
+  "de": "index.html",
+  "texto": "no response"
+ },
+ {
+  "id": "80670076",
+  "de": "index.html",
+  "texto": "TREN DIAGNOSTICS"
+ },
+ {
+  "id": "e018a9d4",
+  "de": "index.html",
+  "texto": "Generated on {0} · version {1} dated {2}"
+ },
+ {
+  "id": "828379a6",
+  "de": "index.html",
+  "texto": "== STATUS =="
+ },
+ {
+  "id": "23d716e7",
+  "de": "index.html",
+  "texto": "== DETECTORS =="
+ },
+ {
+  "id": "4edfb4b6",
+  "de": "index.html",
+  "texto": "== SINCE POWER-UP =="
+ },
+ {
+  "id": "5290bf48",
+  "de": "index.html",
+  "texto": "Peaks: {0} A, {1} °C on the Z21, {2} ms without responding to web requests"
+ },
+ {
+  "id": "afe288d4",
+  "de": "index.html",
+  "texto": "== MICROSD LOG =="
+ },
+ {
+  "id": "c67ed527",
+  "de": "index.html",
+  "texto": "No readable microSD card found."
+ },
+ {
+  "id": "94d7a0b1",
+  "de": "index.html",
+  "texto": "Empty."
+ },
+ {
+  "id": "38594432",
+  "de": "index.html",
+  "texto": "tren-diagnostico-{0}.txt"
+ },
+ {
+  "id": "d6258143",
+  "de": "index.html",
+  "texto": "Downloaded without the log: no readable microSD card found."
+ },
+ {
+  "id": "5078442e",
+  "de": "index.html",
+  "texto": "Downloaded."
+ },
+ {
+  "id": "045d1d95",
+  "de": "index.html",
+  "texto": "Could not run diagnostics."
+ },
+ {
+  "id": "01f312f0",
+  "de": "index.html",
+  "texto": "Could not read the file."
+ },
+ {
+  "id": "735ec23c",
+  "de": "index.html",
+  "texto": "The board rejected the firmware ({0})."
+ },
+ {
+  "id": "68d050bc",
+  "de": "index.html",
+  "texto": "The upload was interrupted. The board is still running the previous firmware."
+ },
+ {
+  "id": "ed962353",
+  "de": "index.html",
+  "texto": "{0} dated {1}"
+ },
+ {
+  "id": "e0b06578",
+  "de": "index.html",
+  "texto": "Uploading… 0 %"
+ },
+ {
+  "id": "207fba92",
+  "de": "index.html",
+  "texto": "Uploading… {0} %"
+ },
+ {
+  "id": "338dc7ae",
+  "de": "index.html",
+  "texto": "Checking…"
+ },
+ {
+  "id": "c725f8bf",
+  "de": "index.html",
+  "texto": "Update"
+ },
+ {
+  "id": "521a1470",
+  "de": "index.html",
+  "texto": "Starting the new firmware…"
+ },
+ {
+  "id": "4d2698e1",
+  "de": "index.html",
+  "texto": "This takes half a minute. Don't unplug the board."
+ },
+ {
+  "id": "3062e52a",
+  "de": "index.html",
+  "texto": "Restarting…"
+ },
+ {
+  "id": "1808246c",
+  "de": "index.html",
+  "texto": "Firmware updated"
+ },
+ {
+  "id": "63cab272",
+  "de": "index.html",
+  "texto": "The board is still running the previous firmware"
+ },
+ {
+  "id": "f59b3bd8",
+  "de": "index.html",
+  "texto": "The board is taking a while to come back online"
+ },
+ {
+  "id": "939627a8",
+  "de": "index.html",
+  "texto": "It's now running version {0}."
+ },
+ {
+  "id": "a6af6d26",
+  "de": "index.html",
+  "texto": "The new firmware failed to start properly, so the board reverted to the previous version, which works as usual."
+ },
+ {
+  "id": "0575fd52",
+  "de": "index.html",
+  "texto": "Check that you're on the same WiFi network as the board and reconnect."
+ },
+ {
+  "id": "f78eda88",
+  "de": "index.html",
+  "texto": "Reconnect"
+ },
+ {
+  "id": "33451eb0",
+  "de": "index.html",
+  "texto": "Formatting…"
+ },
+ {
+  "id": "61b73e7b",
+  "de": "index.html",
+  "texto": "Card formatted and empty."
+ },
+ {
+  "id": "032b95e9",
+  "de": "index.html",
+  "texto": "Format the microSD card?"
+ },
+ {
+  "id": "0fedd3ed",
+  "de": "index.html",
+  "texto": "Update the firmware?"
+ },
+ {
+  "id": "59b4829d",
+  "de": "index.html",
+  "texto": "Everything on the card will be erased ({0}). This cannot be undone."
+ },
+ {
+  "id": "33bef779",
+  "de": "index.html",
+  "texto": "{0} used"
+ },
+ {
+  "id": "4f5a009d",
+  "de": "index.html",
+  "texto": "unreadable"
+ },
+ {
+  "id": "24926136",
+  "de": "index.html",
+  "texto": "You’re about to install version {0} of {1}. You currently have version {2}.{3} Your settings will be kept and if the new version fails to start properly, the board will automatically revert to the current version."
+ },
+ {
+  "id": "4ee62848",
+  "de": "index.html",
+  "texto": "Warning: you’ve selected an older version."
+ },
+ {
+  "id": "44b00f72",
+  "de": "index.html",
+  "texto": "danger solid"
+ },
+ {
+  "id": "b2f40380",
+  "de": "index.html",
+  "texto": "Delete all settings?"
+ },
+ {
+  "id": "ba7bc3bd",
+  "de": "index.html",
+  "texto": "Restart the board?"
+ },
+ {
+  "id": "ecde4d02",
+  "de": "index.html",
+  "texto": "Your network settings and saved passwords will be lost. The board will restart with factory settings. This action cannot be undone."
+ },
+ {
+  "id": "2f2d27a0",
+  "de": "index.html",
+  "texto": "The connection will drop briefly. You’ll then be able to access the board over your home WiFi at {0}."
+ },
+ {
+  "id": "0214e2f6",
+  "de": "index.html",
+  "texto": "Type BORRAR exactly as shown."
+ },
+ {
+  "id": "f48076e5",
+  "de": "index.html",
+  "texto": "Deleting…"
+ },
+ {
+  "id": "ec81b6d7",
+  "de": "index.html",
+  "texto": "Settings deleted"
+ },
+ {
+  "id": "422252a1",
+  "de": "index.html",
+  "texto": "Restarting the board…"
+ },
+ {
+  "id": "d1b0c921",
+  "de": "index.html",
+  "texto": "Wait for the Tren-XXXX network to appear. Check its new password via the USB serial port and open http://192.168.4.1 once connected."
+ },
+ {
+  "id": "02ef2a92",
+  "de": "index.html",
+  "texto": "Wait a few seconds and reopen"
+ },
+ {
+  "id": "c96c4be6",
+  "de": "index.html",
+  "texto": "over your home WiFi. If you’re using the access point, reconnect to its network."
+ },
+ {
+  "id": "58734130",
+  "de": "index.html",
+  "texto": "{0} Check the status before trying again."
+ },
+ {
+  "id": "1bbfaaf9",
+  "de": "index.html",
+  "texto": "Protected access"
+ },
+ {
+  "id": "86cf6fb1",
+  "de": "index.html",
+  "texto": "When prompted by your browser, sign in as ‘tren’ or ‘cybermode’ with the corresponding password."
+ },
+ {
+  "id": "37a41222",
+  "de": "index.html",
+  "texto": "Only the administrator can change the settings. Sign in as ‘cybermode’ with the administrator password."
+ },
+ {
+  "id": "e212d6da",
+  "de": "index.html",
+  "texto": "Sign in as administrator"
+ },
+ {
+  "id": "d3d7b33d",
+  "de": "index.html",
+  "texto": "The configuration received is incomplete."
+ },
+ {
+  "id": "39aadc85",
+  "de": "index.html",
+  "texto": "z21 start"
+ },
+ {
+  "id": "1d89ae44",
+  "de": "index.html",
+  "texto": "Unable to connect to the board"
+ },
+ {
+  "id": "0860ff96",
+  "de": "index.html",
+  "texto": "The connection will be retried automatically."
+ },
+ {
+  "id": "a73f3c68",
+  "de": "circuitos.js",
+  "texto": "Lower platform, outer track"
+ },
+ {
+  "id": "d640b89b",
+  "de": "circuitos.js",
+  "texto": "Lower platform, inner track"
+ },
+ {
+  "id": "a4c2ce62",
+  "de": "circuitos.js",
+  "texto": "Lower points, left"
+ },
+ {
+  "id": "cb692dd1",
+  "de": "circuitos.js",
+  "texto": "Lower points, right"
+ },
+ {
+  "id": "1b418e2b",
+  "de": "circuitos.js",
+  "texto": "Oval, left side"
+ },
+ {
+  "id": "5c4b5550",
+  "de": "circuitos.js",
+  "texto": "Oval, back straight"
+ },
+ {
+  "id": "dd09f308",
+  "de": "circuitos.js",
+  "texto": "Oval, right side"
+ },
+ {
+  "id": "1c3a73ec",
+  "de": "circuitos.js",
+  "texto": "Hidden track"
+ },
+ {
+  "id": "3f60fa5f",
+  "de": "circuitos.js",
+  "texto": "Blue incline, first section"
+ },
+ {
+  "id": "ea96692c",
+  "de": "circuitos.js",
+  "texto": "Blue incline, straight"
+ },
+ {
+  "id": "baa972c4",
+  "de": "circuitos.js",
+  "texto": "Blue incline, last section"
+ },
+ {
+  "id": "81214403",
+  "de": "circuitos.js",
+  "texto": "Upper points, right"
+ },
+ {
+  "id": "7ca1e634",
+  "de": "circuitos.js",
+  "texto": "Upper station, track 1"
+ },
+ {
+  "id": "ccb35267",
+  "de": "circuitos.js",
+  "texto": "Upper station, track 2"
+ },
+ {
+  "id": "9c94bd20",
+  "de": "circuitos.js",
+  "texto": "Upper station, track 3"
+ },
+ {
+  "id": "41a8d24d",
+  "de": "circuitos.js",
+  "texto": "Upper points, left"
+ },
+ {
+  "id": "67c626c0",
+  "de": "circuitos.js",
+  "texto": "Upper loop and bridge"
+ },
+ {
+  "id": "533b7305",
+  "de": "circuitos.js",
+  "texto": "Red descent, first section"
+ },
+ {
+  "id": "e66c6a84",
+  "de": "circuitos.js",
+  "texto": "Red descent, straight"
+ },
+ {
+  "id": "65bc6602",
+  "de": "circuitos.js",
+  "texto": "Red descent, last section"
+ },
+ {
+  "id": "bcf19cce",
+  "de": "circuitos.js",
+  "texto": "Hidden track points"
+ },
+ {
+  "id": "b745d0bd",
+  "de": "circuitos.js",
+  "texto": "Lower siding"
+ },
+ {
+  "id": "2ed21072",
+  "de": "circuitos.js",
+  "texto": "Upper siding, inner"
+ },
+ {
+  "id": "7be902d2",
+  "de": "circuitos.js",
+  "texto": "Engine shed 1"
+ },
+ {
+  "id": "8aeb4029",
+  "de": "circuitos.js",
+  "texto": "Engine shed 2"
+ },
+ {
+  "id": "4792b988",
+  "de": "circuitos.js",
+  "texto": "Turntable road 1"
+ },
+ {
+  "id": "afd32236",
+  "de": "circuitos.js",
+  "texto": "Turntable road 2"
+ },
+ {
+  "id": "3587eab5",
+  "de": "circuitos.js",
+  "texto": "Turntable road 3"
+ },
+ {
+  "id": "2b200cb3",
+  "de": "circuitos.js",
+  "texto": "Lower left, outer track"
+ },
+ {
+  "id": "532cb3c7",
+  "de": "circuitos.js",
+  "texto": "Lower left, inner track"
+ },
+ {
+  "id": "46edb8df",
+  "de": "circuitos.js",
+  "texto": "Lower right, inner track"
+ },
+ {
+  "id": "39574d9d",
+  "de": "circuitos.js",
+  "texto": "Lower right, outer track"
+ },
+ {
+  "id": "3f5eeca8",
+  "de": "circuitos.js",
+  "texto": "Hidden track and siding"
+ },
+ {
+  "id": "5ad392e0",
+  "de": "circuitos.js",
+  "texto": "Upper left, entrance"
+ },
+ {
+  "id": "a4fb842f",
+  "de": "circuitos.js",
+  "texto": "Upper left, centre"
+ },
+ {
+  "id": "b675c026",
+  "de": "circuitos.js",
+  "texto": "Top left, turntable"
+ },
+ {
+  "id": "fb71f68b",
+  "de": "circuitos.js",
+  "texto": "Top right, three-way point: towards track 1"
+ },
+ {
+  "id": "2aca967c",
+  "de": "circuitos.js",
+  "texto": "Top right, three-way point: towards track 3"
+ },
+ {
+  "id": "6aa9f57f",
+  "de": "circuitos.js",
+  "texto": "Top right, programming track"
+ },
+ {
+  "id": "63b7ec2a",
+  "de": "circuitos.js",
+  "texto": "Top right, siding"
+ },
+ {
+  "id": "e8df1e91",
+  "de": "programas.js",
+  "texto": "turntable>{0}"
+ },
+ {
+  "id": "5f2bdd46",
+  "de": "programas.js",
+  "texto": "turntable<{0}"
+ },
+ {
+  "id": "d9952a4b",
+  "de": "programas.js",
+  "texto": "_datos"
+ },
+ {
+  "id": "bb56bad5",
+  "de": "programas.js",
+  "texto": "Acceleration must be greater than zero."
+ },
+ {
+  "id": "4180129e",
+  "de": "programas.js",
+  "texto": "The margin must be a non-negative number."
+ },
+ {
+  "id": "908d2e18",
+  "de": "programas.js",
+  "texto": "Block {0} does not exist."
+ },
+ {
+  "id": "2f10756a",
+  "de": "programas.js",
+  "texto": "Starting block {0} is a pointwork section."
+ },
+ {
+  "id": "da2b7bfd",
+  "de": "programas.js",
+  "texto": "You cannot stop in pointwork block {0}."
+ },
+ {
+  "id": "aac78f0b",
+  "de": "programas.js",
+  "texto": "The train does not fit in block {0} with a stopping margin of {1} cm."
+ },
+ {
+  "id": "9ef97b6e",
+  "de": "programas.js",
+  "texto": "Turning"
+ },
+ {
+  "id": "91527407",
+  "de": "programas.js",
+  "texto": "Waiting for the line to clear"
+ },
+ {
+  "id": "204da657",
+  "de": "programas.js",
+  "texto": "Waiting for block {0}"
+ },
+ {
+  "id": "022a3843",
+  "de": "programas.js",
+  "texto": "Waiting for the turntable to turn"
+ },
+ {
+  "id": "a9dab273",
+  "de": "programas.js",
+  "texto": "Waiting for the turntable"
+ },
+ {
+  "id": "e5de314f",
+  "de": "programas.js",
+  "texto": "To reach block {0} in step {1}{2}, the train must cross the turntable, but it does not fit on the bridge ({3} cm)."
+ },
+ {
+  "id": "bc36aa12",
+  "de": "programas.js",
+  "texto": "There is no possible route from block {0} to block {1} in step {2}{3}."
+ },
+ {
+  "id": "8cd1ef93",
+  "de": "programas.js",
+  "texto": "In step {0}{1}, the route requires different settings for two points that move together."
+ },
+ {
+  "id": "70a5352c",
+  "de": "programas.js",
+  "texto": "The program is too complex."
+ },
+ {
+  "id": "6011060e",
+  "de": "programas.js",
+  "texto": "There is not enough continuous track to place the train in starting block {0}."
+ },
+ {
+  "id": "1beb3cb9",
+  "de": "programas.js",
+  "texto": "Train {0}{1}"
+ },
+ {
+  "id": "efcb73f4",
+  "de": "programas.js",
+  "texto": "The train length must be greater than zero."
+ },
+ {
+  "id": "e2b74747",
+  "de": "programas.js",
+  "texto": "Shares starting block {0} with {1}."
+ },
+ {
+  "id": "4274c3b6",
+  "de": "programas.js",
+  "texto": "The speed in step {0}{1} must be greater than zero."
+ },
+ {
+  "id": "cec35384",
+  "de": "programas.js",
+  "texto": "There are no tracks to choose from in step {0}{1}."
+ },
+ {
+  "id": "bbb312ba",
+  "de": "programas.js",
+  "texto": "Destination {0} is a pointwork section."
+ },
+ {
+  "id": "4e7a22a8",
+  "de": "programas.js",
+  "texto": "The duration of step {0}{1} cannot be negative."
+ },
+ {
+  "id": "2746165f",
+  "de": "programas.js",
+  "texto": "Unknown action in step {0}{1}."
+ },
+ {
+  "id": "6cda9810",
+  "de": "programas.js",
+  "texto": "There is no exit from block {0} in the specified direction."
+ },
+ {
+  "id": "e3af2064",
+  "de": "programas.js",
+  "texto": "The loop takes no time and covers no distance."
+ },
+ {
+  "id": "2c627a28",
+  "de": "programas.js",
+  "texto": "Waiting for a free track"
+ },
+ {
+  "id": "2fb546bd",
+  "de": "programas.js",
+  "texto": "Function {0}"
+ },
+ {
+  "id": "f41929e5",
+  "de": "programas.js",
+  "texto": "Scheduled wait"
+ },
+ {
+  "id": "7e2e7a11",
+  "de": "volumen.js",
+  "texto": "Inconsistent file"
+ },
+ {
+  "id": "0eb2d9d7",
+  "de": "volumen.js",
+  "texto": "Invalid descriptor"
+ },
+ {
+  "id": "351ed144",
+  "de": "pie.js",
+  "texto": "A Industriosa"
+ },
+ {
+  "id": "c3e13dc4",
+  "de": "pie.js",
+  "texto": "Tren, by"
+ },
+ {
+  "id": "14c83b6a",
+  "de": "pie.js",
+  "texto": ". Open-source Apache 2.0 licence, with attribution."
+ },
+ {
+  "id": "44603f6a",
+  "de": "pie.js",
+  "texto": "Background"
+ },
+ {
+  "id": "c9c992be",
+  "de": "pie.js",
+  "texto": "Automatic"
+ },
+ {
+  "id": "21f72c3c",
+  "de": "pie.js",
+  "texto": "Light"
+ },
+ {
+  "id": "36c9b4bb",
+  "de": "pie.js",
+  "texto": "Dark"
+ },
+ {
+  "id": "00943388",
+  "de": "pie.js",
+  "texto": "Language"
+ },
+ {
+  "id": "2001ca08",
+  "de": "pie.js",
+  "texto": "Spanish"
+ },
+ {
+  "id": "01e089d8",
+  "de": "pie.js",
+  "texto": "Galician"
+ },
+ {
+  "id": "649df08a",
+  "de": "pie.js",
+  "texto": "English"
+ },
+ {
+  "id": "e3c5291b",
+  "de": "pie.js",
+  "texto": "TV display"
+ },
+ {
+  "id": "e802d434",
+  "de": "pie.js",
+  "texto": "{0} min"
+ },
+ {
+  "id": "b8eaf083",
+  "de": "pie.js",
+  "texto": "less than 1 min"
+ },
+ {
+  "id": "1b9bbc5d",
+  "de": "pie.js",
+  "texto": "ESP32"
+ },
+ {
+  "id": "482fb7aa",
+  "de": "pie.js",
+  "texto": "Temperature: {0} °C"
+ },
+ {
+  "id": "351dfa9b",
+  "de": "pie.js",
+  "texto": "Free RAM: {0} of {1} KB"
+ },
+ {
+  "id": "c33bdaa6",
+  "de": "pie.js",
+  "texto": "Free PSRAM: {0} of {1} MB"
+ },
+ {
+  "id": "ca77d7d2",
+  "de": "pie.js",
+  "texto": "Free flash: {0} of {1} MB"
+ },
+ {
+  "id": "bcf56808",
+  "de": "pie.js",
+  "texto": "WiFi: {0} dBm"
+ },
+ {
+  "id": "f54a07c3",
+  "de": "pie.js",
+  "texto": "Powered on {0} ago"
+ },
+ {
+  "id": "8b89958d",
+  "de": "pie.js",
+  "texto": "Chip temperature. Flash: space for the program and photos. Minimum free RAM since power-up: {0} KB"
+ },
+ {
+  "id": "cdd678af",
+  "de": "trenes.json",
+  "texto": "Renfe Class 2100 / 321 «ALCO» diesel, twin headlights"
+ },
+ {
+  "id": "6f0cf56f",
+  "de": "trenes.json",
+  "texto": "MFTrain"
+ },
+ {
+  "id": "0e0bbe67",
+  "de": "trenes.json",
+  "texto": "N13233DS"
+ },
+ {
+  "id": "35e356eb",
+  "de": "trenes.json",
+  "texto": "Doehler & Haass SD18A with sound (CV 7 = 112)"
+ },
+ {
+  "id": "54595d48",
+  "de": "trenes.json",
+  "texto": "The table in the PDF is for a different version of the sound project. The correct values are those read from the loco. On 19-12-2026 the address was changed from 1 to 10 and the maximum speed (CV 5) from 100 to 90. The master volume was set to 112 as supplied and can be adjusted with F19 and F20. Everything else is as supplied. On 22-12-2026 the volume was matched to the other locos using the horn. The master volume was set to 185 (initially 114, with the microphone less well positioned). The engine volume (CV 331) was also reduced that day from 235 to 132 to match the sound of the 2150. It was later set to 25 %: 93."
+ },
+ {
+  "id": "ceaed797",
+  "de": "trenes.json",
+  "texto": "Engine"
+ },
+ {
+  "id": "a0ded54b",
+  "de": "trenes.json",
+  "texto": "Engine start-up and running sound"
+ },
+ {
+  "id": "c5e12a94",
+  "de": "trenes.json",
+  "texto": "Long horn blast"
+ },
+ {
+  "id": "aa6c9e6a",
+  "de": "trenes.json",
+  "texto": "Short horn blast"
+ },
+ {
+  "id": "756ecf10",
+  "de": "trenes.json",
+  "texto": "Shunting lights and mode"
+ },
+ {
+  "id": "d5d6c1b4",
+  "de": "trenes.json",
+  "texto": "Makes the lights brighter"
+ },
+ {
+  "id": "d7ea3b71",
+  "de": "trenes.json",
+  "texto": "More power"
+ },
+ {
+  "id": "a9a6be86",
+  "de": "trenes.json",
+  "texto": "Tractive effort demand"
+ },
+ {
+  "id": "8e7d1104",
+  "de": "trenes.json",
+  "texto": "Coasting"
+ },
+ {
+  "id": "56e764d5",
+  "de": "trenes.json",
+  "texto": "Closes the throttle: the loco keeps rolling with the engine idling"
+ },
+ {
+  "id": "5f16a996",
+  "de": "trenes.json",
+  "texto": "Whistle"
+ },
+ {
+  "id": "25e4dc37",
+  "de": "trenes.json",
+  "texto": "Stationmaster"
+ },
+ {
+  "id": "08ec52e6",
+  "de": "trenes.json",
+  "texto": "Dynamic brake"
+ },
+ {
+  "id": "420f3727",
+  "de": "trenes.json",
+  "texto": "Brake"
+ },
+ {
+  "id": "31d104fa",
+  "de": "trenes.json",
+  "texto": "Brake button"
+ },
+ {
+  "id": "24db7682",
+  "de": "trenes.json",
+  "texto": "Coupling"
+ },
+ {
+  "id": "b0a1c33c",
+  "de": "trenes.json",
+  "texto": "Coupling link. Also activates shunting mode (CV 44 = 128)"
+ },
+ {
+  "id": "844f6be7",
+  "de": "trenes.json",
+  "texto": "Sander"
+ },
+ {
+  "id": "264ef98c",
+  "de": "trenes.json",
+  "texto": "Fan"
+ },
+ {
+  "id": "e0137102",
+  "de": "trenes.json",
+  "texto": "Brake valve"
+ },
+ {
+  "id": "92cca127",
+  "de": "trenes.json",
+  "texto": "Pre-lubrication"
+ },
+ {
+  "id": "44f2d407",
+  "de": "trenes.json",
+  "texto": "Compressor"
+ },
+ {
+  "id": "9ab1d9ff",
+  "de": "trenes.json",
+  "texto": "Announcement 1"
+ },
+ {
+  "id": "14ab3ede",
+  "de": "trenes.json",
+  "texto": "Announcement 2"
+ },
+ {
+  "id": "534686d3",
+  "de": "trenes.json",
+  "texto": "Volume −"
+ },
+ {
+  "id": "d0b2542b",
+  "de": "trenes.json",
+  "texto": "Volume +"
+ },
+ {
+  "id": "3df959e6",
+  "de": "trenes.json",
+  "texto": "Squeal off"
+ },
+ {
+  "id": "f1152fbb",
+  "de": "trenes.json",
+  "texto": "Turns off brake squeal"
+ },
+ {
+  "id": "79136b6c",
+  "de": "trenes.json",
+  "texto": "Squeal"
+ },
+ {
+  "id": "e5d9950b",
+  "de": "trenes.json",
+  "texto": "Brake squeal"
+ },
+ {
+  "id": "0d1e83d7",
+  "de": "trenes.json",
+  "texto": "Short horn blast 2"
+ },
+ {
+  "id": "dc7369d7",
+  "de": "trenes.json",
+  "texto": "Starting voltage"
+ },
+ {
+  "id": "aed7537d",
+  "de": "trenes.json",
+  "texto": "Acceleration"
+ },
+ {
+  "id": "b62a992a",
+  "de": "trenes.json",
+  "texto": "Deceleration"
+ },
+ {
+  "id": "451ad2ba",
+  "de": "trenes.json",
+  "texto": "Maximum speed"
+ },
+ {
+  "id": "f13940e5",
+  "de": "trenes.json",
+  "texto": "Decoder version"
+ },
+ {
+  "id": "b1b4c3f8",
+  "de": "trenes.json",
+  "texto": "Manufacturer (97 = Doehler & Haass)"
+ },
+ {
+  "id": "576277a3",
+  "de": "trenes.json",
+  "texto": "Motor frequency"
+ },
+ {
+  "id": "beac235d",
+  "de": "trenes.json",
+  "texto": "Long address (high byte)"
+ },
+ {
+  "id": "ca4a90b4",
+  "de": "trenes.json",
+  "texto": "Long address (low byte)"
+ },
+ {
+  "id": "17d2ba93",
+  "de": "trenes.json",
+  "texto": "Consisting"
+ },
+ {
+  "id": "806f281f",
+  "de": "trenes.json",
+  "texto": "Configuration"
+ },
+ {
+  "id": "b1fe9502",
+  "de": "trenes.json",
+  "texto": "F0 forward outputs"
+ },
+ {
+  "id": "9f78918d",
+  "de": "trenes.json",
+  "texto": "F0 reverse outputs"
+ },
+ {
+  "id": "e821b8d6",
+  "de": "trenes.json",
+  "texto": "F4 outputs"
+ },
+ {
+  "id": "441d8f22",
+  "de": "trenes.json",
+  "texto": "F7 outputs"
+ },
+ {
+  "id": "89688493",
+  "de": "trenes.json",
+  "texto": "F10 outputs"
+ },
+ {
+  "id": "5c5841fc",
+  "de": "trenes.json",
+  "texto": "F12 outputs"
+ },
+ {
+  "id": "aa21c263",
+  "de": "trenes.json",
+  "texto": "Speed curve"
+ },
+ {
+  "id": "00567743",
+  "de": "trenes.json",
+  "texto": "Normal light brightness"
+ },
+ {
+  "id": "81a766d2",
+  "de": "trenes.json",
+  "texto": "Alternative light brightness"
+ },
+ {
+  "id": "272662b9",
+  "de": "trenes.json",
+  "texto": "Motor: proportional gain"
+ },
+ {
+  "id": "1116fb9d",
+  "de": "trenes.json",
+  "texto": "Motor: integral gain"
+ },
+ {
+  "id": "2b9d85e1",
+  "de": "trenes.json",
+  "texto": "Motor: measurement period"
+ },
+ {
+  "id": "8f1bec8e",
+  "de": "trenes.json",
+  "texto": "Motor: pulse width"
+ },
+ {
+  "id": "3a32fb2a",
+  "de": "trenes.json",
+  "texto": "Shunting speed"
+ },
+ {
+  "id": "a8cc7f4c",
+  "de": "trenes.json",
+  "texto": "Engine sound F key"
+ },
+ {
+  "id": "b97058b7",
+  "de": "trenes.json",
+  "texto": "Brake squeal F key"
+ },
+ {
+  "id": "ae818a83",
+  "de": "trenes.json",
+  "texto": "Long horn F key"
+ },
+ {
+  "id": "14be1670",
+  "de": "trenes.json",
+  "texto": "Brake valve F key"
+ },
+ {
+  "id": "89637e72",
+  "de": "trenes.json",
+  "texto": "Whistle F key"
+ },
+ {
+  "id": "94ec70e2",
+  "de": "trenes.json",
+  "texto": "Short horn 2 F key"
+ },
+ {
+  "id": "1959daa2",
+  "de": "trenes.json",
+  "texto": "Fan F key"
+ },
+ {
+  "id": "bda906e0",
+  "de": "trenes.json",
+  "texto": "Coupling F key"
+ },
+ {
+  "id": "8110c49e",
+  "de": "trenes.json",
+  "texto": "Pre-lubrication F key"
+ },
+ {
+  "id": "3db4f107",
+  "de": "trenes.json",
+  "texto": "Compressor F key"
+ },
+ {
+  "id": "644ec11f",
+  "de": "trenes.json",
+  "texto": "Sander F key"
+ },
+ {
+  "id": "eed6f4a3",
+  "de": "trenes.json",
+  "texto": "Dynamic brake F key"
+ },
+ {
+  "id": "7c636335",
+  "de": "trenes.json",
+  "texto": "Short horn F key"
+ },
+ {
+  "id": "525a2657",
+  "de": "trenes.json",
+  "texto": "Sequence 14 F key"
+ },
+ {
+  "id": "94b13693",
+  "de": "trenes.json",
+  "texto": "Announcement 1 F key"
+ },
+ {
+  "id": "b55d0701",
+  "de": "trenes.json",
+  "texto": "Announcement 2 F key"
+ },
+ {
+  "id": "3ca720c8",
+  "de": "trenes.json",
+  "texto": "Engine volume"
+ },
+ {
+  "id": "7548b6d1",
+  "de": "trenes.json",
+  "texto": "Brake squeal volume"
+ },
+ {
+  "id": "0535183f",
+  "de": "trenes.json",
+  "texto": "Long horn volume"
+ },
+ {
+  "id": "66d86740",
+  "de": "trenes.json",
+  "texto": "Brake valve volume"
+ },
+ {
+  "id": "539efb78",
+  "de": "trenes.json",
+  "texto": "Whistle volume"
+ },
+ {
+  "id": "2d35dafd",
+  "de": "trenes.json",
+  "texto": "Short horn 2 volume"
+ },
+ {
+  "id": "b63e65f7",
+  "de": "trenes.json",
+  "texto": "Fan volume"
+ },
+ {
+  "id": "e797afd2",
+  "de": "trenes.json",
+  "texto": "Coupling volume"
+ },
+ {
+  "id": "d5869b25",
+  "de": "trenes.json",
+  "texto": "Pre-lubrication volume"
+ },
+ {
+  "id": "5749e840",
+  "de": "trenes.json",
+  "texto": "Compressor volume"
+ },
+ {
+  "id": "734a8cbf",
+  "de": "trenes.json",
+  "texto": "Sander volume"
+ },
+ {
+  "id": "7752ebfe",
+  "de": "trenes.json",
+  "texto": "Dynamic brake volume"
+ },
+ {
+  "id": "a519b662",
+  "de": "trenes.json",
+  "texto": "Short horn volume"
+ },
+ {
+  "id": "fade56ee",
+  "de": "trenes.json",
+  "texto": "Announcement 1 volume"
+ },
+ {
+  "id": "edad16bd",
+  "de": "trenes.json",
+  "texto": "Announcement 2 volume"
+ },
+ {
+  "id": "b209a686",
+  "de": "trenes.json",
+  "texto": "Brake squeal: minimum speed"
+ },
+ {
+  "id": "92aa27ed",
+  "de": "trenes.json",
+  "texto": "Brake squeal: start speed"
+ },
+ {
+  "id": "f6d68761",
+  "de": "trenes.json",
+  "texto": "Brake squeal: end"
+ },
+ {
+  "id": "0ae8fe87",
+  "de": "trenes.json",
+  "texto": "Brake squeal: delay"
+ },
+ {
+  "id": "c02a53ae",
+  "de": "trenes.json",
+  "texto": "Brake squeal: minimum steps"
+ },
+ {
+  "id": "0f7055d0",
+  "de": "trenes.json",
+  "texto": "Volume down F key"
+ },
+ {
+  "id": "0d9be306",
+  "de": "trenes.json",
+  "texto": "Volume up F key"
+ },
+ {
+  "id": "7714f6ef",
+  "de": "trenes.json",
+  "texto": "Mute brake squeal F key"
+ },
+ {
+  "id": "7a22e8e9",
+  "de": "trenes.json",
+  "texto": "Coasting F key"
+ },
+ {
+  "id": "056a3fb2",
+  "de": "trenes.json",
+  "texto": "Increased load F key"
+ },
+ {
+  "id": "f6886eb3",
+  "de": "trenes.json",
+  "texto": "Brake F key"
+ },
+ {
+  "id": "dfebb678",
+  "de": "trenes.json",
+  "texto": "Alsa diesel 321-050-7 «ALCO», exclusive to Club MFTrain"
+ },
+ {
+  "id": "17892dbd",
+  "de": "trenes.json",
+  "texto": "Doehler & Haass sound decoder (CV 7 = 112, same as the 321)"
+ },
+ {
+  "id": "76ee4a8c",
+  "de": "trenes.json",
+  "texto": "Originally supplied as an analogue model, it was later fitted with a sound decoder. It has the same settings as the 321. On 19-12-2026, the address was changed from 3 to 11, the maximum speed (CV 5) was reduced from 100 to 90 to match the 321, and the master volume was reduced from its original setting of 224 to 128. You can adjust it with F19 and F20. All other settings are as supplied. Length over buffers is 115.8 mm. On 22-12-2026, the master volume was set to 128 to match the horn volume of the other locos. It was later set to 25 %: 64."
+ },
+ {
+  "id": "78d0188f",
+  "de": "trenes.json",
+  "texto": "SETG Vectron electric loco 193 736-6 in «Marco Polo» livery"
+ },
+ {
+  "id": "100cafff",
+  "de": "trenes.json",
+  "texto": "Fleischmann"
+ },
+ {
+  "id": "a776971d",
+  "de": "trenes.json",
+  "texto": "Zimo MS580N18 sound decoder, Next18 (version 4.230)"
+ },
+ {
+  "id": "1c6affa8",
+  "de": "trenes.json",
+  "texto": "All settings are at their factory defaults except the address (supplied as 2 and changed to 12 on 19-12-2026) and the master volume, which was set to 35 when supplied (factory default 85). You can adjust it with F21 and F22. The loco does not respond to CV read requests on the main (RailCom), so use the icon next to the volume in Throttles to refresh the reading. Length over buffers is 119 mm. On 22-12-2026, the master volume was set to 74 to match the horn volume of the other locos. It was later set to 25 %: 37."
+ },
+ {
+  "id": "7934ccf2",
+  "de": "trenes.json",
+  "texto": "Running sound"
+ },
+ {
+  "id": "24ef4352",
+  "de": "trenes.json",
+  "texto": "High-tone horn"
+ },
+ {
+  "id": "d8c78724",
+  "de": "trenes.json",
+  "texto": "Low-tone horn"
+ },
+ {
+  "id": "77e65bcd",
+  "de": "trenes.json",
+  "texto": "Full beam headlights"
+ },
+ {
+  "id": "d977e1cc",
+  "de": "trenes.json",
+  "texto": "Coupling and uncoupling (sound)"
+ },
+ {
+  "id": "6baff9b4",
+  "de": "trenes.json",
+  "texto": "Inertia off"
+ },
+ {
+  "id": "25e40a44",
+  "de": "trenes.json",
+  "texto": "On: starts and stops without momentum. Off: uses CV 3 and 4"
+ },
+ {
+  "id": "3afc62b7",
+  "de": "trenes.json",
+  "texto": "White tail light"
+ },
+ {
+  "id": "1826f615",
+  "de": "trenes.json",
+  "texto": "Replaces the two red tail lights with a single white one (bottom right)"
+ },
+ {
+  "id": "1f0d59d7",
+  "de": "trenes.json",
+  "texto": "Shunting"
+ },
+ {
+  "id": "57c6438a",
+  "de": "trenes.json",
+  "texto": "Runs at half speed"
+ },
+ {
+  "id": "721e674b",
+  "de": "trenes.json",
+  "texto": "Mute"
+ },
+ {
+  "id": "e4571380",
+  "de": "trenes.json",
+  "texto": "Cab 2 lights"
+ },
+ {
+  "id": "00a238e8",
+  "de": "trenes.json",
+  "texto": "Headlights at the cab 2 end"
+ },
+ {
+  "id": "b35c1f42",
+  "de": "trenes.json",
+  "texto": "Cab 1 lights"
+ },
+ {
+  "id": "0b5cbe48",
+  "de": "trenes.json",
+  "texto": "Headlights at the cab 1 end"
+ },
+ {
+  "id": "fa654f92",
+  "de": "trenes.json",
+  "texto": "Low and short"
+ },
+ {
+  "id": "a6a08696",
+  "de": "trenes.json",
+  "texto": "Passing goods train"
+ },
+ {
+  "id": "bb46c6f5",
+  "de": "trenes.json",
+  "texto": "Sound of a goods train passing"
+ },
+ {
+  "id": "17e03e1c",
+  "de": "trenes.json",
+  "texto": "Cab door"
+ },
+ {
+  "id": "158623b5",
+  "de": "trenes.json",
+  "texto": "Open and close"
+ },
+ {
+  "id": "dd85a671",
+  "de": "trenes.json",
+  "texto": "Fault warning"
+ },
+ {
+  "id": "c9976381",
+  "de": "trenes.json",
+  "texto": "Cab announcement in German"
+ },
+ {
+  "id": "db9c279f",
+  "de": "trenes.json",
+  "texto": "Train control warning"
+ },
+ {
+  "id": "8c5cbcbd",
+  "de": "trenes.json",
+  "texto": "Cab announcement about train control in German"
+ },
+ {
+  "id": "d7895e4a",
+  "de": "trenes.json",
+  "texto": "Sifa horn"
+ },
+ {
+  "id": "70ed1739",
+  "de": "trenes.json",
+  "texto": "Warning from the German driver's vigilance system"
+ },
+ {
+  "id": "a3cb3ca4",
+  "de": "trenes.json",
+  "texto": "Hard braking"
+ },
+ {
+  "id": "3996e4da",
+  "de": "trenes.json",
+  "texto": "Emergency braking with warnings"
+ },
+ {
+  "id": "33caaf38",
+  "de": "trenes.json",
+  "texto": "Maximum speed (out of 255)"
+ },
+ {
+  "id": "a28d661b",
+  "de": "trenes.json",
+  "texto": "Mid-range speed"
+ },
+ {
+  "id": "040b6b74",
+  "de": "trenes.json",
+  "texto": "Manufacturer (145 = Zimo)"
+ },
+ {
+  "id": "fc2d1401",
+  "de": "trenes.json",
+  "texto": "Analogue functions F1–F8"
+ },
+ {
+  "id": "4a2ccdec",
+  "de": "trenes.json",
+  "texto": "Analogue functions F0 and F9–F12"
+ },
+ {
+  "id": "56d89848",
+  "de": "trenes.json",
+  "texto": "Light dimming"
+ },
+ {
+  "id": "cb437e99",
+  "de": "trenes.json",
+  "texto": "Decoder minor version"
+ },
+ {
+  "id": "e5f5872c",
+  "de": "trenes.json",
+  "texto": "Brake squeal threshold"
+ },
+ {
+  "id": "60aa1599",
+  "de": "trenes.json",
+  "texto": "Renfe diesel 340-020-3, running number 4020"
+ },
+ {
+  "id": "0dff7243",
+  "de": "trenes.json",
+  "texto": "IV-V"
+ },
+ {
+  "id": "bd92b556",
+  "de": "trenes.json",
+  "texto": "Zimo MX648 with sound, NEM 651 (version 40.22)"
+ },
+ {
+  "id": "d7b94874",
+  "de": "trenes.json",
+  "texto": "The CVs listed on the Fleischmann sheet are at their factory settings, apart from the address (supplied as 4, changed to 13 on 19-12-2026) and the master volume, which was set to 65 on arrival (factory setting 52) and can be adjusted with F20 and F21. 65 is the maximum: F20 won't go any higher (CV 395) and, according to Zimo, higher settings cause distortion and may damage the loudspeaker. The decoder already limits the speed (CV 5 = 160 out of 255). Length over buffers is 115 mm. On 22-12-2026 the horn volume was matched to the other locos by setting the master volume to 40. It was later set to 25%: 20."
+ },
+ {
+  "id": "435161eb",
+  "de": "trenes.json",
+  "texto": "Guard's whistle"
+ },
+ {
+  "id": "7a46f1a7",
+  "de": "trenes.json",
+  "texto": "Shunting mode"
+ },
+ {
+  "id": "dfec7cb9",
+  "de": "trenes.json",
+  "texto": "Engine 2 only"
+ },
+ {
+  "id": "e60949b3",
+  "de": "trenes.json",
+  "texto": "Only with F1 on and the loco stationary"
+ },
+ {
+  "id": "e7e9af43",
+  "de": "trenes.json",
+  "texto": "Half speed"
+ },
+ {
+  "id": "737226e8",
+  "de": "trenes.json",
+  "texto": "Coasting"
+ },
+ {
+  "id": "97e0abae",
+  "de": "trenes.json",
+  "texto": "Only with F1 on and the loco moving"
+ },
+ {
+  "id": "22ba3029",
+  "de": "trenes.json",
+  "texto": "Flange squeal"
+ },
+ {
+  "id": "6d5e879d",
+  "de": "trenes.json",
+  "texto": "Platform announcement"
+ },
+ {
+  "id": "efbb596f",
+  "de": "trenes.json",
+  "texto": "In Spanish"
+ },
+ {
+  "id": "dad73864",
+  "de": "trenes.json",
+  "texto": "PA announcement"
+ },
+ {
+  "id": "f67a6f98",
+  "de": "trenes.json",
+  "texto": "Door"
+ },
+ {
+  "id": "ecc7fadb",
+  "de": "trenes.json",
+  "texto": "Auxiliary diesel"
+ },
+ {
+  "id": "dcfa8550",
+  "de": "trenes.json",
+  "texto": "Valve"
+ },
+ {
+  "id": "597adb41",
+  "de": "trenes.json",
+  "texto": "Motor reference voltage"
+ },
+ {
+  "id": "71224186",
+  "de": "trenes.json",
+  "texto": "Volume up button limit"
+ },
+ {
+  "id": "97409e28",
+  "de": "trenes.json",
+  "texto": "DB AG electric loco BR 140 037-3, from the starter set with z21 start and three hopper wagons"
+ },
+ {
+  "id": "a5df312d",
+  "de": "trenes.json",
+  "texto": "V-VI"
+ },
+ {
+  "id": "69eeb6b2",
+  "de": "trenes.json",
+  "texto": "Zimo MX617 without sound, NEM 651 (version 40.20)"
+ },
+ {
+  "id": "dd6f28c9",
+  "de": "trenes.json",
+  "texto": "No sound. The address was changed from 3 to 20 on 19-12-2026. It came with a speed limit (CV 5 = 60, factory setting 220) and increased momentum. The factory settings were tested on 20-12-2026, but the loco ran too fast, so the original settings were restored."
+ },
+ {
+  "id": "e0ba19d9",
+  "de": "trenes.json",
+  "texto": "Disables gradual acceleration and braking"
+ },
+ {
+  "id": "8e236542",
+  "de": "trenes.json",
+  "texto": "Shunting options"
+ },
+ {
+  "id": "02ef4bf9",
+  "de": "trenes.json",
+  "texto": "Half-speed key"
+ },
+ {
+  "id": "7db9ea06",
+  "de": "trenes.json",
+  "texto": "Momentum override key"
+ },
+ {
+  "id": "5b0c8903",
+  "de": "trenes.json",
+  "texto": "Decoder model (177 = MX617)"
+ },
+ {
+  "id": "cb55085b",
+  "de": "ajustes.cpp",
+  "texto": "Expected a string."
+ },
+ {
+  "id": "ee08c4cb",
+  "de": "ajustes.cpp",
+  "texto": "The text contains invalid characters."
+ },
+ {
+  "id": "2ec3dd6a",
+  "de": "ajustes.cpp",
+  "texto": "Not enough memory."
+ },
+ {
+  "id": "128b48f8",
+  "de": "ajustes.cpp",
+  "texto": "Expected a JSON object."
+ },
+ {
+  "id": "47f8ea70",
+  "de": "ajustes.cpp",
+  "texto": "The name must be between 1 and 24 characters long and must not start or end with a hyphen."
+ },
+ {
+  "id": "19ff8860",
+  "de": "ajustes.cpp",
+  "texto": "Use only lower-case letters, numbers and hyphens."
+ },
+ {
+  "id": "847b91ea",
+  "de": "ajustes.cpp",
+  "texto": "The WiFi network name must be between 1 and 32 bytes long."
+ },
+ {
+  "id": "6431bfd6",
+  "de": "ajustes.cpp",
+  "texto": "The WiFi password must be blank or between 8 and 63 bytes long."
+ },
+ {
+  "id": "e8bf6296",
+  "de": "ajustes.cpp",
+  "texto": "The web password must be blank or between 8 and 64 bytes long."
+ },
+ {
+  "id": "b5e405df",
+  "de": "ajustes.cpp",
+  "texto": "The board's IPv4 address is invalid."
+ },
+ {
+  "id": "477c54a5",
+  "de": "ajustes.cpp",
+  "texto": "The subnet mask is invalid."
+ },
+ {
+  "id": "78e3d093",
+  "de": "ajustes.cpp",
+  "texto": "The subnet mask must be contiguous and allow at least two devices."
+ },
+ {
+  "id": "759abad3",
+  "de": "ajustes.cpp",
+  "texto": "The Z21's IPv4 address is invalid."
+ },
+ {
+  "id": "3ed69986",
+  "de": "ajustes.cpp",
+  "texto": "The board cannot use the network or broadcast address."
+ },
+ {
+  "id": "f0730ad6",
+  "de": "ajustes.cpp",
+  "texto": "The Z21 must be on the same subnet as the wired connection."
+ },
+ {
+  "id": "b1b6c959",
+  "de": "ajustes.cpp",
+  "texto": "The Z21 cannot use the network or broadcast address."
+ },
+ {
+  "id": "d2c2dd79",
+  "de": "ajustes.cpp",
+  "texto": "The Z21 and the board must have different addresses."
+ },
+ {
+  "id": "bb1bc05a",
+  "de": "ajustes.cpp",
+  "texto": "The configuration must be a JSON object."
+ },
+ {
+  "id": "f63bf2df",
+  "de": "ajustes.cpp",
+  "texto": "Enter true or false."
+ },
+ {
+  "id": "96d50d49",
+  "de": "ajustes.cpp",
+  "texto": "You can save between 1 and 4 command stations."
+ },
+ {
+  "id": "9a7b18c1",
+  "de": "ajustes.cpp",
+  "texto": "The command station name must be between 1 and 40 bytes long."
+ },
+ {
+  "id": "6fb60f72",
+  "de": "ajustes.cpp",
+  "texto": "The admin password must be between 8 and 64 bytes long."
+ },
+ {
+  "id": "418ad573",
+  "de": "central.cpp",
+  "texto": "Z21 XL"
+ },
+ {
+  "id": "6ecfc3ff",
+  "de": "main.cpp",
+  "texto": "Something is running."
+ },
+ {
+  "id": "8442b146",
+  "de": "programa.cpp",
+  "texto": "The page and actualizacion.py look for the record at offset 288"
+ },
+ {
+  "id": "8aa6f04a",
+  "de": "programa.cpp",
+  "texto": "The file was not received correctly. Try again."
+ },
+ {
+  "id": "7e8b9eaf",
+  "de": "programa.cpp",
+  "texto": "That file is not Tren firmware for this board."
+ },
+ {
+  "id": "95b8838c",
+  "de": "programa.cpp",
+  "texto": "The firmware is too large for the board."
+ },
+ {
+  "id": "0ec9bb17",
+  "de": "programa.cpp",
+  "texto": "The current firmware is still being tested. Wait half a minute and try again."
+ },
+ {
+  "id": "12e4fcdd",
+  "de": "programa.cpp",
+  "texto": "The board could not prepare the memory."
+ },
+ {
+  "id": "a8958274",
+  "de": "programa.cpp",
+  "texto": "The update has not started."
+ },
+ {
+  "id": "f7852e70",
+  "de": "programa.cpp",
+  "texto": "The board could not write the firmware."
+ },
+ {
+  "id": "5dcc31be",
+  "de": "programa.cpp",
+  "texto": "The file received was incomplete. Try again."
+ },
+ {
+  "id": "6a77e958",
+  "de": "programa.cpp",
+  "texto": "The file is corrupt. The board is still running the previous firmware."
+ },
+ {
+  "id": "12d9507f",
+  "de": "red.cpp",
+  "texto": "WiFi network not found."
+ },
+ {
+  "id": "f253b109",
+  "de": "red.cpp",
+  "texto": "WiFi authentication failed."
+ },
+ {
+  "id": "ee14398f",
+  "de": "red.cpp",
+  "texto": "WiFi signal lost."
+ },
+ {
+  "id": "cfd3e2e1",
+  "de": "red.cpp",
+  "texto": "Could not connect to the access point."
+ },
+ {
+  "id": "a85d4b2f",
+  "de": "red.cpp",
+  "texto": "WiFi connection lost. Will try again."
+ },
+ {
+  "id": "b479828b",
+  "de": "red.cpp",
+  "texto": "Could not establish a WiFi connection."
+ },
+ {
+  "id": "3efce0e1",
+  "de": "registro.cpp",
+  "texto": "Track in programming mode"
+ },
+ {
+  "id": "c62c8245",
+  "de": "registro.cpp",
+  "texto": "Board powered on"
+ },
+ {
+  "id": "29967e29",
+  "de": "registro.cpp",
+  "texto": "Board restarted by the software"
+ },
+ {
+  "id": "62388270",
+  "de": "registro.cpp",
+  "texto": "Board restarted due to a software error"
+ },
+ {
+  "id": "a5784a89",
+  "de": "registro.cpp",
+  "texto": "Board restarted: the software had stopped responding"
+ },
+ {
+  "id": "cc45d842",
+  "de": "registro.cpp",
+  "texto": "Board restarted due to a voltage drop"
+ },
+ {
+  "id": "d281ed37",
+  "de": "registro.cpp",
+  "texto": "The web interface has stopped responding"
+ },
+ {
+  "id": "274f2d26",
+  "de": "registro.cpp",
+  "texto": "WiFi connected, signal"
+ },
+ {
+  "id": "5edbd311",
+  "de": "registro.cpp",
+  "texto": "WiFi connection lost"
+ },
+ {
+  "id": "cdd0559f",
+  "de": "registro.cpp",
+  "texto": "The Z21 is responding"
+ },
+ {
+  "id": "c5fc1dec",
+  "de": "registro.cpp",
+  "texto": "The Z21 has stopped responding"
+ },
+ {
+  "id": "a545362a",
+  "de": "registro.cpp",
+  "texto": "Time set by the browser"
+ },
+ {
+  "id": "c4473a91",
+  "de": "servidor.cpp",
+  "texto": "Digest realm="
+ },
+ {
+  "id": "eeb20f35",
+  "de": "servidor.cpp",
+  "texto": "The request body exceeds"
+ },
+ {
+  "id": "9ab0ecf3",
+  "de": "servidor.cpp",
+  "texto": "This body encoding is not supported."
+ },
+ {
+  "id": "afd758cd",
+  "de": "servidor.cpp",
+  "texto": "The body length is invalid."
+ },
+ {
+  "id": "c3a94a42",
+  "de": "servidor.cpp",
+  "texto": "The X-Tren security header is missing."
+ },
+ {
+  "id": "9d7d9e5c",
+  "de": "servidor.cpp",
+  "texto": "The body must be of type application/json."
+ },
+ {
+  "id": "74c66fe6",
+  "de": "servidor.cpp",
+  "texto": "The request body is incomplete."
+ },
+ {
+  "id": "5e88ee83",
+  "de": "servidor.cpp",
+  "texto": "The board is restarting."
+ },
+ {
+  "id": "91abbf7f",
+  "de": "servidor.cpp",
+  "texto": "The JSON body is missing."
+ },
+ {
+  "id": "9b4a0d5c",
+  "de": "servidor.cpp",
+  "texto": "The body must be a valid JSON object."
+ },
+ {
+  "id": "5ce79fd3",
+  "de": "servidor.cpp",
+  "texto": "Photo not found."
+ },
+ {
+  "id": "125df09b",
+  "de": "servidor.cpp",
+  "texto": "Could not save the settings."
+ },
+ {
+  "id": "f4d1f18b",
+  "de": "servidor.cpp",
+  "texto": "The page failed to authenticate. Reload it."
+ },
+ {
+  "id": "dda11f47",
+  "de": "servidor.cpp",
+  "texto": "Track operation is suspended. Press Resume."
+ },
+ {
+  "id": "5a419bae",
+  "de": "servidor.cpp",
+  "texto": "The command station hasn't yet responded for this locomotive."
+ },
+ {
+  "id": "64c4101a",
+  "de": "servidor.cpp",
+  "texto": "The command received is older than the last one."
+ },
+ {
+  "id": "7c7a0d35",
+  "de": "servidor.cpp",
+  "texto": "Invalid command."
+ },
+ {
+  "id": "15429d15",
+  "de": "servidor.cpp",
+  "texto": "Too many locomotives or throttles in use at once."
+ },
+ {
+  "id": "b27e0797",
+  "de": "servidor.cpp",
+  "texto": "Confirm that there's only one locomotive on the track."
+ },
+ {
+  "id": "0ed1f46e",
+  "de": "servidor.cpp",
+  "texto": "Invalid CV list."
+ },
+ {
+  "id": "77e3f742",
+  "de": "servidor.cpp",
+  "texto": "CVs are already being read."
+ },
+ {
+  "id": "008ae659",
+  "de": "servidor.cpp",
+  "texto": "Track power must be on and the emergency stop released."
+ },
+ {
+  "id": "0c5a6db5",
+  "de": "servidor.cpp",
+  "texto": "Invalid locomotive or CV."
+ },
+ {
+  "id": "b78de4bf",
+  "de": "servidor.cpp",
+  "texto": "A CV is already being read."
+ },
+ {
+  "id": "0e1fee4c",
+  "de": "servidor.cpp",
+  "texto": "Track power must be on."
+ },
+ {
+  "id": "d32ead32",
+  "de": "servidor.cpp",
+  "texto": "The board's layout storage is unavailable."
+ },
+ {
+  "id": "922ea95f",
+  "de": "servidor.cpp",
+  "texto": "That layout isn't saved on the board."
+ },
+ {
+  "id": "b6520527",
+  "de": "servidor.cpp",
+  "texto": "There are already 20 saved layouts. Delete one."
+ },
+ {
+  "id": "40e44c8b",
+  "de": "servidor.cpp",
+  "texto": "Could not access layout storage."
+ },
+ {
+  "id": "619715bd",
+  "de": "servidor.cpp",
+  "texto": "Invalid layout."
+ },
+ {
+  "id": "df182618",
+  "de": "servidor.cpp",
+  "texto": "The name must be between 1 and 80 characters long."
+ },
+ {
+  "id": "ac982161",
+  "de": "servidor.cpp",
+  "texto": "Some layout data is missing."
+ },
+ {
+  "id": "3fdafcc7",
+  "de": "servidor.cpp",
+  "texto": "Invalid points command."
+ },
+ {
+  "id": "ef594ece",
+  "de": "servidor.cpp",
+  "texto": "You can't change the points right now. A demo, test or other commands are in progress."
+ },
+ {
+  "id": "5dcae6d3",
+  "de": "servidor.cpp",
+  "texto": "Trains are running."
+ },
+ {
+  "id": "3b27f3df",
+  "de": "servidor.cpp",
+  "texto": "Track power is off or operation is suspended. Resume running in Throttles."
+ },
+ {
+  "id": "71666444",
+  "de": "servidor.cpp",
+  "texto": "The number must be between 1 and 255."
+ },
+ {
+  "id": "01d8f400",
+  "de": "servidor.cpp",
+  "texto": "The board is busy. Wait for the current operation to finish."
+ },
+ {
+  "id": "710e0800",
+  "de": "servidor.cpp",
+  "texto": "Track power must be on and all trains stationary."
+ },
+ {
+  "id": "fc70b667",
+  "de": "servidor.cpp",
+  "texto": "The board is busy. Try again in a few seconds."
+ },
+ {
+  "id": "394b4ae5",
+  "de": "servidor.cpp",
+  "texto": "Invalid demo data."
+ },
+ {
+  "id": "da15209f",
+  "de": "servidor.cpp",
+  "texto": "Invalid horn list."
+ },
+ {
+  "id": "d21d77f9",
+  "de": "servidor.cpp",
+  "texto": "Type BORRAR to confirm."
+ },
+ {
+  "id": "97f2f4e8",
+  "de": "servidor.cpp",
+  "texto": "Could not delete the settings."
+ },
+ {
+  "id": "2233d47a",
+  "de": "servidor.cpp",
+  "texto": "Set a password first. Without one, anyone could change the program."
+ },
+ {
+  "id": "6ff0b4ff",
+  "de": "servidor.cpp",
+  "texto": "The request didn't come from the board's web pages."
+ },
+ {
+  "id": "4c0b4f3a",
+  "de": "servidor.cpp",
+  "texto": "Stop the trains and wait for the current operation to finish."
+ },
+ {
+  "id": "d8e12aef",
+  "de": "servidor.cpp",
+  "texto": "Nothing received."
+ },
+ {
+  "id": "9403d7d1",
+  "de": "servidor.cpp",
+  "texto": "That photo isn't on the microSD card."
+ },
+ {
+  "id": "5b77dfb9",
+  "de": "servidor.cpp",
+  "texto": "Could not format the card. Remove it, reinsert it and try again."
+ },
+ {
+  "id": "80d9c38b",
+  "de": "servidor.cpp",
+  "texto": "The requested resource was not found."
+ },
+ {
+  "id": "8f707ecd",
+  "de": "tarjeta.cpp",
+  "texto": "Invalid photo name."
+ },
+ {
+  "id": "2a4b0708",
+  "de": "tarjeta.cpp",
+  "texto": "The photo must be no larger than 1 MB."
+ },
+ {
+  "id": "39e7ccc9",
+  "de": "tarjeta.cpp",
+  "texto": "Can't write to the microSD card. Remove it, reinsert it and try again."
+ },
+ {
+  "id": "d4836256",
+  "de": "tarjeta.cpp",
+  "texto": "The photo upload hasn't started."
+ },
+ {
+  "id": "3d7d4507",
+  "de": "tarjeta.cpp",
+  "texto": "That file isn't a JPEG photo."
+ },
+ {
+  "id": "0a8ca917",
+  "de": "tarjeta.cpp",
+  "texto": "Couldn't save the photo. Is the microSD full?"
+ },
+ {
+  "id": "b3620761",
+  "de": "tarjeta.cpp",
+  "texto": "The photo upload was incomplete. Try again."
+ },
+ {
+  "id": "6fb785c7",
+  "de": "tarjeta.cpp",
+  "texto": "Couldn't save the photo."
+ },
+ {
+  "id": "0d6ef163",
+  "de": "sueltos.json",
+  "texto": "WiFi connected, signal {0} dBm"
+ },
+ {
+  "id": "de69be5c",
+  "de": "sueltos.json",
+  "texto": "The web interface froze for {0} s"
+ },
+ {
+  "id": "f82eed30",
+  "de": "sueltos.json",
+  "texto": "{0}, version {1}"
+ },
+ {
+  "id": "13875a8c",
+  "de": "sueltos.json",
+  "texto": "Hang in {0}, PC {1}, program {2}"
+ },
+ {
+  "id": "83792a4e",
+  "de": "sueltos.json",
+  "texto": "Still running: RAM {0} KB (min. {1}), WiFi {2} dBm, board {3} °C, max. {4} A"
+ },
+ {
+  "id": "e1795e85",
+  "de": "sueltos.json",
+  "texto": "{0} and {1}"
+ },
+ {
+  "id": "87fdcc8c",
+  "de": "sueltos.json",
+  "texto": "no data: hasn't moved yet"
+ },
+ {
+  "id": "48831861",
+  "de": "sueltos.json",
+  "texto": "no horn"
+ },
+ {
+  "id": "3fe7505d",
+  "de": "sueltos.json",
+  "texto": "{0} differ from the PDF"
+ }
+]

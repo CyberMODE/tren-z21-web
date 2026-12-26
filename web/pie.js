@@ -1,4 +1,4 @@
-// Pie con el estado de la ESP32, común a las tres páginas.
+// Pie con el estado de la ESP32, común a las páginas.
 "use strict";
 (() => {
   const pie = document.createElement("p");
@@ -29,7 +29,44 @@
   creditos.append(icono, texto);
   pie.after(creditos);
 
-  const numero = (n,d=0) => n.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
+  // Fondo e idioma de este aparato: en el pie de todas las páginas y, más a la vista, en Ajustes.
+  function aspecto(destino, id){
+    const grupos = [
+      ["Fondo", [["","Automático"],["light","Claro"],["dark","Oscuro"]], Idioma.fondoElegido(), v => {
+        Idioma.fondo(v);
+        for(const s of document.querySelectorAll("select[data-aspecto=fondo]")) s.value = v;
+      }, "fondo"],
+      ["Idioma", [["","Automático"],["es","Español"],["gl","Galego"],["en","English"]], Idioma.elegido(), v => Idioma.elige(v), "idioma"]
+    ];
+    for(const [nombre, opciones, valor, cambia, clase] of grupos){
+      const etiqueta = document.createElement("label"), lista = document.createElement("select");
+      lista.id = id + clase; lista.dataset.aspecto = clase;
+      etiqueta.style.cssText = "display:inline-flex;align-items:center;gap:8px";
+      lista.style.cssText = "min-height:44px;padding:0 10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:16px;width:auto";
+      for(const [v, t] of opciones){
+        const o = document.createElement("option");
+        o.value = v; o.textContent = t;
+        if(clase === "idioma" && v){o.lang = v; o.setAttribute("translate","no");}
+        lista.append(o);
+      }
+      lista.value = valor;
+      lista.addEventListener("change", () => cambia(lista.value));
+      etiqueta.append(nombre, lista);
+      destino.append(etiqueta);
+    }
+  }
+  const elecciones = document.createElement("div");
+  elecciones.style.cssText = "display:flex;flex-wrap:wrap;gap:8px 18px;margin:10px 0 0;color:var(--muted);font-size:.85rem";
+  aspecto(elecciones, "pie-");
+  const tele = document.createElement("a");
+  tele.href = "/tele"; tele.textContent = "Pantalla para la tele";
+  tele.style.cssText = "display:inline-flex;align-items:center;min-height:44px;color:inherit";
+  elecciones.append(tele);
+  creditos.after(elecciones);
+  const enAjustes = document.getElementById("aspecto");
+  if(enAjustes) aspecto(enAjustes, "ajustes-");
+
+  const numero = (n,d=0) => n.toLocaleString(Idioma.region,{minimumFractionDigits:d,maximumFractionDigits:d});
   const kb = n => numero(n / 1024);
   const mb = n => numero(n / 1048576,1);
   function tiempo(s){

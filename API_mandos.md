@@ -61,3 +61,8 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 - `GET /api/registro` (cybermode): avisos desde que se encendió y máximos
 - `GET /api/registro/archivo?anterior=0&desde=0` (cybermode): el registro de la microSD, en texto y a trozos de 8 KB; `X-Largo` es el tamaño total. 404 sin microSD
 - La placa no tiene reloj: la cabecera `X-Hora` (segundos desde 1970, en hora local) de cualquier petición con clave se la pone
+
+## Tele e idiomas
+
+- `GET /tele` (página sin clave; los datos la piden): solo lee `/api/trenes` y `/api/mandos/latido` con un `cliente` propio, así que no conduce ni mantiene en marcha los trenes de otro.
+- `GET /idioma.js`, `/textos-gl.js`, `/textos-en.js`, `/tren.webmanifest`: sin clave.

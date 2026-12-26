@@ -19,6 +19,9 @@ Es un proyecto de [A Industriosa](https://aindustriosa.org), asociación sin án
 - **Programas.** Simulador de recorridos con señales y placa giratoria. De momento no mueve trenes de verdad.
 - **Demo.** Hasta 4 trenes circulan solos, por turnos o a la vez.
 - **Decodificadores.** Lee CV y ajusta el volumen de las locomotoras con sonido.
+- **Pantalla para la tele.** Enseña en grande el tren que circula, con su foto y su velocidad (`/tele`).
+- **Tres idiomas.** Español, gallego e inglés, con fondo claro u oscuro. Cada aparato recuerda lo suyo.
+- **Registro.** Guarda en la microSD lo que va pasando y permite descargar un diagnóstico.
 - **Actualizaciones.** La web avisa cuando hay una versión nueva y la instala por WiFi. Si la nueva no arranca bien, la placa vuelve sola a la anterior.
 
 ## Qué está probado

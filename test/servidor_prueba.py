@@ -232,7 +232,7 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, {'tracks': [{k: t[k] for k in ('id', 'nombre', 'base')} for t in TRACKS.values()]})
         if self.path == '/api/demo':
             return self.responde(200, demo())
-        if self.path in ('/mandos', '/trenes', '/tracks', '/demo'):
+        if self.path in ('/mandos', '/trenes', '/tracks', '/demo', '/tele'):
             return self.responde(200, (WEB / (self.path[1:] + '.html')).read_bytes(), 'text/html')
         self.path = self.path.split('?')[0] if self.path.startswith('/fotos/') else self.path
         if self.path.startswith('/fotos/') and pathlib.Path(self.path).stem in FOTOS:
@@ -258,8 +258,10 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'image/svg+xml' if self.path.endswith('svg') else 'image/png')
         if self.path in ('/estilo.css', '/letra-titulos.woff2', '/letra-texto.woff2'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/css' if self.path.endswith('css') else 'font/woff2')
-        if self.path in ('/pie.js', '/volumen.js', '/circuitos.js', '/programas.js'):
+        if self.path in ('/pie.js', '/idioma.js', '/textos-gl.js', '/textos-en.js', '/volumen.js', '/circuitos.js', '/programas.js'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/javascript')
+        if self.path == '/tren.webmanifest':
+            return self.responde(200, (WEB / 'tren.webmanifest').read_bytes(), 'application/manifest+json')
         if self.path == '/api/trenes':
             return self.responde(200, (WEB / 'trenes.json').read_bytes())
         return self.responde(200, rutas[self.path]) if self.path in rutas else self.responde(404, {'error': 'No existe'})

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0f1114"><script src="/idioma.js"></script><title>Tren · Tele</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/tren.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tren">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(/letra-titulos.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(/letra-texto.woff2) format("woff2");font-weight:300 800;font-display:swap}
+/* Siempre oscura: es para una tele en una sala. Las medidas van con la pantalla. */
+:root{color-scheme:dark;--u:min(1vw,1.78vh);--bronce:#d4a05f;--texto:#f1ede3;--apagado:#a3a9b0;--linea:#363b42;--mal:#f0847a}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}body{margin:0;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#23272d,#0f1114 75%);color:var(--texto);font:calc(1.5*var(--u))/1.35 "Open Sans",system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr auto}
+header,footer{display:flex;align-items:center;gap:calc(1.4*var(--u));padding:calc(1.4*var(--u)) calc(3*var(--u))}
+header img{width:calc(3.6*var(--u));height:calc(3.6*var(--u));border-radius:18%}header b{font:700 calc(1.8*var(--u))/1 "Bricolage Grotesque",sans-serif}
+#hora{margin-left:auto;font:600 calc(2.2*var(--u))/1 "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums}
+button,a.salir{min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border:1px solid var(--linea);border-radius:8px;background:none;color:var(--apagado);font:inherit;font-size:max(14px,calc(1.1*var(--u)));text-decoration:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--bronce);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:calc(3*var(--u));padding:0 calc(3*var(--u));min-height:0;transition:opacity .45s}
+main.cambia{opacity:0}
+figure{margin:0;display:grid;place-items:center;height:100%;min-height:0}
+#foto{display:block;max-height:58vh;object-fit:contain;border-radius:calc(1*var(--u));background:#fff}
+#estado{margin:0;color:var(--bronce);font-weight:700;letter-spacing:.02em}#estado.mal{color:var(--mal)}
+h1{margin:.12em 0 .18em;font:700 calc(4.6*var(--u))/1.02 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;text-wrap:balance}
+#que{margin:0;color:var(--apagado);font-size:calc(1.7*var(--u))}
+#marcha{margin-top:calc(2.2*var(--u))}#cifra{font:700 calc(7.5*var(--u))/1 "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums}#cifra small{font-size:.42em;color:var(--apagado);margin-left:.15em}
+#barra{height:calc(1*var(--u));margin-top:calc(1*var(--u));border-radius:99px;background:#2b3037;overflow:hidden}#barra i{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;border-radius:inherit;background:var(--bronce);transition:transform .8s ease-out}
+dl{display:flex;flex-wrap:wrap;gap:calc(.6*var(--u)) calc(2.4*var(--u));margin:calc(2*var(--u)) 0 0}dt{color:var(--apagado);font-size:.78em}dd{margin:0;font-weight:600}
+footer{color:var(--apagado);min-height:calc(6*var(--u))}#otros{display:flex;flex-wrap:wrap;gap:calc(.4*var(--u)) calc(2*var(--u));margin:0;padding:0;list-style:none}#otros b{color:var(--texto)}
+#aviso{margin-left:auto;color:var(--mal)}
+@media(max-aspect-ratio:1/1){:root{--u:min(1.7vw,1.1vh)}main{grid-template-columns:1fr;align-content:center}figure{height:auto}#foto{max-height:38vh}}
+@media(prefers-reduced-motion:reduce){main,#barra i{transition:none}}
+</style></head><body>
+<header><img src="/icono.svg" alt=""><b translate="no">A Industriosa · Tren</b><span id="hora"></span><button type="button" id="completa">Pantalla completa</button><a class="salir" href="/mandos">Salir</a></header>
+<main id="escena"><figure><img id="foto" alt="" hidden></figure><section aria-live="off">
+<p id="estado">Conectando…</p><h1 id="nombre" translate="no">Tren</h1><p id="que"></p>
+<div id="marcha" hidden><div id="cifra" translate="no"><span id="numero">0</span><small>%</small></div><div id="barra"><i></i></div></div>
+<dl id="datos"></dl></section></main>
+<footer><ul id="otros"></ul><span id="aviso" role="status"></span></footer>
+<script>
+"use strict";
+// Para una tele: enseña el tren que circula y, si no hay ninguno, va pasando la colección.
+// Solo mira: esta página no manda nada a los trenes.
+const $=id=>document.getElementById(id),cliente=[...crypto.getRandomValues(new Uint8Array(4))].map(b=>b.toString(16).padStart(2,"0")).join("").replace(/^0{8}$/,"00000001");
+const TURNO=12000;let trenes=[],estados=new Map(),via="",responde=false,actual=null,desde=0,cambiando=false;
+const enMarcha=()=>trenes.filter(t=>(estados.get(t.direccion)?.velocidad||0)>0);
+const tanto=t=>Math.round((estados.get(t.direccion)?.velocidad||0)*100/126);
+function avisos(){return !responde?"La Z21 no responde":via==="parada"?"Parada de emergencia":via==="apagada"?"Vía sin corriente":via==="cortocircuito"?"Cortocircuito en la vía":""}
+// La foto nunca se amplía: como mucho, a sus píxeles.
+function mideFoto(){const f=$("foto");if(f.naturalWidth)f.style.maxWidth="min(100%,"+f.naturalWidth/devicePixelRatio+"px)"}
+$("foto").addEventListener("load",()=>{mideFoto();$("foto").hidden=false});$("foto").addEventListener("error",()=>{$("foto").hidden=true});addEventListener("resize",mideFoto);
+function pintaTren(t){$("nombre").textContent=t.nombre;$("que").textContent=t.descripcion||"";$("foto").hidden=true;if(t.foto?.ruta){$("foto").src=t.foto.ruta;$("foto").alt=t.nombre}else $("foto").removeAttribute("src");
+ $("datos").replaceChildren(...[["Fabricante",t.fabricante],["Época",t.epoca],["Escala",t.escala],["Dirección",t.direccion]].filter(x=>x[1]).map(([k,v])=>{const d=document.createElement("div"),a=document.createElement("dt"),b=document.createElement("dd");a.textContent=k;b.textContent=v;b.setAttribute("translate","no");d.append(a,b);return d}))}
+function pinta(){const marcha=enMarcha(),va=actual&&marcha.includes(actual),mal=avisos();
+ $("estado").textContent=!actual?"Conectando…":va?(estados.get(actual.direccion).adelante?"En marcha, hacia delante":"En marcha, hacia atrás"):"Nuestros trenes";
+ $("marcha").hidden=!va;if(va){const p=tanto(actual);$("numero").textContent=p;$("barra").firstElementChild.style.transform="scaleX("+p/100+")"}
+ $("otros").replaceChildren(...marcha.filter(t=>t!==actual).map(t=>{const l=document.createElement("li"),b=document.createElement("b");l.setAttribute("translate","no");b.textContent=t.nombre;l.append(b," "+tanto(t)+" %");return l}));
+ $("aviso").textContent=mal;$("hora").textContent=new Date().toLocaleTimeString(Idioma.region,{hour:"2-digit",minute:"2-digit"})}
+// Manda lo que circula; entre varios, por turnos.
+function elige(){if(cambiando||!trenes.length)return;const marcha=enMarcha(),lista=marcha.length?marcha:trenes,ahora=Date.now();
+ if(actual&&lista.includes(actual)&&(lista.length===1||ahora-desde<TURNO))return;
+ const nuevo=lista[(lista.indexOf(actual)+1)%lista.length];if(nuevo===actual){desde=ahora;return}
+ cambiando=true;$("escena").classList.add("cambia");setTimeout(()=>{actual=nuevo;desde=Date.now();pintaTren(nuevo);pinta();$("escena").classList.remove("cambia");cambiando=false},actual?450:0)}
+let fallos=0;
+async function late(){if(!document.hidden){try{
+  const r=await fetch("/api/mandos/latido",{method:"POST",headers:{"X-Tren":"1","Content-Type":"application/json"},body:JSON.stringify({cliente,locos:trenes.slice(0,8).map(t=>t.direccion)}),cache:"no-store",credentials:"same-origin",signal:AbortSignal.timeout(4000)});
+  if(r.status===401){$("aviso").textContent="Recarga la página y entra con tu usuario.";return}
+  if(!r.ok)throw 0;const x=await r.json();fallos=0;responde=x.responde;via=x.via;estados=new Map(x.locos.map(l=>[l.loco,l.conocida?l:{velocidad:0}]));elige();pinta()
+ }catch{if(++fallos>2){estados.clear();elige();pinta();$("aviso").textContent="Sin conexión con la placa"}}}
+ setTimeout(late,1000)}
+$("completa").addEventListener("click",()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>{}));
+if(!document.documentElement.requestFullscreen)$("completa").hidden=true;
+document.addEventListener("fullscreenchange",()=>{const c=!!document.fullscreenElement;$("completa").hidden=c;document.querySelector(".salir").hidden=c});
+(async function empieza(){try{const r=await fetch("/api/trenes",{cache:"no-store",credentials:"same-origin"});if(!r.ok)throw 0;const x=await r.json();trenes=(x.trenes||x).filter(t=>t.direccion);late()}catch{$("aviso").textContent="Sin conexión con la placa";setTimeout(empieza,5000)}})();
+</script></body></html>

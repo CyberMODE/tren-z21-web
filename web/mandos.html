@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2b2e33">
-<title>Mandos · Tren</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/idioma.js"></script><title>Mandos · Tren</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/tren.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tren">
 <style>
 :root{
   color-scheme:light dark;
@@ -1127,7 +1127,7 @@ body.editing{overflow:hidden}
       const real = pct(s.velocidad);
       const shown = c.value === c.maxSteps ? c.maxima : pct(c.value);
       const value = real === shown ?
-        (s.velocidad * 100 / 126).toLocaleString("es-ES",{maximumFractionDigits:1}) : real;
+        (s.velocidad * 100 / 126).toLocaleString(Idioma.region,{maximumFractionDigits:1}) : real;
       message(u.actual,"Central: " + value + " %");
     }else{
       message(u.actual,"");
@@ -1202,7 +1202,7 @@ body.editing{overflow:hidden}
     setText($("statusText"),status);
     $("status").dataset.tone = tone;
     const meter = (v,digits,unit) => connected && rail?.responde && Number.isFinite(v) ?
-      v.toLocaleString("es-ES",{minimumFractionDigits:digits,maximumFractionDigits:digits}) + " " + unit : "— " + unit;
+      v.toLocaleString(Idioma.region,{minimumFractionDigits:digits,maximumFractionDigits:digits}) + " " + unit : "— " + unit;
     setText($("voltage"),meter(rail?.tensionV,1,"V"));
     setText($("current"),meter(rail?.corrienteA,2,"A"));
     $("offline").hidden = failures < 2;
@@ -1698,7 +1698,7 @@ body.editing{overflow:hidden}
   let circuito = 0;                        // cm; el mismo para todas las tarjetas
   try{circuito = Number(localStorage.getItem(CIRCUITO)) || 0;}catch{/* Se escribe otra vez */}
 
-  const decimal = (n,d) => n.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
+  const decimal = (n,d) => n.toLocaleString(Idioma.region,{minimumFractionDigits:d,maximumFractionDigits:d});
 
   function medida(c){
     const m = c.marcas;

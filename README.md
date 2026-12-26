@@ -19,6 +19,9 @@ Unha placa ESP32 con conexión á rede que permite controlar unha maqueta de tre
 - **Programas.** Simulador de percorridos con sinais e placa xiratoria. Polo momento non move trens de verdade.
 - **Demo.** Ata 4 trens circulan sós, por quendas ou á vez.
 - **Decodificadores.** Le CV e axusta o volume das locomotoras con son.
+- **Pantalla para a tele.** Amosa en grande o tren que circula, coa súa foto e velocidade (`/tele`).
+- **Tres idiomas.** Galego, español e inglés, con fondo claro ou escuro. Cada aparello lembra o seu.
+- **Rexistro.** Garda na microSD o que vai pasando e permite descargar un diagnóstico.
 - **Actualizacións.** A web avisa cando hai unha versión nova e instálaa por WiFi. Se a nova non arranca ben, a placa volve soa á anterior.
 
 ## Que está probado
