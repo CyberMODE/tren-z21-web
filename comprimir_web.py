@@ -5,7 +5,7 @@ raiz = pathlib.Path(env["PROJECT_DIR"])  # noqa: F821
 destino = raiz / "web_gz"
 destino.mkdir(exist_ok=True)
 for origen in sorted((raiz / "web").iterdir()):
-    if origen.suffix in (".html", ".js", ".json", ".svg"):
+    if origen.suffix in (".html", ".js", ".json", ".svg", ".css"):
         nuevo = gzip.compress(origen.read_bytes(), 9, mtime=0)
         archivo = destino / (origen.name + ".gz")
         if not archivo.exists() or archivo.read_bytes() != nuevo:

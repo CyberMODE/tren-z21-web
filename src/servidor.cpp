@@ -40,6 +40,12 @@ extern const uint8_t iconoSvg[] asm("_binary_web_gz_icono_svg_gz_start");
 extern const uint8_t iconoSvgFin[] asm("_binary_web_gz_icono_svg_gz_end");
 extern const uint8_t iconoPng[] asm("_binary_web_apple_touch_icon_png_start");
 extern const uint8_t iconoPngFin[] asm("_binary_web_apple_touch_icon_png_end");
+extern const uint8_t estiloCss[] asm("_binary_web_gz_estilo_css_gz_start");
+extern const uint8_t estiloCssFin[] asm("_binary_web_gz_estilo_css_gz_end");
+extern const uint8_t letraTitulos[] asm("_binary_web_letra_titulos_woff2_start");
+extern const uint8_t letraTitulosFin[] asm("_binary_web_letra_titulos_woff2_end");
+extern const uint8_t letraTexto[] asm("_binary_web_letra_texto_woff2_start");
+extern const uint8_t letraTextoFin[] asm("_binary_web_letra_texto_woff2_end");
 extern const uint8_t pieJs[] asm("_binary_web_gz_pie_js_gz_start");
 extern const uint8_t pieJsFin[] asm("_binary_web_gz_pie_js_gz_end");
 extern const uint8_t volumenJs[] asm("_binary_web_gz_volumen_js_gz_start");
@@ -452,6 +458,13 @@ void enviarComprimido(const char* tipo, const uint8_t* inicio, const uint8_t* fi
 
     web.sendHeader("Content-Encoding", "gzip");
     web.send_P(200, tipo, reinterpret_cast<const char*>(inicio), static_cast<size_t>(fin - inicio));
+}
+
+// Las letras no cambian: el navegador las guarda un año. Si algún día cambian, otro nombre.
+void enviarLetra(const uint8_t* inicio, const uint8_t* fin) {
+    web.sendHeader("Cache-Control", "public, max-age=31536000, immutable");
+    web.sendHeader("X-Content-Type-Options", "nosniff");
+    web.send_P(200, "font/woff2", reinterpret_cast<const char*>(inicio), static_cast<size_t>(fin - inicio));
 }
 
 void servirPagina(const uint8_t* inicio, const uint8_t* fin) {
@@ -1723,6 +1736,9 @@ void iniciar() {
     web.on("/api/fotos", HTTP_PUT, guardarFoto, recibirFoto);
     web.on("/api/fotos/borrar", HTTP_POST, quitarFoto);
     web.on("/icono.svg", HTTP_GET, [] { enviarComprimido("image/svg+xml", iconoSvg, iconoSvgFin); });
+    web.on("/estilo.css", HTTP_GET, [] { enviarComprimido("text/css; charset=utf-8", estiloCss, estiloCssFin); });
+    web.on("/letra-titulos.woff2", HTTP_GET, [] { enviarLetra(letraTitulos, letraTitulosFin); });
+    web.on("/letra-texto.woff2", HTTP_GET, [] { enviarLetra(letraTexto, letraTextoFin); });
     web.on("/apple-touch-icon.png", HTTP_GET, [] {   // iOS no admite SVG
         cabecerasComunes();
         web.send_P(200, "image/png", reinterpret_cast<const char*>(iconoPng), iconoPngFin - iconoPng);
