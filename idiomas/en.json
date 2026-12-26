@@ -1555,9 +1555,19 @@
   "texto": "via CAN · serial no. {0}"
  },
  {
+  "id": "2f79245a",
+  "de": "tracks.html",
+  "texto": "home-made, over WiFi"
+ },
+ {
   "id": "cf37f068",
   "de": "tracks.html",
   "texto": "via R-BUS"
+ },
+ {
+  "id": "67f2ff47",
+  "de": "tracks.html",
+  "texto": "· simulated data"
  },
  {
   "id": "e032a87d",
@@ -1583,6 +1593,26 @@
   "id": "e797eb6e",
   "de": "tracks.html",
   "texto": ". Block {0}, {1}"
+ },
+ {
+  "id": "78b239c6",
+  "de": "tracks.html",
+  "texto": "Beam sensor {0}{1}: {2}"
+ },
+ {
+  "id": "a92520ca",
+  "de": "tracks.html",
+  "texto": "· Last pass: {0} km/h at scale speed, {1}, {2} s ago"
+ },
+ {
+  "id": "aa7db103",
+  "de": "tracks.html",
+  "texto": "from 1 to 2"
+ },
+ {
+  "id": "8cf8c208",
+  "de": "tracks.html",
+  "texto": "from 2 to 1"
  },
  {
   "id": "9a22c6ea",
@@ -3968,6 +3998,11 @@
   "id": "162d2ceb",
   "de": "index.html",
   "texto": "That file isn't a Tren program."
+ },
+ {
+  "id": "d7f8fc94",
+  "de": "index.html",
+  "texto": "CyberMODE/tren-z21-web"
  },
  {
   "id": "64c9137b",

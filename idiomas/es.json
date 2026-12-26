@@ -1555,9 +1555,19 @@
   "texto": "por CAN · serie {0}"
  },
  {
+  "id": "2f79245a",
+  "de": "tracks.html",
+  "texto": "hecho en casa, por WiFi"
+ },
+ {
   "id": "cf37f068",
   "de": "tracks.html",
   "texto": "por R-BUS"
+ },
+ {
+  "id": "67f2ff47",
+  "de": "tracks.html",
+  "texto": "· datos inventados"
  },
  {
   "id": "e032a87d",
@@ -1583,6 +1593,26 @@
   "id": "e797eb6e",
   "de": "tracks.html",
   "texto": ". Cantón {0}, {1}"
+ },
+ {
+  "id": "78b239c6",
+  "de": "tracks.html",
+  "texto": "Barrera {0}{1}: {2}"
+ },
+ {
+  "id": "a92520ca",
+  "de": "tracks.html",
+  "texto": "· Último paso: {0} km/h a escala, {1}, hace {2} s"
+ },
+ {
+  "id": "aa7db103",
+  "de": "tracks.html",
+  "texto": "de la 1 a la 2"
+ },
+ {
+  "id": "8cf8c208",
+  "de": "tracks.html",
+  "texto": "de la 2 a la 1"
  },
  {
   "id": "9a22c6ea",
@@ -3968,6 +3998,11 @@
   "id": "162d2ceb",
   "de": "index.html",
   "texto": "Ese archivo no es un programa de Tren."
+ },
+ {
+  "id": "d7f8fc94",
+  "de": "index.html",
+  "texto": "CyberMODE/tren-z21-web"
  },
  {
   "id": "64c9137b",

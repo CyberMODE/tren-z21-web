@@ -54,6 +54,8 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 - `GET /api/detectores` → `{"responde","via","modulos":[{"dir","bus":"can"|"rbus","red","callado","entradas":[8]}]}`. Cada entrada:
   `{}` si aún no se sabe nada, o `{"ocupada"}`, y por CAN también `tension`, `sobrecarga` (0 a 3) y `locos` (RailCom).
   Uno del R-BUS solo sale cuando se ha ocupado alguna de sus entradas: la Z21 no dice cuáles existen.
+- Detectores hechos en casa (`"bus":"propio"`): además `simula`, `barreras` [2] y `paso` {`kmh`,`sentido`,`haceS`}. Avisan por UDP, a toda la WiFi, puerto 21200, cada 0,5 s y al cambiar:
+  `{"tren":"detectores","id":3,"n":7,"cantones":[1,0,1,0],"barreras":[0,1],"paso":{"n":2,"kmh":57.5,"sentido":-1}}`. Van sin clave: solo para enseñarlos, nunca para mover ni parar trenes
 - `POST /api/detectores/numerar` (cybermode) con `{"direccion":1..255}`: manda el pulso de desvío (150 ms) que aprende el detector
   con el botón pulsado. Pide vía encendida y todo parado.
 - `GET /api/desvios?d=1,2,7`: posición de cada uno (salida 0 o 1; si falta, no se sabe), `pendientes`, `enMarcha`, `via`

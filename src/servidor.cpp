@@ -3,6 +3,7 @@
 #include "red.hpp"
 #include "registro.hpp"
 #include "central.hpp"
+#include "escucha.hpp"
 #include "tracks.hpp"
 #include "programa.hpp"
 #include "tarjeta.hpp"
@@ -1153,6 +1154,7 @@ void verDetectores() {
 
     JsonDocument documento;
     central::escribirDetectores(documento.to<JsonObject>());
+    escucha::escribir(documento["modulos"].as<JsonArray>());
     responder(200, documento);
 }
 

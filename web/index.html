@@ -1579,7 +1579,18 @@ async function readProgram(file){
 }
 
 // Versiones nuevas: las busca y las baja el navegador, no la placa. version.json dice cuál es la última.
-const NEWS="https://raw.githubusercontent.com/CyberMODE/tren-z21-web/main/";
+// GitHub tarda 5 minutos en cambiar los archivos de «main»; pidiéndolos por la última subida salen al momento.
+const REPO="CyberMODE/tren-z21-web";
+let newsBase="";
+async function findNews(){
+  let place="main";
+  try{
+    const answer=await fetch("https://api.github.com/repos/"+REPO+"/commits/main",{headers:{Accept:"application/vnd.github.sha"},cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(5000)});
+    const last=(await answer.text()).trim();
+    if(answer.ok&&/^[0-9a-f]{40}$/.test(last)) place=last;
+  }catch{/* Sin eso, «main» */}
+  newsBase="https://raw.githubusercontent.com/"+REPO+"/"+place+"/";
+}
 let news=null;
 const newer=(a,b)=>{
   const [x,y]=[a,b].map(v=>v.split(".").map(Number));
@@ -1594,7 +1605,8 @@ async function checkNews(asked){
   button.disabled=true;
   if(asked) message("maintenanceMessage","Buscando…");
   try{
-    const answer=await fetch(NEWS+"version.json",{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(10000)});
+    await findNews();
+    const answer=await fetch(newsBase+"version.json",{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(10000)});
     if(!answer.ok) throw 0;
     const data=await answer.json();
     if(!/^\d+\.\d+\.\d+$/.test(data.version)||!/^[\w.-]+\.zip$/.test(data.archivo)) throw 0;
@@ -1617,7 +1629,7 @@ $("newsGet").addEventListener("click",async()=>{
   $("newsGet").disabled=true;
   message("maintenanceMessage","Descargando la "+news.version+"…");
   try{
-    const answer=await fetch(NEWS+news.archivo,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(120000)});
+    const answer=await fetch(newsBase+news.archivo,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(120000)});
     if(!answer.ok) throw new ApiError("No se ha podido descargar la versión nueva.");
     const got=await readProgram(await answer.blob());
     if(got.version!==news.version) throw new ApiError("El archivo descargado no es la versión "+news.version+".");

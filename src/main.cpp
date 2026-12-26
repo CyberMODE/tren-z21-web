@@ -7,6 +7,7 @@
 #include "registro.hpp"
 #include "central.hpp"
 #include "servidor.hpp"
+#include "escucha.hpp"
 #include "programa.hpp"
 #include "tarjeta.hpp"
 
@@ -331,6 +332,7 @@ void loop() {
     mostrarClaveAP();
     atenderTeclado();
     red::actualizar();
+    escucha::actualizar();
     registro::vigilar();
     servidor::actualizar();
 

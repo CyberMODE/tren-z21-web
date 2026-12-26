@@ -50,6 +50,12 @@ def modulo(dir, red=None):
 DET = {'boton': '', 'modulos': [modulo(1, 'D123'), modulo(1, 'D456')]}
 
 
+def propio():
+    t = time.time() % 16
+    return {'dir': 3, 'bus': 'propio', 'callado': False, 'simula': True, 'entradas': [{'ocupada': i == int(t / 4)} for i in range(4)],
+            'barreras': [1 <= t < 3, 1.96 <= t < 3.96], 'paso': {'kmh': 60.2, 'sentido': 1, 'haceS': int(t - 2) % 16}}
+
+
 DESV = {'pos': {}, 'cola': [], 'sale': 0.0}   # /_marcha simula trenes en marcha
 
 
@@ -180,7 +186,7 @@ class Placa(BaseHTTPRequestHandler):
         leyendo = ahora < CV['fin']
         rutas = {
             '/_mudo': CV, '/_rol': PLACA, '/_falla': PLACA,
-            '/api/detectores': {'responde': True, 'via': VIA['via'], 'modulos': DET['modulos']},
+            '/api/detectores': {'responde': True, 'via': VIA['via'], 'modulos': DET['modulos'] + [propio()]},
             '/api/yo': {'administra': PLACA['administra']}, '/api/tarjeta': PLACA['tarjeta'],
             '/api/cv/guardados': PROG['guardados'],
             '/_otra': PROG,
