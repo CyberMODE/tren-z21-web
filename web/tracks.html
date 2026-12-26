@@ -222,10 +222,10 @@ function unidades(){const t=triple(),out=[],hechos=new Set;
  return out}
 const esta=pos=>Object.entries(pos).every(([i,q])=>!vale(i)||puesto(i)===q)&&Object.keys(pos).some(vale);
 // Primero los que van rectos: así los dos motores del triple nunca quedan desviados a la vez.
-async function mueve(pos,que){if(enviando)return;const m=new Map;for(const q of'rd')for(const i in pos)if(pos[i]===q&&vale(i)&&!m.has(e.desvios[i].dir))m.set(e.desvios[i].dir,salida(i,q));
+async function mueve(pedido,que){if(enviando)return;const pos=conCompanas(pedido),van=Object.keys(pos).filter(i=>!pedido[i]&&vale(i)).map(i=>`${e.desvios[i].dir} ${pos[i]==='r'?'recto':'desviado'}`),m=new Map;for(const q of'rd')for(const i in pos)if(pos[i]===q&&vale(i)&&!m.has(e.desvios[i].dir))m.set(e.desvios[i].dir,salida(i,q));
  const mano=Object.keys(pos).filter(i=>!vale(i)&&pos[i]!==e.desvios[i].normal).map(i=>`«${e.desvios[i].n}», ${pos[i]==='r'?'recto':'desviado'}`);if(!m.size)return di('Ninguno de esos desvíos tiene motor y dirección. Se ponen en «Definir».');
  const seguro=movSeguro.que===que&&Date.now()-movSeguro.t<6000;if(mov?.enMarcha&&!seguro){movSeguro={que,t:Date.now()};return di(`Hay trenes en marcha. Toca otra vez para mover: ${que}.`)}
- movSeguro={que:'',t:0};enviando=true;try{await api('/api/desvios','POST',{ordenes:[...m].map(([d,s])=>({d,s})),conTrenes:seguro});di(`${que}: orden enviada.`+(mano.length?` A mano: ${mano.join('; ')}.`:''));if(mov)mov.pendientes=m.size}catch(x){di(x.message)}finally{enviando=false}
+ movSeguro={que:'',t:0};enviando=true;try{await api('/api/desvios','POST',{ordenes:[...m].map(([d,s])=>({d,s})),conTrenes:seguro});di(`${que}: orden enviada.`+(van.length?` También: ${van.join(' · ')}.`:'')+(mano.length?` A mano: ${mano.join('; ')}.`:''));if(mov)mov.pendientes=m.size}catch(x){di(x.message)}finally{enviando=false}
  empiezaMover()}
 function tocaDesvio(id){const u=unidades().find(u=>u.ids.includes(id));if(!u.listo)return di(`«${e.desvios[id].n}» no tiene motor y dirección. Se ponen en «Definir».`);
  const k=u.op.findIndex(o=>esta(o[1])),o=u.op[(k+1)%u.op.length];mueve(o[1],`${u.n}, ${o[0].toLowerCase()}`)}
@@ -236,11 +236,12 @@ const empiezaMover=()=>{if(!moviendo())return;if(PLACA)miraMover(++movVez);else{
 function pintaMover(){const f=JSON.stringify([mov,movFallo,e.rutas,e.desvios]);if(f===movTexto)return;movTexto=f;
  avisos([...(movFallo?[movFallo]:[]),...(mov&&!mov.responde?['La Z21 no responde.']:mov&&(mov.via!=='encendida'||mov.detenida)?['La vía está sin corriente o parada: los desvíos no se mueven. Reanuda la marcha en Mandos.']:[])]);
  const no=!mov?.responde||mov.via!=='encendida'||mov.detenida,us=unidades(),fila=(t,s)=>{const l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('small');b.textContent=s;a.append(t,b);l.append(a);return l};
- $('unidades').replaceChildren(...us.sort((a,b)=>b.listo-a.listo).map(u=>{const dirs=[...new Set(u.ids.map(i=>e.desvios[i].dir))].filter(Boolean),k=u.listo?u.op.findIndex(o=>esta(o[1])):-1,l=fila(u.n,!u.listo?u.ids.some(i=>e.desvios[i].motor)?'Falta su dirección':'A mano':`Dirección ${dirs.join(' y ')}`+(k<0?mov?.pendientes?' · moviéndose':' · sin datos: aún no se ha movido':''));
+ $('unidades').replaceChildren(...us.sort((a,b)=>b.listo-a.listo).map(u=>{const dirs=[...new Set(u.ids.map(i=>e.desvios[i].dir))].filter(Boolean),en=hazEnlaces(),con=[...new Set(u.ids.map(i=>en[i]).filter(i=>i&&vale(i)&&!u.ids.includes(i)).map(i=>e.desvios[i].dir))],k=u.listo?u.op.findIndex(o=>esta(o[1])):-1,l=fila(u.n,!u.listo?u.ids.some(i=>e.desvios[i].motor)?'Falta su dirección':'A mano':`Dirección ${dirs.join(' y ')}`+(con.length?` · va con el ${con.join(' y el ')}`:'')+(k<0?mov?.pendientes?' · moviéndose':' · sin datos: aún no se ha movido':''));
   if(u.listo){const g=document.createElement('span');g.className='junto';g.setAttribute('role','group');g.setAttribute('aria-label',u.n);g.append(...u.op.map((o,j)=>{const b=boton(o[0],()=>mueve(o[1],`${u.n}, ${o[0].toLowerCase()}`));b.setAttribute('aria-pressed',j===k);b.disabled=no;return b}));l.append(g)}return l}));
  $('rutas').replaceChildren(...e.rutas.map((r,k)=>{const l=fila(r.n,Object.entries(r.pos).map(([i,q])=>`${vale(i)?e.desvios[i].dir:'a mano, '+e.desvios[i].n} ${q==='r'?'recto':'desviado'}`).join(' · ')),p=boton('Poner',()=>mueve(r.pos,r.n)),b=boton('Quitar',()=>{cambio(()=>e.rutas.splice(k,1));di(`Ruta «${r.n}» quitada. Con «Deshacer» vuelve.`)});if(esta(r.pos)){l.className='puesta';p.textContent='Puesta'}p.className='principal';p.disabled=no;b.setAttribute('aria-label','Quitar la ruta '+r.n);l.append(p,b);return l}));
  dibuja()}
-function dibujaMover(){let h='';for(const d of C.desvios){const q=puesto(d.id);h+=`<path d="${linea(d.r)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/><path d="${linea(d.d)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/>`+(q?`<path d="${linea(d[q])}" fill="none" stroke="var(--ok)" stroke-width="1.9" stroke-linecap="round"/>`:'')}
+// En el triple, si el primer motor desvía, el tren ya no pasa por el segundo: no se pinta.
+function dibujaMover(){let h='';const tr=triple(),sobra=tr&&puesto(tr[0].id)==='d'?tr[1].id:null;let verde='';for(const d of C.desvios){const q=d.id===sobra?null:puesto(d.id);h+=`<path d="${linea(d.r)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/><path d="${linea(d.d)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/>`;if(q)verde+=`<path d="${linea(d[q])}" fill="none" stroke="var(--ok)" stroke-width="1.9" stroke-linecap="round"/>`}h+=verde;
  for(const d of C.desvios){const v=vale(d.id);h+=numeroDesvio(d,v?e.desvios[d.id].dir:'–',v?'#0a5cff':'var(--desv)',v?'#fff':'var(--bg)')}return h}
 function listasRuta(){for(const i of['rde','ra']){const v=$(i).value;$(i).replaceChildren(...para().map(([n,t])=>new Option(t,n)));if(v)$(i).value=v;if(i==='ra'&&$(i).selectedIndex<1&&!v)$(i).selectedIndex=1}}
 // El camino lo busca el mismo motor de los programas, en los dos sentidos.
@@ -303,6 +304,19 @@ function hazJuntos(){const j={},pon=(a,p,b,q)=>((j[a]??={})[p]??=[]).push([b,q])
  for(const a of C.desvios)for(const b of C.desvios){if(a===b||!e.desvios[a.id].dir||e.desvios[a.id].dir!==e.desvios[b.id].dir||t?.includes(a)&&t.includes(b))continue;pon(a.id,'r',b.id,'r');pon(a.id,'d',b.id,'d')}return j}
 // Cómo se ponen los dos motores del triple para cada vía.
 function textoTriple(){const t=triple();if(!t)return'';const[a,b]=t.map(d=>e.desvios[d.id].dir||'?');return a===b&&a!=='?'?'Los dos motores del triple necesitan direcciones distintas.':`Triple: vía 1, el ${a} desviado y el ${b} recto. Vía 2, los dos rectos. Vía 3, el ${a} recto y el ${b} desviado. Los dos desviados, nunca.`}
+// Enlaces: dos desvíos con las ramas desviadas una frente a otra, unidas por poca vía. Van los dos desviados o los dos rectos.
+let enlacesDe=null,enlaces={};
+function hazEnlaces(){if(enlacesDe===C)return enlaces;enlacesDe=C;enlaces={};const pega=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1])<.1,punta=d=>d.d[d.d.length-1],otro=(d,p)=>C.desvios.find(f=>f!==d&&pega(punta(f),p));
+ for(const d of C.desvios){let n=Object.keys(N).find(n=>pega(N[n],punta(d))),largo=0,f;const vistas=new Set;
+  while(n&&!(f=otro(d,N[n]))&&largo<30){const i=junto[n].find(i=>!V[i][3]&&!vistas.has(i));if(i===undefined)break;vistas.add(i);largo+=V[i][2];n=V[i][0]===n?V[i][1]:V[i][0]}
+  if(f&&largo<30)enlaces[d.id]=f.id}
+ return enlaces}
+// Añade a unas posiciones los desvíos que tienen que acompañarlas. Lo pedido manda: si un compañero lo contradice, no se añade.
+function conCompanas(pos){const out={...pos},j=hazJuntos(),en=hazEnlaces(),cola=Object.keys(out);
+ while(cola.length){const a=cola.shift(),b=en[a],q=out[a];if(!b||out[b])continue;
+  const m={[b]:q},v=[b];while(v.length){const x=v.shift();for(const[y,w]of j[x]?.[m[x]]||[])if(!m[y]){m[y]=w;v.push(y)}}
+  if(Object.keys(m).some(x=>out[x]&&out[x]!==m[x]))continue;for(const x in m)if(!out[x]){out[x]=m[x];cola.push(x)}}
+ return out}
 const hazRed=()=>Programas.red({juntos:hazJuntos(),placa:C.placa?{centro:C.placa,puente:PUENTE,nodos:bocas()}:null,vias:V,de:bl.de,ramas,bloques:bl.map(b=>({num:b.s.num,desv:b.t==='desv',detector:b.ent!=null}))});
 function prepara(){anda=false;const p=e.programas[prog];sim=p&&p.trenes.length?Programas.simulador(hazRed(),{trenes:p.trenes.map(t=>({...t,nombre:nombreTren(t.dir),pasos:t.pasos.map(x=>x.a==='ir'?{...x,v:x.v/KMH}:{...x}),sentido:t.sentido}))},{aceleracion:8,margen:3,semilla:Date.now()%4294967296}):null}
 // Un programa no puede mover un desvío marcado sin motor: solo pasa por él en su posición normal.

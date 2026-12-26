@@ -1685,9 +1685,14 @@
   "texto": "Hai trens en marcha. Toca outra vez para mover: {0}."
  },
  {
-  "id": "8b4d47d6",
+  "id": "0d6d23c0",
   "de": "tracks.html",
-  "texto": "{0}: orde enviada.{1}"
+  "texto": "{0}: orde enviada.{1}{2}"
+ },
+ {
+  "id": "2ae1f8c6",
+  "de": "tracks.html",
+  "texto": "Tamén: {0}."
  },
  {
   "id": "1f688722",
@@ -1725,9 +1730,19 @@
   "texto": "Á man"
  },
  {
-  "id": "5c8da6d0",
+  "id": "c89c920b",
   "de": "tracks.html",
-  "texto": "Enderezo {0}{1}"
+  "texto": "Enderezo {0}{1}{2}"
+ },
+ {
+  "id": "fa106420",
+  "de": "tracks.html",
+  "texto": "· vai co {0}"
+ },
+ {
+  "id": "ba6c6350",
+  "de": "tracks.html",
+  "texto": "e o"
  },
  {
   "id": "b65013db",
@@ -2813,6 +2828,11 @@
   "id": "7bc06483",
   "de": "demo.html",
   "texto": "Comezar a demo"
+ },
+ {
+  "id": "5c8da6d0",
+  "de": "tracks.html",
+  "texto": "Enderezo {0}{1}"
  },
  {
   "id": "69619e4c",

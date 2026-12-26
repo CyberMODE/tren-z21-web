@@ -1685,9 +1685,14 @@
   "texto": "Trains are running. Tap again to move: {0}."
  },
  {
-  "id": "8b4d47d6",
+  "id": "0d6d23c0",
   "de": "tracks.html",
-  "texto": "{0}: command sent.{1}"
+  "texto": "{0}: command sent.{1}{2}"
+ },
+ {
+  "id": "2ae1f8c6",
+  "de": "tracks.html",
+  "texto": "Also: {0}."
  },
  {
   "id": "1f688722",
@@ -1725,9 +1730,19 @@
   "texto": "Manual"
  },
  {
-  "id": "5c8da6d0",
+  "id": "c89c920b",
   "de": "tracks.html",
-  "texto": "Address {0}{1}"
+  "texto": "Address {0}{1}{2}"
+ },
+ {
+  "id": "fa106420",
+  "de": "tracks.html",
+  "texto": "· goes with {0}"
+ },
+ {
+  "id": "ba6c6350",
+  "de": "tracks.html",
+  "texto": "and the"
  },
  {
   "id": "b65013db",
@@ -2813,6 +2828,11 @@
   "id": "7bc06483",
   "de": "demo.html",
   "texto": "Start demo"
+ },
+ {
+  "id": "5c8da6d0",
+  "de": "tracks.html",
+  "texto": "Address {0}{1}"
  },
  {
   "id": "69619e4c",

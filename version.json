@@ -1,10 +1,9 @@
 {
- "version": "0.9.0",
- "fecha": "2026-12-26 21:45",
- "archivo": "tren-0.9.0.zip",
+ "version": "0.9.1",
+ "fecha": "2026-12-26 21:57",
+ "archivo": "tren-0.9.1.zip",
  "novedades": [
-  "Los números de los desvíos ya no tapan la vía",
-  "Detectores hechos en casa, por WiFi, en Tracks",
-  "Las versiones nuevas se encuentran al momento"
+  "Los desvíos que se dan de frente se mueven juntos",
+  "El triple ya no marca dos vías a la vez"
  ]
 }
