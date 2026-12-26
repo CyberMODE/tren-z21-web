@@ -1,0 +1,2442 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#126b46">
+<title>Mandos · Tren</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f6f4;
+  --surface:#fff;
+  --soft:#f5f8f6;
+  --text:#192b22;
+  --muted:#586960;
+  --line:#dce5df;
+  --green:#126b46;
+  --hover:#0d5738;
+  --tint:#e6f4eb;
+  --danger:#af2929;
+  --danger-bg:#fff0ee;
+  --warning:#805000;
+  --warning-bg:#fff5da;
+  --focus:#168852;
+  --shadow:0 2px 5px #163e2410;
+  --stop:#bd2028;
+  --dock:85px;
+  --keyboard:0px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#101713;
+    --surface:#19231e;
+    --soft:#202e26;
+    --text:#edf5ef;
+    --muted:#afc2b5;
+    --line:#35483d;
+    --green:#83dfac;
+    --hover:#a3edc3;
+    --tint:#203e2e;
+    --danger:#ffaaa3;
+    --danger-bg:#432724;
+    --warning:#f5cf83;
+    --warning-bg:#3e321d;
+    --focus:#83dfac;
+    --shadow:none;
+    --stop:#c3222b;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{
+  scroll-padding-top:16px;
+  scroll-padding-bottom:calc(var(--dock) + 24px);
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  -webkit-text-size-adjust:100%;
+  touch-action:manipulation;
+}
+button,input{font:inherit}
+button,input,summary,a{touch-action:manipulation}
+button,summary{cursor:pointer}
+button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:46px;
+  min-width:44px;
+  padding:10px 17px;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:var(--surface);
+  color:var(--text);
+  font-weight:600;
+  line-height:1.35;
+  -webkit-tap-highlight-color:transparent;
+  -webkit-user-select:none;
+  user-select:none;
+}
+button:disabled{opacity:.5;cursor:default}
+button.primary,button[aria-pressed="true"]{
+  background:var(--green);
+  border-color:var(--green);
+  color:var(--surface);
+}
+button.secondary{
+  color:var(--green);
+  background:var(--tint);
+  border-color:transparent;
+}
+button.danger{color:var(--danger);border-color:var(--danger)}
+button.danger.solid{background:var(--danger);color:var(--surface)}
+@media(hover:hover){
+  button:not(:disabled):hover{background:var(--soft);border-color:var(--green)}
+  button.primary:not(:disabled):hover,
+  button[aria-pressed="true"]:not(:disabled):hover{
+    background:var(--hover);
+    border-color:var(--hover);
+    color:var(--surface);
+  }
+  button.danger:not(:disabled):hover{
+    background:var(--danger-bg);
+    border-color:var(--danger);
+    color:var(--danger);
+  }
+}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+a{color:var(--green);overflow-wrap:anywhere}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:1.1rem;line-height:1.1;letter-spacing:-.04em}
+h2{font-size:1.1rem;letter-spacing:-.035em;line-height:1.3}
+h3{font-size:1rem;font-weight:650}
+small,.hint,.muted{color:var(--muted);font-size:.875rem}
+.hint{margin-top:6px;overflow-wrap:anywhere}
+svg{
+  width:21px;
+  height:21px;
+  flex:none;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.8;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.wrap{
+  width:min(1440px,100%);
+  margin:auto;
+  padding-inline:clamp(10px,2vw,24px);
+}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.top,.row,.heading,.actions,.foot,.brand,.inline{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.top,.row,.heading,.actions,.foot{justify-content:space-between}
+.brand{gap:11px}
+.logo{
+  display:grid;
+  place-items:center;
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:var(--green);
+  color:var(--surface);
+}
+.logo svg{width:22px;height:22px}
+.brand small{display:block;line-height:1.2}
+main{
+  padding-top:8px;
+  padding-bottom:calc(var(--dock) + var(--keyboard) + 10px);
+}
+.heading{margin-bottom:8px;flex-wrap:wrap}
+.heading h2,.card-title{display:flex;align-items:center;gap:10px}
+.card-title svg{color:var(--green)}
+.card{
+  min-width:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:12px 14px;
+  box-shadow:var(--shadow);
+}
+.top{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  gap:18px;
+  padding-block:5px;
+}
+.telemetry{min-width:0}
+.telemetry{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+.status{
+  display:flex;
+  gap:7px;
+  align-items:center;
+  font-size:.92rem;
+  font-weight:650;
+  line-height:1.25;
+}
+.dot{
+  display:inline-block;
+  flex:none;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:currentColor;
+}
+[data-tone="good"]{color:var(--green)}
+[data-tone="bad"]{color:var(--danger)}
+[data-tone="warn"]{color:var(--warning)}
+.meters{
+  display:flex;
+  gap:14px;
+  color:var(--muted);
+  font-size:.85rem;
+  line-height:1.25;
+  font-variant-numeric:tabular-nums;
+}
+.heading .inline{gap:8px;flex-wrap:wrap}
+.count{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:3px 9px;
+  background:var(--tint);
+  color:var(--green);
+  border-radius:20px;
+  font-size:.8rem;
+  font-weight:650;
+  letter-spacing:0;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));
+  align-items:start;
+  gap:10px;
+}
+.notice{
+  border-radius:10px;
+  padding:8px 12px;
+  font-size:.95rem;
+  font-weight:550;
+  overflow-wrap:anywhere;
+  background:var(--warning-bg);
+  color:var(--warning);
+}
+.notice.error{background:var(--danger-bg);color:var(--danger)}
+.notice.info{background:var(--tint);color:var(--green)}
+#messages:not(:empty){margin-bottom:8px}
+#messages .notice+.notice{margin-top:8px}
+#messages:has(> [hidden]:only-child){margin-bottom:0}
+#messages{display:grid;gap:8px}
+#messages:not(:has(> :not([hidden]))){margin:0}
+#offline{font-size:1.08rem;font-weight:700}
+.empty{text-align:center;padding:36px 20px}
+.empty-icon{
+  display:grid;
+  place-items:center;
+  margin:0 auto 16px;
+  color:var(--green);
+  background:var(--tint);
+  width:66px;
+  height:66px;
+  border-radius:20px;
+}
+.empty-icon svg{width:36px;height:36px}
+.empty h3{font-size:1.15rem}
+.empty p{max-width:390px;margin:9px auto 20px;color:var(--muted)}
+/* Con una sola máquina en pantalla ancha: mandos a la izquierda y funciones a la derecha. */
+@media(min-width:700px){
+  .grid:has(> .loco:only-child){grid-template-columns:minmax(0,1fr)}
+  .loco:only-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);grid-template-rows:repeat(7,auto) 1fr;column-gap:16px;align-items:start}
+  .loco:only-child>*{grid-column:1}
+  .loco:only-child>.section:last-child{grid-column:2;grid-row:1/9;margin-top:0}
+}
+.loco-head{align-items:center;gap:8px}
+.photo{flex:none;width:150px;padding:3px;border-radius:9px;background:#fff}
+/* Nunca a más de la mitad de sus píxeles: nítida en Retina. */
+.photo img{display:block;width:auto;height:auto;max-width:100%}
+@media(max-width:999px){.photo{width:112px}}
+@media(min-width:366px){.loco:not(:only-child) .photo{width:112px}}
+.identity{min-width:0;flex:1;container-type:inline-size}
+/* Fuera de la vía: apagada y encogida. Solo foto, nombre, dirección y lápiz. */
+.loco.off{order:1;background:none;box-shadow:none}
+.loco.off>:not(.loco-head),.loco.off .volume{display:none}
+.loco.off .photo{opacity:.4;filter:grayscale(1)}
+.loco.off .loco-name,.loco.off .address strong{color:var(--muted)}
+.loco-head{position:relative}
+.wake{position:absolute;inset:0 52px 0 0;min-height:0;padding:0;border:0;border-radius:9px;background:none}
+.loco:not(.off) .wake{display:none}
+.loco-name{
+  font-size:1.08rem;
+  line-height:1.2;
+  letter-spacing:-.025em;
+  overflow-wrap:anywhere;
+}
+.address{display:flex;align-items:center;gap:5px;margin-top:1px;font-size:.85rem;line-height:1.3}
+.volume svg{width:17px;height:17px;flex:none}
+.volume:disabled{opacity:1}
+.ask-volume{margin-top:8px;font-size:.85rem}
+.ask-volume p{margin:0 0 8px}
+.ask-volume div{display:flex;gap:8px}
+.ask-volume button{flex:1;min-height:44px}
+.volume::after{content:"";position:absolute;inset:-7px 0}
+.volume{position:relative;justify-content:flex-start;min-height:30px;padding:0;border:0;background:none;color:var(--green);font:inherit;font-size:.85rem;line-height:1.2;font-weight:600;text-align:left;font-variant-numeric:tabular-nums;cursor:pointer}
+.address strong{color:var(--text);font-variant-numeric:tabular-nums}
+.address,.epoch{white-space:nowrap}
+.address .short{display:none}
+@container(max-width:163px){.address .long{display:none}.address .short{display:inline}}
+.edit{padding:0;width:44px;color:var(--green)}
+.local-messages{
+  display:grid;
+  gap:7px;
+}
+.local-messages .notice{margin-top:8px;font-size:.9rem}
+.local-messages .notice+.notice{margin-top:0}
+.speed-row{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:8px;
+  margin-top:8px;
+}
+.speed{
+  display:flex;
+  align-items:baseline;
+  gap:5px;
+  color:var(--green);
+  font-variant-numeric:tabular-nums;
+  line-height:1;
+}
+.speed-value{
+  font-size:2.2rem;
+  font-weight:750;
+  letter-spacing:-.065em;
+}
+.unit{font-size:1.05rem;font-weight:650}
+.speed-meta{text-align:right;font-size:.875rem;color:var(--muted)}
+.actual{font-weight:650;color:var(--text)}
+.speed-meta strong{font-variant-numeric:tabular-nums}
+.slider-wrap{margin:5px 0 7px}
+input[type="range"]{
+  --fill:0%;
+  display:block;
+  appearance:none;
+  -webkit-appearance:none;
+  width:100%;
+  height:48px;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:13px;
+  background:transparent;
+  cursor:pointer;
+  touch-action:none;
+  -webkit-user-select:none;
+  user-select:none;
+  -webkit-tap-highlight-color:transparent;
+}
+input[type="range"]::-webkit-slider-runnable-track{
+  height:46px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:linear-gradient(to right,var(--green) 0 var(--fill),var(--soft) var(--fill) 100%);
+}
+input[type="range"]::-webkit-slider-thumb{
+  appearance:none;
+  -webkit-appearance:none;
+  width:36px;
+  height:48px;
+  margin-top:-2px;
+  background:var(--surface);
+  border:3px solid var(--green);
+  border-radius:11px;
+  box-shadow:0 2px 5px #0002;
+}
+input[type="range"]::-moz-range-track{
+  height:46px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:linear-gradient(to right,var(--green) 0 var(--fill),var(--soft) var(--fill) 100%);
+}
+input[type="range"]::-moz-range-thumb{
+  width:30px;
+  height:42px;
+  background:var(--surface);
+  border:3px solid var(--green);
+  border-radius:11px;
+  box-shadow:0 2px 5px #0002;
+}
+input[type="range"]:disabled{opacity:.52;cursor:default}
+.scale{
+  display:flex;
+  justify-content:space-between;
+  color:var(--muted);
+  font-size:.8rem;
+  font-variant-numeric:tabular-nums;
+}
+.laps-length{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.92rem}
+.laps-length span{display:flex;align-items:center;gap:6px}
+.laps-length input[type]{width:7em;text-align:right}
+.laps-result{margin:8px 0;min-height:2.9em}
+.laps-result strong{display:block;font-size:1.35rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.laps-result .muted{font-size:.87rem;font-variant-numeric:tabular-nums}
+.laps-buttons{display:grid;grid-template-columns:2fr 1fr;gap:8px}
+.laps-buttons button{min-height:52px;touch-action:manipulation}
+.speed-buttons{
+  display:grid;
+  grid-template-columns:1fr 1.6fr 1fr;
+  gap:7px;
+}
+.speed-buttons button{min-height:46px;padding:6px}
+.step{font-size:1.6rem;line-height:1}
+.stop-loco{background:var(--danger-bg)}
+.section{position:relative;margin-top:7px}
+.directions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.directions button{padding-inline:7px;gap:5px;font-size:.95rem}
+.directions button[aria-pressed=true]:disabled{opacity:.8}
+.functions{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:6px;
+}
+.functions button{
+  position:relative;
+  min-width:0;
+  padding:10px 2px;
+  font-size:.92rem;
+  font-variant-numeric:tabular-nums;
+}
+.functions button:first-child.lights{grid-column:span 2;gap:5px}
+.functions button[aria-pressed=true]::after{
+  content:"";
+  position:absolute;
+  bottom:4px;
+  width:12px;
+  height:2px;
+  border-radius:4px;
+  background:currentColor;
+}
+.functions button[aria-busy=true]{border-style:dashed}
+.functions button.pressed{background:var(--green);color:var(--surface)}
+.functions button{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.named .functions{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}
+.named .functions button{flex-direction:column;gap:1px;min-height:46px;padding:4px 2px;line-height:1.1;font-size:.8rem;overflow-wrap:anywhere}
+.named .functions button.lights{grid-column:auto}
+.named .functions small{font-size:.7rem;opacity:.75}
+.functions button[hidden]{display:none}
+nav.pages{display:flex;gap:2px}
+nav.pages a{min-height:44px;display:inline-flex;align-items:center;padding:0 9px;border-radius:9px;color:var(--green);font-size:.92rem;font-weight:600;text-decoration:none}
+nav.pages a:hover{text-decoration:underline}
+nav.pages a[aria-current]{color:var(--text)}
+summary{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  min-height:44px;
+  color:var(--green);
+  font-weight:600;
+  font-size:.88rem;
+  list-style:none;
+  border-radius:8px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"";
+  width:8px;
+  height:8px;
+  margin-right:6px;
+  border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor;
+  transform:rotate(45deg) translateY(-2px);
+}
+details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.rail-actions{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  margin-top:4px;
+}
+#power{
+  color:var(--danger);
+  background:transparent;
+  border-color:transparent;
+  font-size:.92rem;
+  padding-inline:10px;
+}
+#power:not(:disabled):hover{background:var(--danger-bg)}
+#dock{
+  position:fixed;
+  z-index:1000;
+  left:0;
+  right:0;
+  bottom:var(--keyboard);
+  background:var(--surface);
+  padding:8px max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
+  box-shadow:0 -4px 18px #102e1d15;
+  border-top:1px solid var(--line);
+  pointer-events:auto;
+}
+#stop{
+  display:flex;
+  width:100%;
+  min-height:66px;
+  padding:8px;
+  border:0;
+  border-radius:15px;
+  background:var(--stop);
+  color:#fff;
+  font-size:1.8rem;
+  font-weight:800;
+  letter-spacing:.075em;
+  gap:13px;
+  touch-action:manipulation;
+  box-shadow:inset 0 -3px 0 #0002;
+}
+#stop svg{width:32px;height:32px;stroke-width:2.2}
+#stop:hover{background:#a71922}
+#stop:active{background:#90121a;box-shadow:none}
+#stop:focus-visible{outline-offset:3px}
+#resumeRow{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 8px;
+  max-width:700px;
+  padding:0 0 8px;
+  border-bottom:1px solid var(--line);
+}
+#resumeRow p{font-size:.875rem;color:var(--muted);line-height:1.35}
+#resume{flex:none}
+#stopWarning{
+  margin:0 auto 10px;
+  font-size:clamp(1rem,3vw,1.3rem);
+  font-weight:750;
+  line-height:1.3;
+  text-align:center;
+  color:var(--danger);
+  overflow-wrap:anywhere;
+  max-height:22vh;
+  overflow:auto;
+}
+#overlay{
+  position:fixed;
+  z-index:500;
+  inset:0 0 calc(var(--dock) + var(--keyboard)) 0;
+  background:#081d1566;
+  display:flex;
+  padding:15px;
+  overflow:auto;
+  overscroll-behavior:contain;
+}
+.dialog{
+  width:min(440px,100%);
+  margin:auto;
+  box-shadow:0 12px 48px #0002;
+}
+@media(max-width:480px){#sort span{display:none}}
+#sortList{list-style:none;margin:0 0 12px;padding:0}
+#sortList li{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+#sortList li:first-child{border-top:0}
+#sortList span{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600;line-height:1.25}
+#sortList small{display:block;color:var(--muted);font-weight:400}
+#sortList button{flex:none;width:48px;min-height:44px;padding:0}
+.dialog .heading{margin-bottom:18px}
+.close{padding:8px;min-width:46px}
+.field{display:grid;gap:5px;margin-bottom:15px;min-width:0}
+.field label{font-weight:600}
+.field input,.laps-length input{
+  display:block;
+  width:100%;
+  min-width:0;
+  min-height:48px;
+  padding:10px 12px;
+  color:var(--text);
+  background:var(--soft);
+  border:1px solid var(--muted);
+  border-radius:10px;
+  font-size:16px;
+}
+.field .hint{margin-top:0}
+.dialog .actions{gap:9px;flex-wrap:wrap;margin-top:18px}
+.dialog .actions button{flex:1}
+#removeArea,#offArea{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}
+#removeArea button,#offArea button{width:100%}
+#removeReason,#offHint{margin-top:8px}
+#formError{margin-top:10px}
+body.editing{overflow:hidden}
+.sr-only{
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  margin:-1px;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0;
+}
+@media(max-width:600px){
+  .top{gap:10px}
+  .brand>div:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  nav.pages a{padding-inline:7px}
+  nav.pages a[aria-current]{display:none}
+  .card{padding:10px 12px}
+}
+@media(max-width:365px){
+  .wrap{padding-inline:12px}
+  .photo{width:84px}
+  #add{padding-inline:10px;font-size:.92rem;gap:5px}
+  #add svg{width:17px}
+  .edit{padding-inline:10px}
+  .functions{gap:6px}
+  .functions button{font-size:.87rem}
+  .directions button{font-size:.88rem;padding-inline:4px}
+  .speed-buttons{gap:7px}
+  #resumeRow{gap:10px}
+  #resume{padding-inline:12px}
+  #resumeRow p{font-size:.8rem}
+  #overlay{padding:9px}
+}
+@media(max-height:480px){
+  #dock{padding-top:6px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+  #stop{min-height:60px;font-size:1.6rem;padding:8px}
+  #resumeRow{padding:0 0 6px;margin-bottom:7px}
+  #stopWarning{font-size:1rem;margin-bottom:6px}
+}
+@media(forced-colors:active){
+  button[aria-pressed=true]{border:3px solid Highlight}
+  #stop{border:3px solid ButtonText}
+  input[type=range]{appearance:auto}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="trainIcon" viewBox="0 0 24 24">
+    <rect x="5" y="3" width="14" height="15" rx="4"/>
+    <path d="M5 11h14M12 3v8M8 18l-3 3m11-3 3 3M8 21h8M8.5 14.5h.1m6.8 0h.1"/>
+  </symbol>
+  <symbol id="plusIcon" viewBox="0 0 24 24">
+    <path d="M12 5v14M5 12h14"/>
+  </symbol>
+  <symbol id="lightIcon" viewBox="0 0 24 24">
+    <path d="M9 17c0-3-4-4-4-8a7 7 0 1 1 14 0c0 4-4 5-4 8zM9 20h6m-5 3h4"/>
+  </symbol>
+</svg>
+<header id="header">
+  <div class="wrap top">
+    <div class="brand">
+      <div class="logo">
+        <svg aria-hidden="true"><use href="#trainIcon"/></svg>
+      </div>
+      <div>
+        <h1>Tren</h1>
+        <small>Mandos</small>
+      </div>
+    </div>
+    <div class="telemetry">
+      <div id="status" class="status" role="status" aria-live="polite">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="statusText">Conectando…</span>
+      </div>
+      <div class="meters">
+        <span id="voltage" aria-label="Tensión">— V</span>
+        <span id="current" aria-label="Corriente">— A</span>
+      </div>
+    </div>
+    <nav class="pages" aria-label="Páginas"><a href="/mandos" aria-current="page">Mandos</a><a href="/trenes">Listado</a><a href="/tracks">Tracks</a><a href="/demo">Demo</a><a href="/">Ajustes</a></nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <div id="messages">
+    <p id="offline" class="notice error" role="alert" hidden>Sin conexión con la placa: los trenes en marcha se paran solos</p>
+    <p id="auth" class="notice error" role="alert" hidden>Debes volver a identificarte. <a href="/mandos">Recarga la página</a>.</p>
+    <p id="globalError" class="notice error" role="alert" hidden></p>
+    <p id="storageWarning" class="notice" role="status" aria-live="polite" hidden></p>
+    <p id="railNotice" class="notice" role="status" aria-live="polite" hidden></p>
+  </div>
+  <div class="heading">
+    <h2>Locomotoras <span class="count" id="count">0 / 8</span></h2>
+    <div class="inline">
+      <button id="sort" type="button" aria-haspopup="dialog" aria-label="Ordenar" title="Ordenar" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 20V4M4 8l4-4 4 4M16 4v16M12 16l4 4 4-4"/></svg>
+        <span>Ordenar</span>
+      </button>
+      <button id="add" class="primary" type="button" aria-haspopup="dialog">
+        <svg aria-hidden="true"><use href="#plusIcon"/></svg>
+        Añadir
+      </button>
+    </div>
+  </div>
+  <section class="card empty" id="empty" hidden>
+    <div class="empty-icon">
+      <svg aria-hidden="true"><use href="#trainIcon"/></svg>
+    </div>
+    <h3>Añade tu primera locomotora</h3>
+    <p>Escribe su nombre y su dirección digital. Las locomotoras nuevas suelen traer la dirección <strong>3</strong>.</p>
+    <button class="primary" id="firstAdd" type="button" aria-haspopup="dialog">
+      <svg aria-hidden="true"><use href="#plusIcon"/></svg>
+      Añadir locomotora
+    </button>
+  </section>
+  <div class="grid" id="cards"></div>
+  <div class="rail-actions">
+    <button id="power" type="button" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2v10M6.5 5.5a9 9 0 1 0 11 0"/>
+      </svg>
+      Cortar corriente
+    </button>
+  </div>
+</main>
+
+<div id="overlay" hidden>
+  <section class="card dialog" id="dialog" role="dialog" aria-labelledby="dialogTitle" tabindex="-1">
+    <div class="heading">
+      <h2 id="dialogTitle">Añadir locomotora</h2>
+      <button id="close" type="button" class="close" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="name">Nombre</label>
+        <input id="name" name="nombre" type="text" maxlength="60" required autocomplete="off" placeholder="Por ejemplo, Talgo">
+      </div>
+      <div class="field">
+        <label for="address">Dirección</label>
+        <input id="address" name="direccion" type="number" inputmode="numeric" min="1" max="9999" step="1" required autocomplete="off" aria-describedby="addressHint">
+        <p id="addressHint" class="hint">De 1 a 9999. De fábrica suele ser la 3.</p>
+      </div>
+      <div class="field">
+        <label for="limit">Velocidad máxima (%)</label>
+        <input id="limit" name="maxima" type="number" inputmode="numeric" min="10" max="100" step="1" value="40" required aria-describedby="limitHint">
+        <p id="limitHint" class="hint">De 10 a 100 %. Por defecto, 40 %.</p>
+      </div>
+      <p class="notice error" id="formError" role="alert" hidden></p>
+      <div class="actions">
+        <button type="button" id="cancel">Cancelar</button>
+        <button type="submit" class="primary" id="save">Añadir</button>
+      </div>
+    </form>
+    <div id="offArea" hidden>
+      <button id="turnOff" type="button">No está en la vía</button>
+      <p id="offHint" class="hint">Apaga y encoge su tarjeta. Tócala para volver a encenderla.</p>
+    </div>
+    <div id="removeArea" hidden>
+      <button id="remove" class="danger" type="button">Quitar locomotora</button>
+      <p id="removeReason" class="hint" aria-live="polite"></p>
+    </div>
+  </section>
+  <section class="card dialog" id="sortDialog" role="dialog" aria-labelledby="sortTitle" tabindex="-1" hidden>
+    <div class="heading">
+      <h2 id="sortTitle">Ordenar tarjetas</h2>
+      <button id="sortClose" type="button" class="close" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <ol id="sortList"></ol>
+    <p class="hint">Las que no están en la vía salen siempre al final. El orden se guarda en este dispositivo.</p>
+    <div class="actions"><button id="sortDone" class="primary" type="button">Hecho</button></div>
+  </section>
+</div>
+
+<footer id="dock">
+  <div id="stopWarning" role="alert" aria-live="assertive" hidden></div>
+  <div id="resumeRow" hidden>
+    <button id="resume" class="primary" type="button" aria-describedby="resumeHint">Reanudar</button>
+    <p id="resumeHint">Al reanudar, todas las locomotoras quedan paradas.</p>
+  </div>
+  <button id="stop" type="button" aria-label="STOP. Parada de emergencia de todas las locomotoras" aria-keyshortcuts="Space Escape">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M8 2h8l6 6v8l-6 6H8l-6-6V8z"/>
+      <rect x="8" y="8" width="8" height="8" rx="1" fill="currentColor" stroke="none"/>
+    </svg>
+    STOP
+  </button>
+</footer>
+
+<template id="cardTemplate">
+  <article class="card loco">
+    <div class="row loco-head">
+      <div class="identity">
+        <h2 class="loco-name"></h2>
+        <div class="address muted"><span class="long">Dirección</span><span class="short">Dir.</span> <strong></strong><span class="epoch" hidden></span></div>
+      </div>
+      <button type="button" class="edit" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M14 5l5 5M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15z"/>
+        </svg>
+        <span class="sr-only">Editar</span>
+      </button>
+      <button type="button" class="wake"><span class="sr-only"></span></button>
+    </div>
+    <div class="local-messages">
+      <p class="notice ownership" role="status" aria-live="polite" hidden></p>
+      <p class="notice error local-error" role="alert" hidden></p>
+    </div>
+    <div class="speed-row">
+      <div class="speed">
+        <span class="speed-value">0</span><span class="unit">%</span>
+      </div>
+      <div class="speed-meta">
+        <p class="actual" hidden></p>
+        <p>Máxima <strong class="limit-text">40 %</strong></p>
+      </div>
+    </div>
+    <div class="slider-wrap">
+      <input type="range" class="slider" min="0" max="50" step="1" value="0" disabled>
+      <div class="scale" aria-hidden="true" hidden><span>0 %</span><span class="scale-max">40 %</span></div>
+    </div>
+    <div class="speed-buttons">
+      <button class="step minus" type="button" aria-label="Reducir velocidad" disabled>−</button>
+      <button class="danger stop-loco" type="button" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor" stroke="none"/></svg>
+        Parar
+      </button>
+      <button class="step plus" type="button" aria-label="Aumentar velocidad" disabled>+</button>
+    </div>
+    <section class="section">
+      <h3 class="sr-only">Sentido</h3>
+      <div class="directions" role="group" aria-label="Sentido de marcha">
+        <button class="backward" type="button" aria-pressed="false" disabled>◀ Atrás</button>
+        <button class="forward" type="button" aria-pressed="false" disabled>Adelante ▶</button>
+      </div>
+      <p class="hint direction-hint" hidden></p>
+    </section>
+    <section class="section">
+      <h3 class="sr-only">Funciones</h3>
+      <div class="functions basic" role="group" aria-label="Funciones principales"></div>
+      <details>
+        <summary>Más funciones</summary>
+        <div class="functions extra" role="group" aria-label="Más funciones"></div>
+      </details>
+      <details class="laps">
+        <summary>Medir velocidad</summary>
+        <label class="laps-length">Largo del circuito
+          <span><input type="number" inputmode="decimal" min="50" max="100000" step="any" autocomplete="off"> cm</span></label>
+        <p class="laps-result" role="status" aria-live="polite"><strong></strong> <span class="muted"></span></p>
+        <div class="laps-buttons">
+          <button type="button" class="primary lap">Vuelta</button>
+          <button type="button" class="lap-reset">Borrar</button>
+        </div>
+      </details>
+    </section>
+  </article>
+</template>
+
+<script>
+"use strict";
+(() => {
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement;
+  const STORE = "tren.mandos.locomotoras.v1";
+  const VISTAS = "tren.mandos.vistas.v1";
+  const FUERA = "tren.mandos.fuera.v1";
+  const CIRCUITO = "tren.mandos.circuito.v1";
+  const ESCALA = 160;                      // N
+  // Listado de trenes de la placa, por dirección: nombres de las funciones.
+  const listado = new Map();
+  const MAX_LOCOS = 8;
+  const A_LA_VISTA = 12;                   // botones de función fuera de «Más funciones»
+  const cards = new Map();
+  const headers = {"X-Tren":"1","Content-Type":"application/json"};
+  const clamp = (v,min,max) => Math.min(max,Math.max(min,v));
+  const pct = value => Math.round(value * 100 / 126);
+  const steps = value => Math.round(value * 126 / 100);
+  const now = () => performance.now();
+  const intIn = (v,a,b) => Number.isInteger(v) && v >= a && v <= b;
+
+  function clientId(){
+    const a = new Uint32Array(1);
+    do { crypto.getRandomValues(a); } while(a[0] === 0);
+    return a[0].toString(16).padStart(8,"0");
+  }
+
+  const cliente = clientId();
+  let n = 0;
+  let connected = false;
+  let failures = 0;
+  let authFailed = false;
+  let rail = null;
+  let hidden = document.hidden;
+  let heartbeatBusy = false;
+  let heartbeatController = null;
+  let heartbeatTimer = 0;
+  let heartbeatAgain = false;
+  let heartbeatGeneration = 0;
+  let commandEpoch = 0;
+  let emergency = false;
+  let stopPending = false;
+  let stopFlight = false;
+  let stopTimer = 0;
+  let stopVersion = 0;
+  let railAction = null;
+  let awaitResume = false;
+  let editing = null;
+  let returnFocus = null;
+  let storageReadable = true;
+  let lastStopPointer = -Infinity;
+
+  function setText(el,text){
+    const value = String(text);
+    if(el.textContent !== value) el.textContent = value;
+  }
+
+  function message(el,text){
+    if(text){
+      setText(el,text);
+      el.hidden = false;
+    }else{
+      el.hidden = true;
+      setText(el,"");
+    }
+  }
+
+  function errorText(error){
+    if(error && error.status === 401) return "Recarga la página para volver a identificarte.";
+    if(error && error.api) return error.message;
+    if(error && error.timeout) return "La placa ha tardado demasiado en responder.";
+    return "No se ha podido contactar con la placa.";
+  }
+
+  function authError(){
+    if(authFailed) return;
+    authFailed = true;
+    $("auth").hidden = false;
+    cancelAll();
+    renderAll();
+  }
+
+  async function post(name,data,options={}){
+    const controller = options.controller || new AbortController();
+    let timedOut = false;
+    const timeout = setTimeout(() => {
+      timedOut = true;
+      controller.abort();
+    },options.timeout ?? 2000);
+    try{
+      const response = await fetch("/api/mandos/" + name,{
+        method:"POST",
+        headers,
+        body:JSON.stringify(data),
+        credentials:"same-origin",
+        cache:"no-store",
+        signal:controller.signal,
+        keepalive:!!options.keepalive
+      });
+      if(response.status === 401){
+        authError();
+        throw Object.assign(new Error("Recarga la página."),{status:401,api:true});
+      }
+      let result;
+      try{
+        result = await response.json();
+      }catch(error){
+        if(controller.signal.aborted) throw error;
+        throw Object.assign(new Error("La placa ha enviado una respuesta no válida."),{api:true});
+      }
+      if(!response.ok || !result || result.error || (name !== "latido" && result.ok !== true)){
+        throw Object.assign(
+          new Error(typeof result?.error === "string" ? result.error : "La placa no ha aceptado la petición."),
+          {status:response.status,api:true}
+        );
+      }
+      return result;
+    }catch(error){
+      if(timedOut) throw Object.assign(new Error("Tiempo agotado"),{timeout:true});
+      throw error;
+    }finally{
+      clearTimeout(timeout);
+    }
+  }
+
+  function loadLocos(){
+    try{
+      const raw = localStorage.getItem(STORE);
+      if(!raw) return [];
+      const list = JSON.parse(raw);
+      if(!Array.isArray(list)) throw new Error();
+      const seen = new Set();
+      const valid = [];
+      for(const item of list){
+        if(!item || !intIn(item.loco,1,9999) || seen.has(item.loco) ||
+           typeof item.nombre !== "string" || !item.nombre.trim()) continue;
+        seen.add(item.loco);
+        valid.push({
+          loco:item.loco,
+          nombre:item.nombre.trim().slice(0,60),
+          maxima:intIn(item.maxima,10,100) ? item.maxima : 40
+        });
+        if(valid.length === MAX_LOCOS) break;
+      }
+      return valid;
+    }catch{
+      storageReadable = false;
+      message($("storageWarning"),"No se han podido leer tus locomotoras guardadas en este dispositivo.");
+      return [];
+    }
+  }
+
+  function saveLocos(){
+    try{
+      const list = Array.from(cards.values(), c => ({
+        loco:c.loco,nombre:c.nombre,maxima:c.maxima
+      }));
+      localStorage.setItem(STORE,JSON.stringify(list));
+      storageReadable = true;
+      message($("storageWarning"),"");
+    }catch{
+      message($("storageWarning"),"No se han podido guardar los cambios. Solo estarán disponibles mientras mantengas esta página abierta.");
+    }
+  }
+
+  function usable(){
+    return !hidden && connected && !authFailed && !emergency &&
+      !stopPending && !railAction && !awaitResume &&
+      rail?.responde === true && rail.via === "encendida" && !rail.detenida;
+  }
+
+  function canDrive(c){
+    return usable() && c.state !== null && !c.state.ajena && !c.stopping;
+  }
+
+  function stopped(c){
+    return !!c.state?.conocida && c.state.velocidad === 0 && c.value === 0 &&
+      !c.state.sinConfirmar && !c.dragging && !c.pending && !c.flight && !c.stopping &&
+      !c.needsZero && c.confirmedAfterCommand;
+  }
+
+  function removable(c){
+    return connected && !hidden && !authFailed && !!rail?.responde &&
+      !c.state?.ajena && stopped(c);
+  }
+
+  function setValue(c,value){
+    c.value = clamp(Math.round(value),0,c.maxSteps);
+    c.ui.slider.value = String(c.value);
+    c.ui.slider.style.setProperty("--fill",(100 * c.value / c.maxSteps) + "%");
+    const display = c.value === c.maxSteps ? c.maxima : pct(c.value);
+    setText(c.ui.speed,display);
+    c.ui.slider.setAttribute("aria-valuetext",display + " %");
+    vigilarVueltas(c);
+  }
+
+  function describe(c){
+    const u = c.ui;
+    setText(u.name,c.nombre);
+    setText(u.address,c.loco);
+    setText(u.limit,c.maxima + " %");
+    setText(u.scale,c.maxima + " %");
+    c.maxSteps = steps(c.maxima);
+    u.slider.max = String(c.maxSteps);
+    u.slider.setAttribute("aria-label","Velocidad de " + c.nombre);
+    u.edit.setAttribute("aria-label","Editar " + c.nombre);
+    setText(u.wake.firstElementChild,c.nombre + " no está en la vía. Encender su tarjeta");
+    u.wake.title = "No está en la vía. Toca para encender la tarjeta";
+    u.stop.setAttribute("aria-label","Parar " + c.nombre);
+    u.minus.setAttribute("aria-label","Reducir velocidad de " + c.nombre);
+    u.plus.setAttribute("aria-label","Aumentar velocidad de " + c.nombre);
+    setValue(c,c.value);
+  }
+
+  // --- Máquinas que no están en la vía: tarjeta apagada y encogida ---
+  let fuera = new Set();
+  try{
+    const x = JSON.parse(localStorage.getItem(FUERA));
+    if(Array.isArray(x)) fuera = new Set(x);
+  }catch{/* Todas encendidas */}
+
+  // Nunca se encoge una máquina con velocidad o a medio mandar: la Z21 la arrancaría
+  // al volver a la vía, y hacen falta sus mandos para pararla.
+  function quieta(c){
+    return c.value === 0 && !(c.state?.velocidad > 0) && !c.dragging && !c.pending &&
+      !c.flight && !c.stopping && !c.needsZero && c.pressed.size === 0;
+  }
+
+  function ponerFuera(c,si){
+    if(si === fuera.has(c.loco) || (si && !quieta(c))) return;
+    if(si) fuera.add(c.loco); else fuera.delete(c.loco);
+    try{localStorage.setItem(FUERA,JSON.stringify([...fuera]));}catch{/* Solo en esta página */}
+    renderCard(c);
+  }
+
+  // Solo se sabe de las que contestan en marcha (RailCom). Dos veces seguidas sin
+  // contestar: no está. Una respuesta basta para encenderla.
+  function presencia(c,contesta){
+    const v = c.volumen;
+    v.mirada = now();
+    v.mudas = contesta ? 0 : v.mudas + 1;
+    if(contesta){
+      c.abierta = false;
+      ponerFuera(c,false);
+    }else if(v.mudas >= 2 && !c.abierta) ponerFuera(c,true);
+  }
+
+  // De una en una y la que más tiempo lleva sin mirarse. Las que están en marcha, no.
+  setInterval(() => {
+    if(!usable() || Array.from(cards.values()).some(c => c.volumen?.leyendo || c.dragging || c.pressed.size)) return;
+    let toca = null;
+    for(const c of cards.values()){
+      const v = c.volumen;
+      if(!v?.enMarcha || !v.pedido || !c.state?.conocida || !quieta(c)) continue;
+      const cada = fuera.has(c.loco) ? 6000 : v.mudas ? 1000 : 15000;
+      if(now() - v.mirada >= cada && (!toca || v.mirada < toca.volumen.mirada)) toca = c;
+    }
+    if(toca) leerVolumen(toca,true);
+  },1000);
+
+  function renderCard(c){
+    const u = c.ui;
+    const s = c.state;
+    if(fuera.has(c.loco) && !quieta(c)) return ponerFuera(c,false);
+    c.el.classList.toggle("off",fuera.has(c.loco));
+    const drive = canDrive(c);
+    const known = !!s?.conocida;
+    const moving = c.value > 0 || (known && s.velocidad > 0);
+    const changeDirection = drive && stopped(c);
+    u.slider.disabled = !drive;
+    u.minus.disabled = !drive || c.value === 0;
+    u.plus.disabled = !drive || c.value >= c.maxSteps;
+    u.stop.disabled = !usable() || !s || !!s.ajena || c.stopping;
+    u.back.disabled = u.forward.disabled = !changeDirection;
+    u.back.setAttribute("aria-pressed",String((known || c.directionSet) && !c.forward));
+    u.forward.setAttribute("aria-pressed",String((known || c.directionSet) && c.forward));
+
+    let directionHint = "";
+    if(moving) directionHint = "Para la locomotora antes de cambiar de sentido.";
+    else if(c.stopping || c.needsZero) directionHint = "Esperando a que se pare.";
+    else if(!known) directionHint = "Esperando el estado de la locomotora.";
+    else if(s.sinConfirmar || !c.confirmedAfterCommand) directionHint = "Esperando la confirmación de la central.";
+    message(u.directionHint,directionHint);
+
+    let ownership = "";
+    if(s?.ajena) ownership = "La lleva otro mando. No puedes conducirla desde aquí.";
+    if(s?.sinConfirmar) ownership += (ownership ? " " : "") + "La central aún no ha confirmado el último cambio.";
+    message(u.ownership,ownership);
+
+    if(known && connected && rail?.responde &&
+       (s.velocidad !== c.value || s.velocidad > c.maxSteps)){
+      const real = pct(s.velocidad);
+      const shown = c.value === c.maxSteps ? c.maxima : pct(c.value);
+      const value = real === shown ?
+        (s.velocidad * 100 / 126).toLocaleString("es-ES",{maximumFractionDigits:1}) : real;
+      message(u.actual,"Central: " + value + " %");
+    }else{
+      message(u.actual,"");
+    }
+
+    for(let i=0;i<29;i++){
+      const button = c.functions[i];
+      const active = known && !!(s.funciones & (1 << i));
+      button.setAttribute("aria-pressed",String(active));
+      button.disabled = !usable() || !known || !!s?.ajena || c.functionBusy.has(i);
+      if(c.functionBusy.has(i)) button.setAttribute("aria-busy","true");
+      else button.removeAttribute("aria-busy");
+    }
+    if(editing === c){
+      updateRemove();
+      updateOff();
+    }
+  }
+
+  function updateList(){
+    setText($("count"),cards.size + " / " + MAX_LOCOS);
+    $("empty").hidden = cards.size !== 0;
+    $("sort").hidden = cards.size < 2;
+    $("add").disabled = cards.size >= MAX_LOCOS;
+    $("add").title = cards.size >= MAX_LOCOS ? "Ya tienes ocho locomotoras." : "";
+  }
+
+  function renderRail(){
+    let status = "Conectando…";
+    let tone = "warn";
+    let info = "";
+    const via = rail?.via;
+    if(authFailed){
+      status = "Recarga la página";
+      tone = "bad";
+    }else if(failures >= 2){
+      status = "Sin conexión";
+      tone = "bad";
+    }else if(stopPending){
+      status = "Enviando STOP…";
+      tone = "bad";
+    }else if(rail){
+      if(!rail.responde){
+        status = "La Z21 no responde";
+        tone = "bad";
+      }else if(via === "cortocircuito"){
+        status = "Cortocircuito";
+        tone = "bad";
+        info = "Corrige el cortocircuito antes de reanudar.";
+      }else if(via === "apagada"){
+        status = "Sin corriente";
+      }else if(via === "programacion"){
+        status = "Vía en programación";
+        info = "Termina la programación para volver a conducir.";
+      }else if(rail.detenida || via === "parada" || emergency){
+        status = "Vía parada";
+        tone = "bad";
+      }else if(via === "encendida"){
+        status = "Vía encendida";
+        tone = "good";
+      }else{
+        status = "Estado desconocido";
+      }
+    }else if(emergency){
+      status = "Vía parada";
+      tone = "bad";
+    }
+    if(railAction === "reanudar") status = "Reanudando…";
+    if(railAction === "corriente") status = "Cortando corriente…";
+    if(awaitResume && !railAction && !emergency) status = "Comprobando la vía…";
+
+    setText($("statusText"),status);
+    $("status").dataset.tone = tone;
+    const meter = (v,digits,unit) => connected && rail?.responde && Number.isFinite(v) ?
+      v.toLocaleString("es-ES",{minimumFractionDigits:digits,maximumFractionDigits:digits}) + " " + unit : "— " + unit;
+    setText($("voltage"),meter(rail?.tensionV,1,"V"));
+    setText($("current"),meter(rail?.corrienteA,2,"A"));
+    $("offline").hidden = failures < 2;
+    message($("railNotice"),info);
+
+    const paused = emergency || rail?.detenida || via === "parada" ||
+      via === "apagada" || via === "cortocircuito";
+    $("resumeRow").hidden = !paused || stopPending;
+    $("resume").disabled = !connected || !rail?.responde || !!railAction ||
+      stopPending || authFailed || hidden || via === "programacion";
+    $("power").disabled = !connected || !rail?.responde || !!railAction ||
+      stopPending || authFailed || hidden || via === "apagada";
+    measureDock();
+  }
+
+  function renderAll(){
+    renderRail();
+    for(const c of cards.values()) renderCard(c);
+  }
+
+  function localError(c,text){
+    if(cards.get(c.loco) === c) message(c.ui.error,text);
+  }
+
+  function invalidateHeartbeat(){
+    heartbeatGeneration++;
+    if(heartbeatController) heartbeatController.abort();
+  }
+
+  function cancelDrive(c){
+    c.version++;
+    clearTimeout(c.timer);
+    c.timer = 0;
+    c.pending = null;
+    c.dragging = false;
+    c.pointer = null;
+    c.holdUntil = 0;
+    c.stopping = false;
+    c.directionSet = false;
+    c.confirmedAfterCommand = false;
+    if(c.flight) c.flight.controller.abort();
+    setValue(c,0);
+  }
+
+  function cancelFunctions(c){
+    for(const entry of c.functionBusy.values()) entry.controller.abort();
+    c.functionBusy.clear();
+  }
+
+  function cancelAll(){
+    commandEpoch++;
+    for(const c of cards.values()){
+      cancelDrive(c);
+      cancelFunctions(c);
+    }
+  }
+
+  function scheduleDrive(c){
+    clearTimeout(c.timer);
+    c.timer = 0;
+    if(!c.pending || c.flight || cards.get(c.loco) !== c) return;
+    if(!usable() || c.state?.ajena){
+      c.pending = null;
+      return;
+    }
+    const delay = c.pending.urgent ? 0 : Math.max(0,100 - (now() - c.lastSent));
+    if(delay > 0){
+      c.timer = setTimeout(() => {
+        c.timer = 0;
+        scheduleDrive(c);
+      },Math.ceil(delay));
+      return;
+    }
+    sendDrive(c);
+  }
+
+  function queueDrive(c,value,urgent=false){
+    if(!usable() || !c.state || c.state.ajena || (c.stopping && !urgent)) return;
+    setValue(c,value);
+    c.holdUntil = now() + 600;
+    c.confirmedAfterCommand = false;
+    c.pending = {
+      velocidad:c.value,
+      adelante:c.forward,
+      urgent,
+      version:c.version
+    };
+    if(c.value > 0) c.needsZero = true;
+    localError(c,"");
+    renderCard(c);
+    scheduleDrive(c);
+  }
+
+  async function sendDrive(c){
+    const command = c.pending;
+    if(!command || c.flight || !usable()) return;
+    c.pending = null;
+    const controller = new AbortController();
+    const flight = {controller,version:c.version};
+    c.flight = flight;
+    c.lastSent = now();
+    const epoch = commandEpoch;
+    const seq = ++n;
+    c.lastCommand = seq;
+    try{
+      await post("conducir",{
+        cliente,n:seq,loco:c.loco,
+        velocidad:command.velocidad,adelante:command.adelante
+      },{controller});
+      if(c.version !== flight.version || epoch !== commandEpoch) return;
+      c.acknowledged = seq;
+      if(command.velocidad === 0){
+        c.needsZero = false;
+        c.stopping = false;
+      }
+      c.holdUntil = Math.max(c.holdUntil,now() + (command.urgent ? 600 : 0));
+      localError(c,"");
+    }catch(error){
+      if(c.version !== flight.version || epoch !== commandEpoch) return;
+      localError(c,errorText(error));
+      c.stopping = false;
+      c.directionSet = false;
+      if(!c.pending){
+        c.dragging = false;
+        c.holdUntil = 0;
+        setValue(c,0);
+      }
+      if(command.urgent && usable() && !c.state?.ajena){
+        localError(c,errorText(error) + " Si sigue en marcha, pulsa STOP.");
+      }
+    }finally{
+      if(c.flight === flight) c.flight = null;
+      if(cards.get(c.loco) === c){
+        scheduleDrive(c);
+        renderCard(c);
+      }
+    }
+  }
+
+  function stopLoco(c){
+    if(!usable() || !c.state || c.state.ajena) return;
+    cancelDrive(c);
+    c.stopping = true;
+    c.needsZero = true;
+    c.forward = c.state.conocida ? c.state.adelante : c.forward;
+    queueDrive(c,0,true);
+  }
+
+  function changeDirection(c,forward){
+    if(!canDrive(c) || !stopped(c) || c.forward === forward) return;
+    c.forward = forward;
+    c.directionSet = true;
+    queueDrive(c,0);
+  }
+
+  async function toggleFunction(c,i){
+    if(!usable() || !c.state?.conocida || c.state.ajena || c.functionBusy.has(i)) return;
+    const controller = new AbortController();
+    const entry = {controller};
+    c.functionBusy.set(i,entry);
+    const epoch = commandEpoch;
+    const encendida = !(c.state.funciones & (1 << i));
+    localError(c,"");
+    renderCard(c);
+    try{
+      await post("funcion",{cliente,loco:c.loco,funcion:i,encendida},{controller});
+      if(epoch === commandEpoch && cards.get(c.loco) === c) requestHeartbeat();
+    }catch(error){
+      if(epoch === commandEpoch && !controller.signal.aborted || error.timeout && epoch === commandEpoch){
+        localError(c,errorText(error));
+      }
+    }finally{
+      if(c.functionBusy.get(i) === entry) c.functionBusy.delete(i);
+      if(cards.get(c.loco) === c) renderCard(c);
+    }
+  }
+
+  // Funciones de «pulsar» (bocinas, locuciones): suenan mientras se mantiene
+  // el dedo. Se sueltan siempre, aunque el dedo acabe fuera del botón.
+  async function setFunction(c,i,encendida){
+    try{
+      await post("funcion",{cliente,loco:c.loco,funcion:i,encendida});
+      if(cards.get(c.loco) === c) requestHeartbeat();
+      return true;
+    }catch(error){
+      localError(c,errorText(error));
+      return false;
+    }
+  }
+
+  function pressFunction(c,i,button){
+    if(!usable() || !c.state?.conocida || c.state.ajena || c.pressed.has(i)) return;
+    c.pressed.add(i);
+    button.classList.add("pressed");
+    localError(c,"");
+    let soltar;
+    const suelto = new Promise(resolve => {soltar = resolve;});
+    const fin = () => soltar();
+    const eventos = ["pointerup","pointercancel","blur","pagehide"];
+    for(const e of eventos) window.addEventListener(e,fin);
+    (async () => {
+      await setFunction(c,i,true);
+      await Promise.all([suelto,new Promise(resolve => setTimeout(resolve,250))]);
+      for(const e of eventos) window.removeEventListener(e,fin);
+      for(let k=0;k<3 && !(await setFunction(c,i,false)) && !emergency;k++);
+      c.pressed.delete(i);
+      button.classList.remove("pressed");
+      // El decoder necesita un momento para guardar el volumen nuevo.
+      if(c.volumen?.teclas.includes(i)) {
+        if(c.volumen.enMarcha) setTimeout(() => leerVolumen(c),500);
+        else pintarVolumen(c,"(anterior)");
+      }
+    })();
+  }
+
+  let guardados = {};
+
+  // 50 % es el volumen con el que todas suenan igual (medido con micrófono).
+  // Con el mismo porcentaje suenan parecido, aunque el CV sea otro.
+  function pintarVolumen(c,nota){
+    const v = c.volumen;
+    v.texto.textContent = "Volumen: " + (v.valor >= v.maximo && !nota ? "máximo" : Math.round(v.igualado ? 50 * v.valor / v.igualado : 100 * v.valor / v.maximo) + " %" + (nota ? " " + nota : ""));
+    v.linea.title = "Leer volumen (CV " + v.cv + " = " + v.valor + " de " + v.maximo + (v.igualado ? "; igualado, " + v.igualado : "") + ")";
+  }
+
+  async function pedirCv(datos){
+    const r = await fetch("/api/cv/via",{
+      method:datos ? "POST" : "GET",headers,credentials:"same-origin",cache:"no-store",
+      body:datos ? JSON.stringify(datos) : undefined
+    });
+    if(r.status === 401) authError();
+    return {estado:r.status,datos:await r.json()};
+  }
+
+  // Lee el volumen de la propia máquina sin pararla. Si se vuelve a pedir
+  // mientras lee (varias pulsaciones seguidas), repite al acabar.
+  async function leerVolumen(c,callado){
+    const v = c.volumen;
+    if(!v || !usable()) return;
+    if(v.leyendo){
+      v.otra = true;
+      return;
+    }
+    v.leyendo = true;
+    v.mirada = now();
+    if(!callado) pintarVolumen(c,"…");
+    const espera = ms => new Promise(resolve => setTimeout(resolve,ms));
+    let valor = null;
+    let acabada = false;
+    try{
+      const limite = now() + 9000;
+      let empezada = false;
+      while(now() < limite && !hidden && !authFailed){
+        if(!empezada){
+          const r = await pedirCv({loco:c.loco,cv:v.cv});
+          if(r.estado === 202) empezada = true;
+          else if(r.estado !== 409) break;
+          await espera(empezada ? 150 : 400);
+          continue;
+        }
+        const {datos} = await pedirCv();
+        if(datos.loco !== c.loco || datos.cv !== v.cv){
+          empezada = false;
+          continue;
+        }
+        if(!datos.leyendo){
+          valor = Number.isInteger(datos.valor) ? datos.valor : null;
+          acabada = true;
+          break;
+        }
+        await espera(200);
+      }
+    }catch{/* Sin conexión: se queda como no leído */}
+    v.leyendo = false;
+    if(valor !== null) v.valor = valor;
+    // Si la vía se para o se corta a media lectura, que no conteste no dice nada.
+    if(valor !== null || (acabada && usable())) presencia(c,valor !== null);
+    if(valor !== null) pintarVolumen(c,"");
+    else if(!callado) pintarVolumen(c,"(sin leer)");
+    if(v.otra){
+      v.otra = false;
+      leerVolumen(c);
+    }
+  }
+
+  // Para los decoders que no contestan en marcha: lectura en modo programación,
+  // que corta la corriente y exige todo parado y la máquina sola en la vía.
+  async function leerVolumenParado(c,avisar){
+    const v = c.volumen;
+    const espera = ms => new Promise(resolve => setTimeout(resolve,ms));
+    const pide = async (ruta,datos) => {
+      const r = await fetch(ruta,{
+        method:datos ? "POST" : "GET",headers,credentials:"same-origin",cache:"no-store",
+        body:datos ? JSON.stringify(datos) : undefined
+      });
+      if(r.status === 401) authError();
+      return {estado:r.status,datos:await r.json()};
+    };
+    v.leyendo = true;
+    pintarVolumen(c,"…");
+    let fallo = "No se ha podido leer. Prueba otra vez.";
+    let leido = false;
+    try{
+      const r = await pide("/api/cv/leer",{soloUna:true,cvs:[1,29,v.cv,v.cv]});
+      if(r.estado === 409) fallo = "Ahora no se puede: para todos los trenes y deja la vía encendida.";
+      else if(r.estado === 503) fallo = "La Z21 no responde.";
+      else if(r.estado === 202){
+        const limite = now() + 30000;
+        let datos = null;
+        while(now() < limite && !authFailed){
+          await espera(400);
+          datos = (await pide("/api/cv")).datos;
+          if(!datos.leyendo) break;
+        }
+        const x = datos && !datos.leyendo ? datos.cvs.map(y => y.valor) : [];
+        if(x.length === 4 && x.every(Number.isInteger)){
+          if((x[1] & 32) || x[0] !== c.loco) fallo = "En la vía no está esta máquina: contesta la dirección " + x[0] + ".";
+          else if(x[2] === x[3]){
+            v.valor = x[2];
+            leido = true;
+          }
+        }else if(x.length) fallo = "La máquina no contesta. Mira que esté sola y haga buen contacto.";
+      }
+    }catch{/* Sin conexión: queda el aviso de que no se ha podido */}
+    v.leyendo = false;
+    pintarVolumen(c,leido ? "" : "*");
+    avisar(leido ? "" : fallo);
+  }
+
+  function preguntaVolumen(c,boton){
+    const caja = document.createElement("div");
+    const texto = document.createElement("p");
+    const opciones = document.createElement("div");
+    const si = document.createElement("button");
+    const no = document.createElement("button");
+    for(const b of [si,no]) b.type = "button";
+    caja.className = "ask-volume";
+    caja.hidden = true;
+    texto.setAttribute("role","status");
+    si.textContent = "Sí, leer";
+    no.textContent = "Cancelar";
+    opciones.append(si,no);
+    caja.append(texto,opciones);
+    boton.addEventListener("click",() => {
+      texto.textContent = "Corta la corriente unos segundos. ¿Está todo parado y esta máquina sola en la vía?";
+      opciones.hidden = false;
+      caja.hidden = false;
+      boton.disabled = true;
+    });
+    no.addEventListener("click",() => {
+      caja.hidden = true;
+      boton.disabled = false;
+    });
+    si.addEventListener("click",async () => {
+      opciones.hidden = true;
+      texto.textContent = "Leyendo… La corriente vuelve sola.";
+      await leerVolumenParado(c,aviso => {
+        texto.textContent = aviso;
+        caja.hidden = !aviso;
+        boton.disabled = false;
+      });
+    });
+    return caja;
+  }
+
+  function nombrarFunciones(c){
+    const tren = listado.get(c.loco);
+    if(!tren) return;
+    c.momentary = new Set();
+    let puestos = 0;
+    for(let i=0;i<29;i++){
+      const f = tren.funciones.find(x => x.f === i);
+      const button = c.functions[i];
+      button.hidden = !f;
+      if(!f) continue;
+      c.el.querySelector(puestos++ < A_LA_VISTA ? ".basic" : ".extra").append(button);
+      if(f.pulsar) c.momentary.add(i);
+      button.title = f.nota || "";
+      button.setAttribute("aria-label",f.nombre + ", F" + i);
+      if(i === 0) continue;
+      const tecla = document.createElement("small");
+      tecla.textContent = "F" + i;
+      button.replaceChildren(document.createTextNode(f.nombre === "F" + i ? "Sin asignar" : f.nombre),tecla);
+    }
+    c.el.querySelector("details").hidden = puestos <= A_LA_VISTA;
+    if(tren.foto && !c.el.querySelector(".photo")){
+      const marco = document.createElement("div");
+      const foto = new Image(tren.foto.ancho,tren.foto.alto);
+      marco.className = "photo";
+      foto.alt = "Foto de la " + tren.nombre;
+      foto.addEventListener("error",() => marco.remove());
+      foto.src = tren.foto.ruta;
+      marco.append(foto);
+      c.el.querySelector(".loco-head").prepend(marco);
+    }
+    if(tren.epoca){
+      const epoca = c.el.querySelector(".epoch");
+      epoca.textContent = "· Época " + tren.epoca;
+      epoca.hidden = false;
+    }
+    const cvVolumen = tren.volumen && tren.cvs?.find(x => x.cv === tren.volumen.cv);
+    if(cvVolumen && !c.el.querySelector(".volume")){
+      const enMarcha = tren.volumen.enMarcha !== false;
+      const linea = document.createElement("button");
+      const texto = document.createElement("span");
+      linea.type = "button";
+      linea.className = "volume";
+      linea.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg>';
+      linea.prepend(texto);
+      if(enMarcha) linea.addEventListener("click",() => leerVolumen(c));
+      c.volumen = {cv:cvVolumen.cv,teclas:tren.volumen.teclas || [],valor:guardados[c.loco + "_" + cvVolumen.cv] ?? cvVolumen.leido,
+        linea,texto,enMarcha,maximo:tren.volumen.maximo || 255,igualado:tren.volumen.igualado,leyendo:false,otra:false,pedido:!enMarcha,mudas:0,mirada:-Infinity};
+      pintarVolumen(c,"*");
+      c.el.querySelector(".identity").append(linea);
+      if(!enMarcha) c.el.querySelector(".local-messages").before(preguntaVolumen(c,linea));
+    }
+    // Sin sonido no hay volumen que leer: se pregunta otro CV, solo para saber si está.
+    if(!tren.volumen && tren.presencia && !c.volumen){
+      c.volumen = {cv:tren.presencia,teclas:[],valor:0,linea:document.createElement("button"),texto:document.createElement("span"),
+        enMarcha:true,maximo:255,leyendo:false,otra:false,pedido:false,mudas:0,mirada:-Infinity};
+    }
+    // En el iPad caben todas las funciones a la vista.
+    if(!c.el.classList.contains("named") && cards.size === 1 && matchMedia("(min-width:700px)").matches) c.el.querySelector("details").open = true;
+    c.el.classList.add("named");
+    renderCard(c);
+  }
+
+  async function cargarListado(){
+    try{
+      const r = await fetch("/api/trenes",{cache:"no-store"});
+      if(!r.ok) return;
+      const datos = await r.json();
+      try{
+        const g = await fetch("/api/cv/guardados",{headers,cache:"no-store"});
+        if(g.ok) guardados = await g.json();
+      }catch{/* Sin ellos valen los del listado */}
+      for(const tren of datos.trenes) if(intIn(tren.direccion,1,9999)) listado.set(tren.direccion,tren);
+      // Una máquina que ha cambiado de dirección en el listado cambia también en este aparato.
+      for(const tren of listado.values()){
+        const vieja = cards.get(tren.direccionAnterior);
+        if(!vieja || vieja.nombre !== tren.nombre || cards.has(tren.direccion) ||
+           vieja.lastCommand || vieja.value || vieja.dragging || vieja.pending || vieja.flight || vieja.state?.mia) continue;
+        cancelDrive(vieja);
+        cancelFunctions(vieja);
+        cards.delete(vieja.loco);
+        vieja.el.remove();
+        makeCard({loco:tren.direccion,nombre:vieja.nombre,maxima:vieja.maxima});
+        saveLocos();
+        renderAll();
+        invalidateHeartbeat();
+        requestHeartbeat();
+      }
+      for(const c of cards.values()) nombrarFunciones(c);
+      // Cada máquina del listado sale sola la primera vez en este aparato; si se quita, no vuelve.
+      // Sin ninguna guardada, salen todas.
+      if(storageReadable){
+        let vistas = [];
+        try{vistas = JSON.parse(localStorage.getItem(VISTAS)) || [];}catch{/* Como si no hubiera visto ninguna */}
+        if(!Array.isArray(vistas)) vistas = [];
+        const vacio = cards.size === 0;
+        let nuevas = 0;
+        for(const tren of listado.values()){
+          if(cards.has(tren.direccion)) continue;
+          if(!vacio && vistas.includes(tren.id)) continue;
+          if(cards.size >= MAX_LOCOS) break;
+          makeCard({loco:tren.direccion,nombre:tren.nombre,maxima:intIn(tren.maxima,10,100) ? tren.maxima : 40});
+          nuevas++;
+        }
+        const ahora = [...listado.values()].filter(x => cards.has(x.direccion) || vistas.includes(x.id)).map(x => x.id);
+        try{localStorage.setItem(VISTAS,JSON.stringify(ahora));}catch{/* saveLocos ya avisa */}
+        if(nuevas){
+          saveLocos();
+          renderAll();
+          invalidateHeartbeat();
+          requestHeartbeat();
+        }
+      }
+    }catch{/* Sin listado se conduce igual: las funciones salen como F1, F2… */}
+  }
+
+  // Última vez que el ratón se movió sin botón pulsado.
+  let ratonSuelto = -Infinity;
+  const finArrastre = ["pointerup","pointercancel","blur","pagehide"];
+  window.addEventListener("pointermove",event => {
+    if(event.pointerType === "mouse") ratonSuelto = event.buttons === 0 ? now() : -Infinity;
+    if(event.pointerType === "mouse" && event.buttons === 0){
+      for(const c of cards.values()) if(c.dragging) c.finishDrag(event);
+    }
+  },true);
+  for(const tipo of ["pointerdown","keydown"]) window.addEventListener(tipo,() => {ratonSuelto = -Infinity;},true);
+
+  // --- Velocidad a escala, cronometrando vueltas ---
+  let circuito = 0;                        // cm; el mismo para todas las tarjetas
+  try{circuito = Number(localStorage.getItem(CIRCUITO)) || 0;}catch{/* Se escribe otra vez */}
+
+  const decimal = (n,d) => n.toLocaleString("es-ES",{minimumFractionDigits:d,maximumFractionDigits:d});
+
+  function medida(c){
+    const m = c.marcas;
+    const vueltas = m.length - 1;
+    if(vueltas < 1) return null;
+    const media = (m[vueltas] - m[0]) / vueltas / 1000;
+    const cms = circuito / media;
+    return {
+      titulo:circuito ? Math.round(cms * .036 * ESCALA) + " km/h a escala" : decimal(media,1) + " s por vuelta",
+      detalle:(circuito ? decimal(cms,1) + " cm/s · " : "") + vueltas + (vueltas === 1 ? " vuelta" : " vueltas") +
+        (circuito ? " de " + decimal(media,1) + " s" : "") + (vueltas > 1 ? " · última, " + decimal((m[vueltas] - m[vueltas - 1]) / 1000,1) + " s" : "")
+    };
+  }
+
+  function pintarVueltas(c){
+    const marcha = c.value > 0;
+    const ahora = medida(c);
+    const {titulo,detalle} = ahora || c.anterior || {titulo:"",detalle:""};
+    let texto = detalle;
+    if(!ahora){
+      const guia = c.marcas.length ? "Contando… Pulsa otra vez cuando vuelva a pasar por el mismo punto." :
+        marcha ? "Pulsa «Vuelta» cada vez que pase por un mismo punto." : "Pon el tren en marcha para medir.";
+      texto += (texto ? ". " : "") + guia;
+    }else if(!circuito) texto += ". Escribe el largo del circuito para ver los km/h.";
+    setText(c.ui.lapTitle,titulo);
+    setText(c.ui.lapText,texto);
+    c.ui.lap.disabled = !marcha;
+    c.ui.lapReset.disabled = !c.marcas.length && !c.anterior;
+  }
+
+  // Una medida solo vale a velocidad fija: si cambia, se guarda lo medido y se empieza otra vez.
+  function vigilarVueltas(c){
+    if(c.value !== c.aVelocidad){
+      const m = medida(c);
+      const era = c.aVelocidad === c.maxSteps ? c.maxima : pct(c.aVelocidad);
+      if(m) c.anterior = {titulo:m.titulo,detalle:"Al " + era + " %: " + m.detalle};
+      c.marcas = [];
+      c.aVelocidad = c.value;
+    }
+    pintarVueltas(c);
+  }
+
+  function prepararVueltas(c,q){
+    const input = q(".laps input");
+    let tocado = 0;
+    Object.assign(c,{marcas:[],anterior:null,aVelocidad:c.value});
+    Object.assign(c.ui,{lap:q(".lap"),lapReset:q(".lap-reset"),lapTitle:q(".laps-result strong"),lapText:q(".laps-result span"),lapInput:input});
+    c.ui.lap.setAttribute("aria-label","Vuelta de " + c.nombre);
+    input.value = circuito || "";
+    input.addEventListener("input",() => {
+      const n = Number(input.value);
+      circuito = n >= 50 && n <= 100000 ? n : 0;
+      try{
+        if(circuito) localStorage.setItem(CIRCUITO,String(circuito));
+        else localStorage.removeItem(CIRCUITO);
+      }catch{/* Solo en esta página */}
+      for(const otra of cards.values()){
+        if(otra !== c) otra.ui.lapInput.value = circuito || "";
+        pintarVueltas(otra);
+      }
+    });
+    // Cuenta el momento de tocar, no el de soltar.
+    c.ui.lap.addEventListener("pointerdown",() => {tocado = now();});
+    c.ui.lap.addEventListener("click",event => {
+      const t = event.detail === 0 || !tocado ? now() : tocado;
+      tocado = 0;
+      if(c.value === 0 || t - (c.marcas.at(-1) ?? -Infinity) < 1000) return;   // doble toque
+      if(!c.marcas.length) c.anterior = null;
+      c.marcas.push(t);
+      pintarVueltas(c);
+    });
+    c.ui.lapReset.addEventListener("click",() => {
+      c.marcas = [];
+      c.anterior = null;
+      pintarVueltas(c);
+    });
+  }
+
+  function makeCard(item){
+    const el = $("cardTemplate").content.firstElementChild.cloneNode(true);
+    const q = selector => el.querySelector(selector);
+    const ui = {
+      name:q(".loco-name"),address:q(".address strong"),edit:q(".edit"),wake:q(".wake"),
+      speed:q(".speed-value"),actual:q(".actual"),limit:q(".limit-text"),
+      scale:q(".scale-max"),slider:q(".slider"),minus:q(".minus"),plus:q(".plus"),
+      stop:q(".stop-loco"),back:q(".backward"),forward:q(".forward"),
+      directionHint:q(".direction-hint"),ownership:q(".ownership"),error:q(".local-error")
+    };
+    const c = {
+      ...item,el,ui,functions:[],functionBusy:new Map(),pressed:new Set(),momentary:new Set(),
+      state:null,value:0,maxSteps:steps(item.maxima),forward:true,
+      dragging:false,pointer:null,holdUntil:0,version:0,timer:0,
+      pending:null,flight:null,lastSent:-Infinity,lastCommand:0,acknowledged:0,
+      stopping:false,needsZero:false,directionSet:false,confirmedAfterCommand:false
+    };
+    cards.set(c.loco,c);
+    ui.name.id = "loco-" + c.loco;
+    el.setAttribute("aria-labelledby",ui.name.id);
+    ui.directionHint.id = "sentido-" + c.loco;
+    ui.back.setAttribute("aria-describedby",ui.directionHint.id);
+    ui.forward.setAttribute("aria-describedby",ui.directionHint.id);
+    ui.edit.addEventListener("click",() => openEditor(c,ui.edit));
+    ui.wake.addEventListener("click",() => {
+      c.abierta = true;                    // se queda encendida aunque no conteste
+      ponerFuera(c,false);
+      ui.edit.focus({preventScroll:true});
+    });
+
+    const slider = ui.slider;
+    slider.addEventListener("pointerdown",event => {
+      if(!canDrive(c) || !event.isPrimary || event.button !== 0) return;
+      c.dragging = true;
+      c.pointer = event.pointerId;
+      // Sin setPointerCapture: se lo quitaría al deslizador del navegador, que no
+      // se enteraría de que se ha soltado y seguiría al ratón.
+      for(const tipo of finArrastre) window.addEventListener(tipo,finishDrag,true);
+    });
+    slider.addEventListener("input",() => {
+      // El ratón se mueve sin ningún botón pulsado: no manda velocidad.
+      if(!c.dragging && now() - ratonSuelto < 100){
+        setValue(c,c.value);
+        slider.disabled = true;            // corta el arrastre del navegador
+        slider.disabled = !canDrive(c);
+        return;
+      }
+      if(!canDrive(c)){
+        setValue(c,c.value);
+        return;
+      }
+      queueDrive(c,Number(slider.value));
+    });
+    function finishDrag(event){
+      if(!c.dragging || (event.pointerId !== undefined && event.pointerId !== c.pointer)) return;
+      c.dragging = false;
+      c.pointer = null;
+      for(const tipo of finArrastre) window.removeEventListener(tipo,finishDrag,true);
+      c.holdUntil = now() + 600;
+      if(canDrive(c)) queueDrive(c,Number(slider.value));
+    }
+    slider.addEventListener("change",() => {
+      if(!canDrive(c) || (!c.dragging && now() - ratonSuelto < 100)) return;
+      c.holdUntil = now() + 600;
+      const value = Number(slider.value);
+      if(c.value !== value || (!c.flight && !c.pending)) queueDrive(c,value);
+    });
+    c.finishDrag = finishDrag;
+    ui.minus.addEventListener("click",() => {
+      if(canDrive(c)) queueDrive(c,c.value - 1);
+    });
+    ui.plus.addEventListener("click",() => {
+      if(canDrive(c)) queueDrive(c,c.value + 1);
+    });
+    ui.stop.addEventListener("click",() => stopLoco(c));
+    ui.back.addEventListener("click",() => changeDirection(c,false));
+    ui.forward.addEventListener("click",() => changeDirection(c,true));
+
+    for(let i=0;i<29;i++){
+      const button = document.createElement("button");
+      button.type = "button";
+      button.disabled = true;
+      button.setAttribute("aria-pressed","false");
+      if(i === 0){
+        button.className = "lights";
+        const icon = document.createElementNS("http://www.w3.org/2000/svg","svg");
+        icon.setAttribute("aria-hidden","true");
+        const use = document.createElementNS("http://www.w3.org/2000/svg","use");
+        use.setAttribute("href","#lightIcon");
+        icon.append(use);
+        const label = document.createElement("span");
+        label.textContent = "Luces";
+        button.append(icon,label);
+        button.setAttribute("aria-label","Luces, F0");
+      }else{
+        button.textContent = "F" + i;
+      }
+      button.addEventListener("pointerdown",event => {
+        if(c.momentary.has(i) && event.isPrimary && event.button === 0) pressFunction(c,i,button);
+      });
+      button.addEventListener("click",event => {
+        if(!c.momentary.has(i)) toggleFunction(c,i);
+        else if(event.detail === 0){       // teclado o lector de pantalla: un toque
+          pressFunction(c,i,button);
+          window.dispatchEvent(new Event("pointerup"));
+        }
+      });
+      q(i < A_LA_VISTA ? ".basic" : ".extra").append(button);
+      c.functions.push(button);
+    }
+    prepararVueltas(c,q);
+    describe(c);
+    nombrarFunciones(c);
+    renderCard(c);
+    $("cards").append(el);
+    updateList();
+    return c;
+  }
+
+  function applyHeartbeat(data,snapshot){
+    const wasUsable = usable();
+    const recovering = !connected;
+    connected = true;
+    failures = 0;
+    rail = data;
+    if(awaitResume && !railAction){
+      awaitResume = false;
+      if(data.responde && data.via === "encendida" && !data.detenida){
+        emergency = false;
+        message($("globalError"),"");
+      }
+    }
+    if(wasUsable && !usable()) cancelAll();
+    const states = new Map(data.locos.map(s => [s.loco,s]));
+    for(const c of cards.values()){
+      const s = states.get(c.loco);
+      const old = c.state;
+      const snap = snapshot.get(c.loco);
+      if(!s || !snap){
+        if(old) cancelDrive(c);
+        c.state = null;
+        continue;
+      }
+      c.state = s;
+      if(s.ajena && !old?.ajena){
+        cancelDrive(c);
+        cancelFunctions(c);
+        c.needsZero = false;
+      }
+      const fresh = snap.version === c.version && snap.lastCommand === c.lastCommand &&
+        !snap.inFlight && !c.flight && !c.pending;
+      if(fresh && s.conocida && !s.sinConfirmar){
+        c.confirmedAfterCommand = true;
+        if(s.velocidad === 0){
+          c.needsZero = false;
+          c.stopping = false;
+        }else if(s.mia){
+          c.needsZero = true;
+        }else{
+          c.needsZero = false;
+        }
+      }
+      if(!usable()){
+        setValue(c,0);
+        c.dragging = false;
+        c.holdUntil = 0;
+        if(s.conocida) c.forward = s.adelante;
+        continue;
+      }
+      if(s.conocida && c.volumen && !c.volumen.pedido){
+        c.volumen.pedido = true;
+        leerVolumen(c);
+      }
+      if(!s.conocida){
+        if(!c.dragging && !c.pending && !c.flight && now() >= c.holdUntil) setValue(c,0);
+        continue;
+      }
+      if((fresh || recovering || s.ajena) && !c.dragging && now() >= c.holdUntil){
+        setValue(c,s.velocidad);
+        c.forward = s.adelante;
+        c.directionSet = false;
+      }
+    }
+    renderAll();
+  }
+
+  function validHeartbeat(data){
+    return data && typeof data.responde === "boolean" &&
+      typeof data.via === "string" && typeof data.detenida === "boolean" &&
+      Array.isArray(data.locos) && data.locos.every(s =>
+        s && intIn(s.loco,1,9999) && typeof s.conocida === "boolean" &&
+        intIn(s.velocidad,0,126) && typeof s.adelante === "boolean" &&
+        Number.isInteger(s.funciones) && typeof s.mia === "boolean" &&
+        typeof s.ajena === "boolean" && typeof s.sinConfirmar === "boolean"
+      );
+  }
+
+  function requestHeartbeat(){
+    if(hidden || document.hidden) return;
+    if(heartbeatBusy){
+      heartbeatAgain = true;
+      return;
+    }
+    clearTimeout(heartbeatTimer);
+    heartbeatTimer = setTimeout(heartbeat,0);
+  }
+
+  async function heartbeat(){
+    if(hidden || document.hidden || heartbeatBusy) return;
+    heartbeatBusy = true;
+    heartbeatAgain = false;
+    const started = now();
+    const generation = heartbeatGeneration;
+    const controller = new AbortController();
+    heartbeatController = controller;
+    const snapshot = new Map();
+    for(const c of cards.values()){
+      snapshot.set(c.loco,{
+        version:c.version,lastCommand:c.lastCommand,
+        inFlight:!!c.flight || !!c.pending
+      });
+    }
+    try{
+      const data = await post("latido",{
+        cliente,locos:Array.from(snapshot.keys())
+      },{controller,timeout:2000});
+      if(generation !== heartbeatGeneration || hidden || document.hidden) return;
+      if(!validHeartbeat(data)) throw new Error("Estado no válido");
+      applyHeartbeat(data,snapshot);
+    }catch(error){
+      if(generation !== heartbeatGeneration || hidden || document.hidden) return;
+      failures++;
+      if(error.api && error.status !== 401) message($("globalError"),errorText(error));
+      if(failures >= 2){
+        if(connected || failures === 2) cancelAll();
+        connected = false;
+        for(const c of cards.values()){
+          c.state = null;
+          setValue(c,0);
+        }
+      }
+      renderAll();
+    }finally{
+      if(heartbeatController === controller) heartbeatController = null;
+      heartbeatBusy = false;
+      if(!hidden && !document.hidden){
+        clearTimeout(heartbeatTimer);
+        const delay = heartbeatAgain ? 0 : Math.max(0,700 - (now() - started));
+        heartbeatTimer = setTimeout(heartbeat,delay);
+      }
+    }
+  }
+
+  function emergencyStop(){
+    emergency = true;
+    awaitResume = false;
+    stopPending = true;
+    stopVersion++;
+    clearTimeout(stopTimer);
+    stopTimer = 0;
+    if(railAction){
+      railAction.controller.abort();
+      railAction = null;
+    }
+    invalidateHeartbeat();
+    cancelAll();
+    for(const c of cards.values()){
+      c.needsZero = false;
+      c.holdUntil = 0;
+    }
+    if(!$("overlay").hidden) closeEditor(false);
+    message($("globalError"),"");
+    message($("stopWarning"),"Enviando parada de emergencia…");
+    renderAll();
+    sendStop();
+    requestHeartbeat();
+  }
+
+  async function sendStop(){
+    if(stopFlight || !stopPending) return;
+    stopFlight = true;
+    const version = stopVersion;
+    let retry = false;
+    try{
+      await post("stop",{},{timeout:2000,keepalive:true});
+      if(version === stopVersion){
+        stopPending = false;
+        message($("stopWarning"),"");
+        invalidateHeartbeat();
+        requestHeartbeat();
+      }
+    }catch(error){
+      retry = true;
+      const reason = error.status === 401 ?
+        " Recarga la página para identificarte." :
+        error.api ? " " + errorText(error) : "";
+      message($("stopWarning"),"¡STOP sin confirmar! Reintentando cada 300 ms." + reason);
+    }finally{
+      stopFlight = false;
+      renderAll();
+      if(stopPending){
+        clearTimeout(stopTimer);
+        if(version !== stopVersion) sendStop();
+        else stopTimer = setTimeout(sendStop,retry ? 300 : 0);
+      }
+    }
+  }
+
+  async function changeRail(action){
+    if(railAction || stopPending || !connected || authFailed || hidden) return;
+    const isResume = action === "reanudar";
+    if(isResume ? $("resume").disabled : $("power").disabled) return;
+    const controller = new AbortController();
+    const entry = {name:action,controller};
+    railAction = entry;
+    const version = stopVersion;
+    invalidateHeartbeat();
+    cancelAll();
+    message($("globalError"),"");
+    renderAll();
+    try{
+      await post(action,isResume ? {} : {encendida:false},{controller});
+      if(railAction !== entry || version !== stopVersion) return;
+      if(isResume){
+        awaitResume = true;
+        emergency = false;
+        for(const c of cards.values()){
+          c.needsZero = false;
+          c.state = null;
+          setValue(c,0);
+        }
+      }else{
+        emergency = true;
+        if(rail) rail = {...rail,via:"apagada",detenida:true};
+      }
+    }catch(error){
+      if(railAction === entry && version === stopVersion){
+        message($("globalError"),errorText(error));
+      }
+    }finally{
+      if(railAction === entry){
+        railAction = null;
+        invalidateHeartbeat();
+        renderAll();
+        requestHeartbeat();
+      }else if(isResume && version !== stopVersion){
+        emergency = true;
+        stopPending = true;
+        stopVersion++;
+        sendStop();
+      }
+    }
+  }
+
+  $("stop").addEventListener("pointerdown",event => {
+    if(event.pointerType === "mouse" && event.button !== 0) return;
+    lastStopPointer = now();
+    event.preventDefault();
+    emergencyStop();
+  });
+  $("stop").addEventListener("click",event => {
+    if(event.detail === 0 || now() - lastStopPointer > 1000) emergencyStop();
+  });
+  $("stop").addEventListener("contextmenu",event => event.preventDefault());
+  $("resume").addEventListener("click",() => changeRail("reanudar"));
+  $("power").addEventListener("click",() => changeRail("corriente"));
+
+  document.addEventListener("keydown",event => {
+    const escape = event.key === "Escape";
+    const space = event.code === "Space" || event.key === " ";
+    if(!escape && !space) return;
+    const target = event.target;
+    const typing = target instanceof HTMLElement &&
+      (target.isContentEditable || target.matches("textarea,input:not([type=range]):not([type=button]):not([type=submit])"));
+    if(space && typing) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if(!event.repeat) emergencyStop();
+  },true);
+
+  function updateRemove(){
+    if(!editing) return;
+    const allowed = removable(editing);
+    $("remove").disabled = !allowed;
+    let reason = "";
+    if(!allowed){
+      if(!connected || !rail?.responde) reason = "Espera a recuperar la conexión para comprobar que está parada.";
+      else if(editing.state?.ajena) reason = "La lleva otro mando.";
+      else reason = "Solo puedes quitarla cuando la central confirme que está parada.";
+    }
+    message($("removeReason"),reason);
+  }
+
+  // La que contesta en marcha se apaga y se enciende sola; a mano, solo las demás.
+  function updateOff(){
+    const c = editing;
+    $("offArea").hidden = !c || fuera.has(c.loco) || (!!c.volumen?.enMarcha && !c.abierta);
+    if(c) $("turnOff").disabled = !quieta(c);
+  }
+
+  function openEditor(c,trigger){
+    if(!c && cards.size >= MAX_LOCOS) return;
+    editing = c;
+    returnFocus = trigger;
+    setText($("dialogTitle"),c ? "Editar locomotora" : "Añadir locomotora");
+    setText($("save"),c ? "Guardar" : "Añadir");
+    $("name").value = c?.nombre ?? "";
+    $("address").value = c ? String(c.loco) : (cards.has(3) ? "" : "3");
+    $("address").disabled = !!c;
+    $("addressHint").hidden = !!c;
+    $("limit").value = String(c?.maxima ?? 40);
+    $("removeArea").hidden = !c;
+    message($("formError"),"");
+    updateRemove();
+    updateOff();
+    openOverlay(false);
+    $("name").focus({preventScroll:true});
+  }
+
+  function openOverlay(sorting){
+    $("dialog").hidden = sorting;
+    $("sortDialog").hidden = !sorting;
+    $("overlay").hidden = false;
+    $("main").inert = true;
+    $("header").inert = true;
+    document.body.classList.add("editing");
+    $("overlay").scrollTop = 0;
+  }
+
+  // El orden de las tarjetas es el de `cards`, que es como se guardan.
+  function moveCard(loco,step){
+    const list = [...cards.values()];
+    const from = list.findIndex(c => c.loco === loco);
+    const to = from + step;
+    if(from < 0 || to < 0 || to >= list.length) return;
+    list.splice(to,0,...list.splice(from,1));
+    cards.clear();
+    for(const c of list){
+      cards.set(c.loco,c);
+      $("cards").append(c.el);
+    }
+    saveLocos();
+    renderSort(loco,step);
+  }
+
+  function renderSort(moved,step){
+    const list = [...cards.values()];
+    $("sortList").replaceChildren(...list.map((c,i) => {
+      const li = document.createElement("li");
+      const name = document.createElement("span");
+      const address = document.createElement("small");
+      address.textContent = "Dirección " + c.loco;
+      name.append(c.nombre,address);
+      li.append(name);
+      for(const [d,signo,texto] of [[-1,"▲","Subir "],[1,"▼","Bajar "]]){
+        const b = document.createElement("button");
+        b.type = "button";
+        b.textContent = signo;
+        b.dataset.step = d;
+        b.setAttribute("aria-label",texto + c.nombre);
+        b.disabled = !list[i + d];
+        b.addEventListener("click",() => moveCard(c.loco,d));
+        li.append(b);
+      }
+      return li;
+    }));
+    // Se queda en el mismo botón de la que se ha movido, para pulsar varias veces.
+    const li = $("sortList").children[list.findIndex(c => c.loco === moved)];
+    if(li) (li.querySelector(`[data-step="${step}"]:enabled`) || li.querySelector("button:enabled"))?.focus({preventScroll:true});
+  }
+
+  function closeEditor(restore=true){
+    $("overlay").hidden = true;
+    $("main").inert = false;
+    $("header").inert = false;
+    document.body.classList.remove("editing");
+    editing = null;
+    if(restore){
+      const target = returnFocus?.isConnected && !returnFocus.disabled ? returnFocus : $("add");
+      target.focus({preventScroll:true});
+    }else{
+      $("stop").focus({preventScroll:true});
+    }
+    returnFocus = null;
+  }
+
+  function formError(text,field){
+    message($("formError"),text);
+    if(field) field.focus();
+  }
+
+  $("add").addEventListener("click",() => openEditor(null,$("add")));
+  $("firstAdd").addEventListener("click",() => openEditor(null,$("firstAdd")));
+  $("sort").addEventListener("click",() => {
+    editing = null;
+    returnFocus = $("sort");
+    renderSort();
+    openOverlay(true);
+    $("sortDialog").focus({preventScroll:true});
+  });
+  $("sortClose").addEventListener("click",() => closeEditor());
+  $("sortDone").addEventListener("click",() => closeEditor());
+  $("close").addEventListener("click",() => closeEditor());
+  $("cancel").addEventListener("click",() => closeEditor());
+  $("overlay").addEventListener("click",event => {
+    if(event.target === $("overlay")) closeEditor();
+  });
+
+  $("form").addEventListener("submit",event => {
+    event.preventDefault();
+    const nombre = $("name").value.trim();
+    const loco = Number($("address").value);
+    const maxima = Number($("limit").value);
+    if(!nombre) return formError("Escribe un nombre para la locomotora.",$("name"));
+    if(!intIn(loco,1,9999)) return formError("Escribe una dirección entera entre 1 y 9999.",$("address"));
+    if(!intIn(maxima,10,100)) return formError("Elige un porcentaje entero entre 10 y 100.",$("limit"));
+    if(editing){
+      const c = editing;
+      const newMax = steps(maxima);
+      const reducing = newMax < c.maxSteps;
+      const above = c.value > newMax || (c.state?.mia && c.state.velocidad > newMax);
+      if(reducing && above && !canDrive(c)){
+        return formError("Para la locomotora antes de bajar la velocidad máxima.",$("limit"));
+      }
+      c.nombre = nombre;
+      c.maxima = maxima;
+      describe(c);
+      if(reducing && above && canDrive(c)){
+        clearTimeout(c.timer);
+        c.pending = null;
+        queueDrive(c,newMax);
+      }
+      renderCard(c);
+      saveLocos();
+      closeEditor();
+    }else{
+      if(cards.size >= MAX_LOCOS) return formError("Puedes tener hasta ocho locomotoras.");
+      if(cards.has(loco)) return formError("Ya tienes una locomotora con esa dirección.",$("address"));
+      const c = makeCard({loco,nombre,maxima});
+      saveLocos();
+      closeEditor();
+      c.ui.edit.focus({preventScroll:true});
+      c.el.scrollIntoView({block:"nearest"});
+      invalidateHeartbeat();
+      requestHeartbeat();
+    }
+  });
+
+  $("turnOff").addEventListener("click",() => {
+    const c = editing;
+    if(!c || !quieta(c)) return;
+    c.abierta = false;
+    closeEditor();
+    ponerFuera(c,true);
+  });
+
+  $("remove").addEventListener("click",() => {
+    const c = editing;
+    if(!c || !removable(c)){
+      updateRemove();
+      return;
+    }
+    cancelDrive(c);
+    cancelFunctions(c);
+    cards.delete(c.loco);
+    c.el.remove();
+    closeEditor();
+    updateList();
+    saveLocos();
+    $("add").focus({preventScroll:true});
+    invalidateHeartbeat();
+    requestHeartbeat();
+  });
+
+  function leavePage(){
+    if(hidden) return;
+    hidden = true;
+    clearTimeout(heartbeatTimer);
+    heartbeatAgain = false;
+    invalidateHeartbeat();
+    const mine = [];
+    for(const c of cards.values()){
+      if(!c.state?.ajena && (c.state?.mia || c.needsZero ||
+          c.pending?.velocidad > 0 || (c.flight && c.value > 0))){
+        mine.push({loco:c.loco,adelante:c.forward});
+      }
+    }
+    cancelAll();
+    connected = false;
+    for(const item of mine){
+      const body = JSON.stringify({
+        cliente,n:++n,loco:item.loco,velocidad:0,adelante:item.adelante
+      });
+      try{
+        fetch("/api/mandos/conducir",{
+          method:"POST",headers,body,credentials:"same-origin",keepalive:true,cache:"no-store"
+        }).catch(() => {});
+      }catch{}
+    }
+    for(const c of cards.values()){
+      c.state = null;
+      c.needsZero = false;
+    }
+    if(stopPending && !stopFlight) sendStop();
+    renderAll();
+  }
+
+  function returnPage(){
+    if(document.hidden || !hidden) return;
+    hidden = false;
+    connected = false;
+    failures = 0;
+    rail = null;
+    cancelAll();
+    renderAll();
+    requestHeartbeat();
+  }
+
+  document.addEventListener("visibilitychange",() => {
+    if(document.hidden) leavePage();
+    else returnPage();
+  });
+  window.addEventListener("pagehide",leavePage);
+  window.addEventListener("pageshow",returnPage);
+  window.addEventListener("online",requestHeartbeat);
+
+  function measureDock(){
+    const height = Math.ceil($("dock").getBoundingClientRect().height);
+    if(height > 0) root.style.setProperty("--dock",height + "px");
+  }
+
+  function updateViewport(){
+    const viewport = window.visualViewport;
+    let offset = 0;
+    if(viewport && viewport.scale === 1){
+      offset = Math.max(0,Math.round(window.innerHeight - viewport.height - viewport.offsetTop));
+    }
+    root.style.setProperty("--keyboard",offset + "px");
+    measureDock();
+  }
+
+  if("ResizeObserver" in window){
+    new ResizeObserver(measureDock).observe($("dock"));
+  }
+  window.addEventListener("resize",updateViewport);
+  if(window.visualViewport){
+    window.visualViewport.addEventListener("resize",updateViewport);
+    window.visualViewport.addEventListener("scroll",updateViewport);
+  }
+
+  for(const item of loadLocos()) makeCard(item);
+  updateList();
+  renderAll();
+  updateViewport();
+  if(!hidden) requestHeartbeat();
+  cargarListado();
+})();
+</script>
+<script src="/pie.js"></script>
+</body>
+</html>

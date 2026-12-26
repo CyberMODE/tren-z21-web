@@ -1,0 +1,4 @@
+.pio/
+web_gz/
+__pycache__/
+.DS_Store

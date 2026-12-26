@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Tren · Tracks</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f4,#101713);--surface:light-dark(#fff,#19231e);--soft:light-dark(#f5f8f6,#202e26);--text:light-dark(#192b22,#edf5ef);--muted:light-dark(#586960,#afc2b5);--line:light-dark(#dce5df,#35483d);--green:light-dark(#126b46,#83dfac);--tint:light-dark(#e6f4eb,#203e2e);--warning:light-dark(#805000,#f5cf83);--warning-bg:light-dark(#fff5da,#3e321d);--tabla:light-dark(#efe8d8,#151c18);--desv:light-dark(#38423c,#c6d0ca);--mas:light-dark(#d3261b,#ff5b4d);--menos:light-dark(#111,#f4f6f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-x:clip}
+header{background:var(--surface);border-bottom:1px solid var(--line)}.wrap{width:min(1440px,100%);margin:auto;padding-inline:clamp(10px,2vw,24px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:5px;min-height:54px}h1{font-size:1.1rem;line-height:1.1;margin:0}main{padding-block:10px}
+nav.pages{display:flex;gap:2px}nav.pages a{min-height:44px;display:inline-flex;align-items:center;padding:0 9px;border-radius:9px;color:var(--green);font-size:.92rem;font-weight:600;text-decoration:none}
+nav.pages a:hover{text-decoration:underline}nav.pages a[aria-current]{color:var(--text)}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{font-weight:600;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer}
+button:hover{border-color:var(--green)}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.principal:not(:disabled){background:var(--green);border-color:var(--green);color:var(--surface)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.junto{display:flex}.junto button{border-radius:0;margin-left:-1px}.junto button:first-child{border-radius:10px 0 0 10px;margin:0}.junto button:last-child{border-radius:0 10px 10px 0}
+input[type=text],input[type=number]{width:100%;min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+textarea{width:100%;height:100px;font:14px/1.4 ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px}
+#plano{overflow:auto;background:var(--tabla);border:1px solid var(--line);border-radius:14px;max-height:76vh}
+svg{display:block;width:100%;touch-action:manipulation;cursor:pointer}svg text{font-weight:750;text-anchor:middle;dominant-baseline:central;pointer-events:none;user-select:none;-webkit-user-select:none}
+#dice{min-height:42px;margin:8px 0;font-weight:600}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}.card label{font-weight:600}.card .fila{margin:10px 0 0}
+.campos{display:grid;grid-template-columns:minmax(0,1fr) 130px;gap:10px}
+.cuenta{display:flex;flex-wrap:wrap;gap:2px 28px;margin:6px 0 10px}.cuenta b{font-size:1.6rem;line-height:1.2;margin-right:6px;font-variant-numeric:tabular-nums}
+.aviso{background:var(--warning-bg);color:var(--warning);border-radius:10px;padding:8px 12px;margin:8px 0}
+.muted{color:var(--muted);font-size:.87rem}
+#lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 26px;padding:0;margin:0 0 20px;list-style:none}
+#lista button{width:100%;display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;font-weight:500;padding:6px 4px;line-height:1.3;background:none}
+#lista button[aria-pressed=true]{background:var(--tint);color:inherit}
+#lista i{font-style:normal;font-weight:750;font-size:14px;min-width:30px;height:26px;display:grid;place-items:center;border-radius:7px;color:#fff}
+#lista small{display:block;color:var(--muted);font-size:.82rem}#lista .falta{color:var(--warning);font-weight:650}#lista span+span{font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}
+summary{min-height:44px;display:flex;align-items:center;color:var(--green);font-weight:600;cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:599px){nav.pages a{padding-inline:7px}nav.pages a[aria-current]{display:none}button,select{padding-inline:11px}#cual{flex:1 1 100%}}
+.paso{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:6px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}.paso>div{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.paso>div select{flex:1 1 130px}
+.paso input,.datos input{width:84px;flex:none}.paso .junto button{padding:0 11px}.datos{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:end;margin:8px 0}.datos label{display:grid;gap:2px;font-size:.87rem}.datos select{max-width:260px}
+#programas h2{font-size:1.05rem;margin:0;display:flex;gap:8px;align-items:center}#programas h2 i{width:14px;height:14px;border-radius:4px}
+@media(max-width:599px){.paso{grid-template-columns:minmax(0,1fr) auto}.paso>div{grid-row:2;grid-column:1/-1}}
+.det h2{font-size:1.05rem;margin:0;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}.det h2 small{color:var(--muted);font-weight:500;font-size:.85rem}.det ol{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px}
+.det li{border:1px solid var(--line);border-radius:9px;text-align:center;padding:5px 2px;font-size:.78rem;line-height:1.25;color:var(--muted);overflow-wrap:anywhere}.det li b{display:block;font-size:1rem;color:var(--text)}.det li.ocupada{background:#d62b20;border-color:#d62b20}.det li.ocupada,.det li.ocupada b{color:#fff}.det li.cambia{outline:3px solid #ffb400;outline-offset:1px}
+#modulos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 14px}#idet{width:110px}#fnumera ol{margin:6px 0;padding-left:1.3em}
+@media(max-width:599px){.det ol{grid-template-columns:repeat(4,minmax(0,1fr))}[role=tablist]{flex-wrap:wrap}[role=tablist] button{flex:1 1 auto;margin-top:-1px;border-radius:0!important}}
+#unidades,#rutas{list-style:none;padding:0;margin:0}#unidades{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:0 26px;margin-bottom:12px}
+#unidades li,#rutas li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}#unidades li>span:first-child,#rutas li>span:first-child{flex:1 1 170px;line-height:1.3}#unidades small,#rutas small{display:block;color:var(--muted);font-size:.82rem}
+#rutas li.puesta{background:var(--tint);margin-inline:-8px;padding-inline:8px;border-radius:9px}
+</style></head><body>
+<header><div class="wrap top"><h1>Tracks</h1><nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes">Listado</a><a href="/tracks" aria-current="page">Tracks</a><a href="/demo">Demo</a><a href="/">Ajustes</a></nav></div></header>
+<main class="wrap">
+<div class="fila"><select id="cual" aria-label="Circuito"></select><button id="guardar" class="principal" type="button">Guardar</button><button id="copia" type="button">Duplicar</button><button id="atras" type="button">Deshacer</button><span id="estado" class="muted"></span></div>
+<div class="fila"><span class="junto" role="tablist" aria-label="Vista"><button data-vista="cantones" role="tab" type="button">Cantones</button><button data-vista="corriente" role="tab" type="button">Corriente</button><button data-vista="desvios" role="tab" type="button">Desvíos</button><button data-vista="detectores" role="tab" type="button">Detectores</button><button data-vista="programas" role="tab" type="button">Programas</button></span>
+<span class="junto" id="hcantones" role="group" aria-label="Al tocar la vía"><button data-hace="elegir" type="button">Elegir</button><button data-hace="cortar" type="button">Cortar</button></span>
+<span class="junto" id="hcorriente" role="group" aria-label="Al tocar la vía"><button data-hace="P" type="button">Poner +</button><button data-hace="N" type="button">Poner −</button></span>
+<span class="junto" id="hdesvios" role="group" aria-label="Al tocar un desvío"><button data-hace="mover" type="button">Mover</button><button data-hace="definir" type="button">Definir</button></span>
+<span class="junto" role="group" aria-label="Tamaño del plano"><button id="menos" type="button" aria-label="Alejar">−</button><button id="mas" type="button" aria-label="Acercar">+</button></span></div>
+<div id="plano"><svg id="v" role="img" aria-label="Plano del circuito"></svg></div>
+<section class="card" id="fcanton" hidden aria-label="Cantón elegido"><label for="nom">Nombre del cantón <b id="fnum"></b></label><input id="nom" type="text" maxlength="60" autocomplete="off"><div class="fila" id="unir"></div><div class="fila"><button id="borra" type="button"></button><button id="prog" type="button">Vía de programación</button><button class="cierra" type="button">Cerrar</button></div></section>
+<section class="card" id="fdesvio" hidden aria-label="Desvío elegido"><div class="campos"><div><label for="dnom">Nombre del desvío</label><input id="dnom" type="text" maxlength="60" autocomplete="off"></div><div><label for="ddir">Dirección</label><input id="ddir" type="number" inputmode="numeric" min="1" max="2048"></div></div>
+<div class="fila"><span>Posición normal:</span><span class="junto" role="group" aria-label="Posición normal"><button id="recto" type="button">Recto</button><button id="desviado" type="button">Desviado</button></span><button id="motor" type="button">Con motor</button><button id="alreves" type="button">Va al revés</button><button class="cierra" type="button">Cerrar</button></div><p class="muted" id="dref"></p></section>
+<div class="fila" id="mandosim" hidden><button id="simula" class="principal" type="button">Simular</button><button id="reinicia" type="button">Al principio</button><span class="junto" role="group" aria-label="Rapidez"><button data-rapidez="1" type="button">×1</button><button data-rapidez="4" type="button">×4</button></span><span id="reloj" class="muted"></span></div>
+<p id="dice" role="status">Cargando…</p>
+<div id="avisos"></div><div class="cuenta" id="cuenta"></div>
+<div class="fila" id="acciones"></div>
+<div id="detectores" hidden><div id="modulos"></div>
+<section class="card" id="fnumera" aria-label="Poner el ID a un detector"><b>Poner el ID a un detector</b><ol><li>Con la vía encendida y los trenes parados, pulsa un segundo su botón de programar. Su luz blanca parpadea.</li><li>Antes de un minuto, escribe aquí su número y envíalo.</li></ol>
+<div class="fila"><label for="idet">ID</label><input id="idet" type="number" inputmode="numeric" min="1" max="255"><button id="numera" class="principal" type="button">Enviar ID</button></div><p class="muted" id="notaid"></p></section></div>
+<div id="mueve" hidden><ul id="unidades"></ul><section class="card" aria-label="Rutas"><b>Rutas</b><p class="muted">Una ruta pone de una vez todos los desvíos de un camino.</p><ul id="rutas"></ul>
+<div class="datos"><label>De<select id="rde"></select></label><label>a<select id="ra"></select></label><button id="rbusca" type="button">Crear ruta</button><button id="rfoto" type="button">Crear con lo que hay puesto</button></div></section></div>
+<ul id="lista"></ul><div id="programas" hidden></div>
+<details class="card"><summary>Nombre, copia y borrado</summary>
+<label for="cnom">Nombre del circuito</label><input id="cnom" type="text" maxlength="40" autocomplete="off">
+<div class="fila"><button id="guardado" type="button">Volver a lo guardado</button><button id="propuesta" type="button">Volver a la propuesta</button><button id="elimina" type="button">Eliminar circuito</button></div>
+<p class="muted">Para llevar el circuito a otro aparato, copia sus datos y pégalos allí.</p>
+<textarea id="texto" aria-label="Datos del circuito" placeholder="Pega aquí los datos de un circuito"></textarea>
+<div class="fila"><button id="copiar" type="button">Copiar datos</button><button id="traer" type="button">Traer lo pegado</button></div></details>
+</main>
+<script src="circuitos.js"></script><script src="programas.js"></script>
+<script>
+"use strict";{
+const $=i=>document.getElementById(i),svg=$('v'),copiaDe=o=>JSON.parse(JSON.stringify(o));
+const COL=['#d62b20','#0a5cff','#008a4e','#8a3ffc','#c2570c','#00809d','#c2188b'],AMBAR='#ffb400';
+const PLACA=true,LOCAL='tren.tracks.v1',BORRADOR='tren.tracks.borrador.',VIEJA='track4.cantones.v1';
+const mem={lee(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},pon(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+async function api(ruta,metodo='GET',cuerpo){
+ if(!PLACA){const t=mem.lee(LOCAL)||{};if(metodo==='GET'){const id=ruta.split('id=')[1];return id?t[id]||null:{tracks:Object.values(t).map(({id,nombre,base})=>({id,nombre,base}))}}
+  if(ruta.endsWith('/borrar'))delete t[cuerpo.id];else t[cuerpo.id]=cuerpo;mem.pon(LOCAL,t);return{ok:true}}
+ let r;try{r=await fetch(ruta,{method:metodo,headers:{'X-Tren':'1',...(cuerpo?{'Content-Type':'application/json'}:{})},cache:'no-store',credentials:'same-origin',body:cuerpo?JSON.stringify(cuerpo):undefined,signal:AbortSignal.timeout(8000)})}catch{throw Error('La placa no contesta.')}
+ if(metodo==='GET'&&r.status===404)return null;
+ if(!r.ok){let m='';try{m=(await r.json()).error}catch{}throw Error(m||(r.status===401?'Debes identificarte otra vez: recarga la página.':'')||'La placa no ha podido hacerlo.')}
+ return r.json()}
+
+let C,N,V,junto,e,id='track4',nombre='Track4',guardado=null,lista=[],pila=[],sel=null,bl=[],zoom=1,vista='cantones',hace={cantones:'elegir',corriente:'P',desvios:PLACA?'mover':'definir'};
+function base(b){C=CIRCUITOS[b];N=C.nodos;V=C.vias;junto={};V.forEach((v,i)=>{for(const n of[v[0],v[1]])(junto[n]??=[]).push(i)});svg.setAttribute('viewBox',`-1 -1 ${C.ancho+2} ${C.alto+2}`)}
+const cortable=n=>'js'.includes(N[n][3])&&junto[n].length>1&&!junto[n].every(i=>V[i][3]&&V[i][3]===V[junto[n][0]][3]);
+
+/* ---------- datos ---------- */
+const V23='Apartadero de arriba, junto al andén';
+const inicial=()=>completa({cortes:[...C.cortes],semillas:C.nombres.map(([n,i],k)=>({num:k+1,n,i}))});
+// Pone al día un circuito guardado por una versión anterior.
+function completa(o){
+ if(!o.v){const x=o.semillas.find(s=>s.n===V23);if(x){x.n='Vía de programación';x.t='prog'}}
+ if(!o.desvios)o.desvios=Object.fromEntries(C.desvios.map(d=>[d.id,{n:d.n,dir:0,motor:d.motor,normal:'r'}]));
+ if(!o.tomas){const a=e;e=o;calcula();o.tomas=tomasPropuestas();e=a}
+ if(!o.programas)o.programas=[];
+ if(!o.rutas)o.rutas=[];
+ o.v=3;return o}
+// Lo que llega de fuera se comprueba y se copia campo a campo.
+function limpia(o){const tx=(t,m=60)=>String(t??'').slice(0,m),ent=(n,a,b)=>Number.isInteger(n)&&n>=a&&n<=b;
+ if(!o||!Array.isArray(o.cortes)||!Array.isArray(o.semillas)||!o.semillas.length)return null;
+ const r={v:o.v|0,cortes:[...new Set(o.cortes)].filter(n=>Object.hasOwn(N,n)&&cortable(n)),semillas:o.semillas.filter(s=>s&&ent(s.i,0,V.length-1)&&ent(s.num,1,999)).map(s=>({num:s.num,n:tx(s.n),i:s.i,...(['prog','sin','det'].includes(s.t)?{t:s.t}:{})}))};
+ if(Array.isArray(o.tomas))r.tomas=o.tomas.filter(t=>t&&ent(t.i,0,V.length-1)&&'PN'.includes(t.p)&&t.p).map(t=>({i:t.i,p:t.p}));
+ if(o.desvios&&typeof o.desvios==='object')r.desvios=Object.fromEntries(C.desvios.map(d=>{const x=o.desvios[d.id]||{};return[d.id,{n:tx(x.n)||d.n,dir:ent(x.dir,1,2048)?x.dir:0,motor:x.motor===undefined?d.motor:!!x.motor,normal:x.normal==='d'?'d':'r',...(x.inv?{inv:true}:{})}]}));
+ if(Array.isArray(o.rutas))r.rutas=o.rutas.slice(0,30).map(x=>({n:tx(x?.n,40)||'Ruta',pos:Object.fromEntries(C.desvios.filter(d=>['r','d'].includes(x?.pos?.[d.id])).map(d=>[d.id,x.pos[d.id]]))})).filter(x=>Object.keys(x.pos).length);
+ if(Array.isArray(o.programas))r.programas=o.programas.slice(0,20).map(p=>({n:tx(p?.n,40)||'Programa',trenes:(Array.isArray(p?.trenes)?p.trenes:[]).slice(0,6).map(t=>({dir:ent(t.dir,1,9999)?t.dir:3,largo:ent(t.largo,5,300)?t.largo:40,inicio:ent(t.inicio,1,999)?t.inicio:1,sentido:t.sentido===-1?-1:1,repite:!!t.repite,
+  pasos:(Array.isArray(t.pasos)?t.pasos:[]).slice(0,40).map(x=>x?.a==='ir'&&ent(x.c,1,999)?{a:'ir',c:x.c,v:ent(x.v,5,300)?x.v:80,...(Array.isArray(x.cs)?{cs:[...new Set(x.cs.filter(n=>ent(n,1,999)))].slice(0,12)}:{}),...(x.placa?{placa:true}:{})}:x?.a==='invierte'?{a:'invierte'}:x?.a==='espera'?{a:'espera',s:ent(x.s,1,3600)?x.s:10}:x?.a==='funcion'?{a:'funcion',f:ent(x.f,0,31)?x.f:2}:null).filter(Boolean)}))}));
+ return r.semillas.length?completa(r):null}
+const igual=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+const sucio=()=>!guardado||!igual(guardado.e,e)||guardado.nombre!==nombre;
+function apunta(){mem.pon(BORRADOR+id,sucio()?{nombre,e}:null);marca()}
+function marca(){const s=sucio();$('guardar').disabled=!s;$('estado').textContent=s?'Sin guardar':PLACA?'Guardado en la placa':'Guardado en este navegador';$('atras').disabled=!pila.length;$('guardado').disabled=!guardado||!s}
+function cambio(f){pila.push(copiaDe({e,nombre}));if(pila.length>60)pila.shift();f();pinta();apunta()}
+
+/* ---------- cantones ---------- */
+// Un corte separa, pero las ramas de un mismo desvío siguen juntas.
+function grupos(cortes){const cs=new Set(cortes),de=Array(V.length).fill(-1),out=[];
+ V.forEach((_,k)=>{if(de[k]>=0)return;const g=[k];de[k]=out.length;
+  for(let q=0;q<g.length;q++){const u=g[q];for(const n of[V[u][0],V[u][1]])for(const w of junto[n]){if(de[w]>=0||cs.has(n)&&!(V[u][3]&&V[u][3]===V[w][3]))continue;de[w]=out.length;g.push(w)}}
+  out.push(g)});return{de,out}}
+// Cada cantón conserva su número y su nombre; el trozo nuevo recibe el primero libre.
+function calcula(){const g=grupos(e.cortes),out=g.out.map(v=>({v,L:v.reduce((s,i)=>s+V[i][2],0),desv:v.some(i=>V[i][3])}));
+ for(const s of e.semillas){const b=out[g.de[s.i]];if(!b.s||s.num<b.s.num)b.s=s}
+ const usados=new Set(out.filter(b=>b.s).map(b=>b.s.num));let n=1;
+ for(const b of out)if(!b.s){while(usados.has(n))n++;usados.add(n);b.s={num:n,n:b.desv?'Desvíos nuevos':'Cantón nuevo',i:b.v[b.v.length>>1]}}
+ bl=out.sort((a,b)=>a.s.num-b.s.num);e.semillas=bl.map(b=>b.s);bl.de=[];bl.forEach((b,k)=>b.v.forEach(i=>bl.de[i]=k));
+ let k=0;// Los desvíos no llevan detector, salvo que se unan a un cantón que lo tenga («det»).
+ for(const b of bl){b.t=b.s.t==='prog'?'prog':b.desv?(b.s.t==='det'?'':'desv'):b.s.t==='sin'?'sin':'';b.ent=b.t?null:k++}
+ bl.con=k;
+ bl.forEach(b=>b.p=b.v.flatMap(i=>[N[V[i][0]],N[V[i][1]]]));
+ // color: el más distinto de los cantones que pasan cerca
+ bl.forEach((b,k)=>{if(b.t==='sin'){b.c='var(--muted)';return}if(b.t==='prog'){b.c=AMBAR;return}if(b.t==='desv'){b.c='var(--desv)';return}const pena=COL.map((_,j)=>(j-b.s.num%7+7)%7*.01);
+  for(const x of bl.slice(0,k)){if(x.t)continue;let d=1e9;for(const q of b.p)for(const r of x.p)d=Math.min(d,Math.hypot(q[0]-r[0],q[1]-r[1]));pena[COL.indexOf(x.c)]+=1/(1+d*d/20)}
+  b.c=COL[pena.indexOf(Math.min(...pena))]})}
+const entrada=b=>b.ent==null?'':`${(b.ent>>3)+1}.${b.ent%8+1}`;
+const elegido=()=>bl.find(b=>b.s.num===sel);
+function centro(b){ // trozo de vía que queda en medio del cantón
+ if(b.desv){let x=0,y=0,t=0;for(const i of b.v)for(const q of V[i][4]){x+=q[0];y+=q[1];t++}x/=t;y/=t;let m=[1e9];for(const i of b.v)for(const q of V[i][4]){const d=Math.hypot(q[0]-x,q[1]-y);if(d<m[0])m=[d,q,i]}return{p:m[1],i:m[2]}}
+ const den=new Set(b.v),gr=n=>junto[n].filter(i=>den.has(i));let n=b.v.flatMap(i=>[V[i][0],V[i][1]]).find(n=>gr(n).length===1||e.cortes.includes(n))||V[b.v[0]][0],s=0,u=b.v[0];const vis=new Set;
+ for(;;){const i=gr(n).find(i=>!vis.has(i));if(i==null)return{p:N[n],i:u};vis.add(i);u=i;s+=V[i][2];const m=V[i][0]===n?V[i][1]:V[i][0];if(s>=b.L/2-2.8)return{p:N[m],i};n=m}}
+const vecinos=b=>{const m=new Map;for(const n of e.cortes)if(junto[n].some(i=>bl[bl.de[i]]===b))for(const i of junto[n]){const x=bl[bl.de[i]];if(x!==b){if(!m.has(x))m.set(x,new Set);m.get(x).add(n)}}return[...m].sort((p,q)=>p[0].s.num-q[0].s.num)};
+
+/* ---------- corriente: P («+») se corta y pasa por el detector; N («−») es común ---------- */
+const deProg=n=>junto[n].some(i=>bl[bl.de[i]].t==='prog');
+function tomasPropuestas(){return bl.flatMap(b=>{let i=centro(b).i;const libre=b.v.filter(i=>!V[i][3]);
+  if(V[i][3]&&libre.length)i=libre[libre.length>>1];return[{i,p:'P'},{i,p:'N'}]})}
+// Qué carril es el +: con -1, el de dentro en el óvalo.
+const MAS=-1;
+function medio(i){const p=V[i][4],k=Math.max(1,p.length>>1),a=p[k-1],b=p[k],m=Math.hypot(b[0]-a[0],b[1]-a[1])||1,l=MAS*V[i][5];
+ return{x:p.length>2?a[0]:(a[0]+b[0])/2,y:p.length>2?a[1]:(a[1]+b[1])/2,nx:l*(b[1]-a[1])/m,ny:-l*(b[0]-a[0])/m}} // la normal apunta al carril P
+// El − se corre a lo largo de la vía hasta donde no tape el + de otra (cerca de su centro si puede).
+function sitio(t){const m=medio(t.i),pon=(k,d)=>[m.x+m.nx*k+d*m.ny,m.y+m.ny*k-d*m.nx,m.x+m.nx*k*.28+d*m.ny,m.y+m.ny*k*.28-d*m.nx];if(t.p==='P')return pon(2,0);
+ const mas=e.tomas.filter(q=>q.p==='P').map(sitio),hueco=d=>{const[x,y]=pon(-2,d);return Math.min(9,...mas.map(q=>Math.max(Math.abs(q[0]-x)-1.6,Math.abs(q[1]-y))))};
+ const l=[0,3.4,-3.4,5,-5];return pon(-2,l.find(d=>hueco(d)>=1.9)??l.sort((a,b)=>hueco(b)-hueco(a))[0])}
+function carril(i,p){const q=V[i][4],s=(p==='P'?.56:-.56)*MAS*V[i][5];return q.map((a,k)=>{const u=q[Math.max(0,k-1)],w=q[Math.min(q.length-1,k+1)],m=Math.hypot(w[0]-u[0],w[1]-u[1])||1;return[(a[0]+s*(w[1]-u[1])/m).toFixed(2),(a[1]-s*(w[0]-u[0])/m).toFixed(2)]})}
+function revisa(){const sinP=bl.filter(b=>!e.tomas.some(t=>t.p==='P'&&bl[bl.de[t.i]]===b)),g=grupos(e.cortes.filter(deProg)),conN=new Set(e.tomas.filter(t=>t.p==='N').map(t=>g.de[t.i]));
+ return{sinP,sinN:bl.filter(b=>!conN.has(g.de[b.v[0]]))}}
+
+/* ---------- dibujo ---------- */
+const tinta=b=>b.t==='prog'?'#1b1500':b.t==='desv'||b.t==='sin'?'var(--bg)':'#fff';
+const linea=p=>'M'+p.map(q=>q.join(' ')).join('L'),alto=i=>(N[V[i][0]][2]+N[V[i][1]][2])/2;
+const etiqueta=(x,y,t,f,c,w=3.8)=>`<rect x="${x-w/2}" y="${y-1.25}" width="${w}" height="2.5" rx=".8" fill="${f}" stroke="var(--tabla)" stroke-width=".35"/><text x="${x}" y="${y+.1}" font-size="1.95" fill="${c}">${t}</text>`;
+function corte(n,medioCorte){const i=junto[n].find(i=>!V[i][3])??junto[n][0],p=V[i][4],q=V[i][0]===n?[p[0],p[1]]:[p[p.length-2],p[p.length-1]],dx=q[1][0]-q[0][0],dy=q[1][1]-q[0][1],m=Math.hypot(dx,dy)||1,[x,y]=N[n],l=MAS*V[i][5],a=1.45*l*dy/m,b=-1.45*l*dx/m,k=medioCorte?0:-1;
+ const s=`x1="${x+a}" y1="${y+b}" x2="${x+a*k}" y2="${y+b*k}"`;return`<line ${s} stroke="var(--tabla)" stroke-width="1.5"/><line ${s} stroke="var(--text)" stroke-width=".65"/>`}
+/* ---------- detectores: lo que dice la Z21, en directo ---------- */
+let det=null,detAntes={},detCambio={},detVez=0,detFallo='',detTexto='';
+const nombreLoco=d=>trenes.find(t=>t.dir===d)?.nombre||'Tren '+d;
+// Cantón → entrada de verdad: el detector N del plano es el que tiene el ID N.
+const modulo=n=>{const l=(det?.responde?det.modulos:[]).filter(m=>m.dir===n&&!m.callado);return l.length===1?l[0]:null};
+const real=ent=>{const x=ent==null?null:modulo((ent>>3)+1)?.entradas[ent%8];return x&&'ocupada'in x?x:null};
+const dicen=x=>!x?'Sin datos':(x.ocupada?'Ocupado':'Libre')+(x.sobrecarga?', con sobrecarga':'')+(x.locos?.length?': '+x.locos.map(nombreLoco).join(' y '):'')+(x.tension===false?', sin corriente':'');
+const colorReal=x=>!x?'var(--muted)':x.ocupada?'#d62b20':'var(--green)';
+async function mira(vez){if(vez!==detVez||vista!=='detectores')return;if(!document.hidden){try{const d=await api('/api/detectores');if(vez!==detVez)return;detFallo=d?'':'Esta versión de la placa no lee detectores.';det=d;
+   const t=Date.now();for(const m of d?.modulos||[])m.entradas.forEach((x,k)=>{const c=(m.red||'r'+m.dir)+'.'+k,v=x.ocupada;if(v===undefined)return;if(c in detAntes&&detAntes[c]!==v)detCambio[c]=t;detAntes[c]=v})}
+  catch(x){if(vez!==detVez)return;det=null;detFallo=x.message}
+  if(vista==='detectores')pintaDetectores()}
+ setTimeout(()=>mira(vez),1000)}
+const empieza=()=>{if(PLACA)mira(++detVez);else{detFallo='Los detectores solo se ven desde la web de la placa.';pintaDetectores()}};
+const desvioCon=n=>n<1?[]:C.desvios.filter(d=>e.desvios[d.id].dir===n&&e.desvios[d.id].motor).map(d=>'«'+e.desvios[d.id].n+'»');
+function notaId(){const n=+$('idet').value,d=desvioCon(n);$('notaid').textContent=d.length?`El detector aprende su número de una orden de desvío. En tu plano, la dirección ${n} es ${d.join(' y ')}: si está conectado, puede moverse.`:'El detector aprende su número de una orden de desvío. Si hay un desvío conectado con esa dirección, también se mueve.'}
+function pintaDetectores(){const ms=det?.modulos||[],t=Date.now(),cambia=(m,k)=>t-(detCambio[(m.red||'r'+m.dir)+'.'+k]||0)<5000;
+ const firma=JSON.stringify([det,detFallo,ms.map(m=>m.entradas.map((_,k)=>cambia(m,k))),sel]);if(firma===detTexto)return;detTexto=firma;
+ const vivos=ms.filter(m=>!m.callado),rep=[...new Set(vivos.filter((m,k)=>vivos.findIndex(q=>q.dir===m.dir)!==k).map(m=>m.dir))],hacen=Math.ceil((bl.con+(C.placa?1:0))/8);
+ avisos([...(detFallo?[detFallo]:[]),...(det&&!det.responde?['La Z21 no responde.']:[]),...(det?.responde&&det.via!=='encendida'?['La vía no está encendida: los detectores pueden no decir nada.']:[]),...rep.map(n=>`Hay más de un detector con el ID ${n}. Ponles números distintos.`)]);
+ const x=bl.filter(b=>b.ent!=null).map(b=>real(b.ent));cuentas(plural(vivos.length,'detector responde','detectores responden'),[x.filter(q=>q?.ocupada).length,'cantones ocupados'],[x.filter(q=>q&&!q.ocupada).length,'libres'],[x.filter(q=>!q).length,'sin datos']);
+ $('modulos').replaceChildren(...ms.map(m=>{const s=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('small'),o=document.createElement('ol');s.className='card det';p.textContent=(m.bus==='can'?`por CAN · serie ${m.red}`:'por R-BUS')+(m.callado?' · ya no contesta':'')+(m.dir>hacen?' · no está en el plano':'');h.append('Detector '+m.dir,p);
+  o.append(...m.entradas.map((q,k)=>{const l=document.createElement('li'),b=document.createElement('b'),z='ocupada'in q?q:null,c=bl.find(b=>b.ent===(m.dir-1)*8+k);l.className=(z?.ocupada?'ocupada':'')+(cambia(m,k)?' cambia':'');b.textContent=k+1;l.append(b,z?z.locos?.length?z.locos.join(', '):z.ocupada?'ocupada':'libre':'—');l.title=`Entrada ${k+1}: ${dicen(z)}${c?`. Cantón ${c.s.num}, ${c.s.n}`:''}`;return l}));s.append(h,o);return s}));
+ if(!ms.length&&det?.responde){const s=document.createElement('section');s.className='card';s.textContent='La Z21 responde, pero ningún detector ha dicho nada. Los que van por CAN salen solos; los que van por R-BUS, cuando se ocupa una de sus entradas.';$('modulos').append(s)}
+ $('lista').replaceChildren(...bl.filter(b=>b.ent!=null).map(b=>{const q=real(b.ent);return renglon({n:entrada(b),c:colorReal(q),tc:q?.ocupada?'#fff':'var(--bg)',t:`${b.s.num}. ${b.s.n}`,sub:dicen(q),puls:sel===b.s.num,toca:()=>elige(sel===b.s.num?null:b.s.num)})}),
+  ...(C.placa?[(q=>renglon({n:`${(bl.con>>3)+1}.${bl.con%8+1}`,c:colorReal(q),tc:q?.ocupada?'#fff':'var(--bg)',t:'Puente de la placa giratoria',sub:dicen(q),toca:()=>di('El puente de la placa giratoria.')}))(real(bl.con))]:[]));
+ dibuja()}
+$('idet').oninput=notaId;
+$('numera').onclick=async()=>{const n=Number($('idet').value);if(!Number.isInteger(n)||n<1||n>255)return di('El ID va del 1 al 255.');const b=$('numera');b.disabled=true;
+ try{const antes=await api('/api/detectores'),de=Object.fromEntries((antes?.modulos||[]).filter(m=>m.red).map(m=>[m.red,m.dir]));await api('/api/detectores/numerar','POST',{direccion:n});di(`ID ${n} enviado. Mirando si algún detector lo ha cogido…`);let hecho=null;
+  for(let k=0;k<8&&!hecho;k++){await new Promise(r=>setTimeout(r,1000));hecho=(await api('/api/detectores'))?.modulos.find(m=>m.red&&m.dir===n&&de[m.red]!==n)}
+  const ya=Object.keys(de).filter(r=>de[r]===n);
+  di(hecho?`Hecho: el detector de serie ${hecho.red} tiene ahora el ID ${n}.`:ya.length?`El detector de serie ${ya.join(' y ')} ya tenía el ID ${n}. Ningún otro ha cambiado.`:`No he visto cambiar ningún detector. Si su luz blanca se ha apagado, lo ha cogido: por R-BUS la Z21 no lo dice hasta que se ocupa una entrada. Si sigue parpadeando, envíalo otra vez.`)}
+ catch(x){di(x.message)}finally{b.disabled=false}};
+
+/* ---------- mover los desvíos y rutas ---------- */
+let mov=null,movVez=0,movFallo='',movTexto='',movSeguro={que:'',t:0},enviando=false;
+const moviendo=()=>vista==='desvios'&&hace.desvios==='mover',vale=id=>e.desvios[id].motor&&e.desvios[id].dir>0;
+// La Z21 recuerda la última orden de cada dirección: es lo que se da por puesto. Salida 1, recto.
+const puesto=id=>{const s=vale(id)?mov?.desvios?.[e.desvios[id].dir]:undefined;return s===undefined?null:(s===1)!==!!e.desvios[id].inv?'r':'d'};
+const salida=(id,q)=>(q==='r')!==!!e.desvios[id].inv?1:0;
+// Lo que se mueve de una vez: cada dirección, y los dos motores del triple.
+function unidades(){const t=triple(),out=[],hechos=new Set;
+ if(t){const[a,b]=t.map(d=>d.id);t.forEach(d=>hechos.add(d.id));out.push({ids:[a,b],n:'Triple',listo:vale(a)&&vale(b)&&e.desvios[a].dir!==e.desvios[b].dir,op:[['Vía 1',{[a]:'d',[b]:'r'}],['Vía 2',{[a]:'r',[b]:'r'}],['Vía 3',{[a]:'r',[b]:'d'}]]})}
+ for(const d of C.desvios){if(hechos.has(d.id))continue;const x=e.desvios[d.id],ids=vale(d.id)?C.desvios.filter(q=>!hechos.has(q.id)&&vale(q.id)&&e.desvios[q.id].dir===x.dir).map(q=>q.id):[d.id];ids.forEach(i=>hechos.add(i));
+  out.push({ids,n:ids.map(i=>e.desvios[i].n).join(' y '),listo:vale(d.id),op:[['Recto',Object.fromEntries(ids.map(i=>[i,'r']))],['Desviado',Object.fromEntries(ids.map(i=>[i,'d']))]]})}
+ return out}
+const esta=pos=>Object.entries(pos).every(([i,q])=>!vale(i)||puesto(i)===q)&&Object.keys(pos).some(vale);
+// Primero los que van rectos: así los dos motores del triple nunca quedan desviados a la vez.
+async function mueve(pos,que){if(enviando)return;const m=new Map;for(const q of'rd')for(const i in pos)if(pos[i]===q&&vale(i)&&!m.has(e.desvios[i].dir))m.set(e.desvios[i].dir,salida(i,q));
+ const mano=Object.keys(pos).filter(i=>!vale(i)&&pos[i]!==e.desvios[i].normal).map(i=>`«${e.desvios[i].n}», ${pos[i]==='r'?'recto':'desviado'}`);if(!m.size)return di('Ninguno de esos desvíos tiene motor y dirección. Se ponen en «Definir».');
+ const seguro=movSeguro.que===que&&Date.now()-movSeguro.t<6000;if(mov?.enMarcha&&!seguro){movSeguro={que,t:Date.now()};return di(`Hay trenes en marcha. Toca otra vez para mover: ${que}.`)}
+ movSeguro={que:'',t:0};enviando=true;try{await api('/api/desvios','POST',{ordenes:[...m].map(([d,s])=>({d,s})),conTrenes:seguro});di(`${que}: orden enviada.`+(mano.length?` A mano: ${mano.join('; ')}.`:''));if(mov)mov.pendientes=m.size}catch(x){di(x.message)}finally{enviando=false}
+ empiezaMover()}
+function tocaDesvio(id){const u=unidades().find(u=>u.ids.includes(id));if(!u.listo)return di(`«${e.desvios[id].n}» no tiene motor y dirección. Se ponen en «Definir».`);
+ const k=u.op.findIndex(o=>esta(o[1])),o=u.op[(k+1)%u.op.length];mueve(o[1],`${u.n}, ${o[0].toLowerCase()}`)}
+async function miraMover(vez){if(vez!==movVez||!moviendo())return;if(!document.hidden){try{const n=[...new Set(C.desvios.filter(d=>vale(d.id)).map(d=>e.desvios[d.id].dir))],d=await api('/api/desvios?d='+n.join(','));if(vez!==movVez)return;movFallo=d?'':'Esta versión de la placa no mueve desvíos.';mov=d}
+  catch(x){if(vez!==movVez)return;mov=null;movFallo=x.message}if(moviendo())pintaMover()}
+ setTimeout(()=>miraMover(vez),mov?.pendientes?300:1000)}
+const empiezaMover=()=>{if(!moviendo())return;if(PLACA)miraMover(++movVez);else{movFallo='Los desvíos solo se mueven desde la web de la placa.';pintaMover()}};
+function pintaMover(){const f=JSON.stringify([mov,movFallo,e.rutas,e.desvios]);if(f===movTexto)return;movTexto=f;
+ avisos([...(movFallo?[movFallo]:[]),...(mov&&!mov.responde?['La Z21 no responde.']:mov&&(mov.via!=='encendida'||mov.detenida)?['La vía está sin corriente o parada: los desvíos no se mueven. Reanuda la marcha en Mandos.']:[])]);
+ const no=!mov?.responde||mov.via!=='encendida'||mov.detenida,us=unidades(),fila=(t,s)=>{const l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('small');b.textContent=s;a.append(t,b);l.append(a);return l};
+ $('unidades').replaceChildren(...us.sort((a,b)=>b.listo-a.listo).map(u=>{const dirs=[...new Set(u.ids.map(i=>e.desvios[i].dir))].filter(Boolean),k=u.listo?u.op.findIndex(o=>esta(o[1])):-1,l=fila(u.n,!u.listo?u.ids.some(i=>e.desvios[i].motor)?'Falta su dirección':'A mano':`Dirección ${dirs.join(' y ')}`+(k<0?mov?.pendientes?' · moviéndose':' · sin datos: aún no se ha movido':''));
+  if(u.listo){const g=document.createElement('span');g.className='junto';g.setAttribute('role','group');g.setAttribute('aria-label',u.n);g.append(...u.op.map((o,j)=>{const b=boton(o[0],()=>mueve(o[1],`${u.n}, ${o[0].toLowerCase()}`));b.setAttribute('aria-pressed',j===k);b.disabled=no;return b}));l.append(g)}return l}));
+ $('rutas').replaceChildren(...e.rutas.map((r,k)=>{const l=fila(r.n,Object.entries(r.pos).map(([i,q])=>`${vale(i)?e.desvios[i].dir:'a mano, '+e.desvios[i].n} ${q==='r'?'recto':'desviado'}`).join(' · ')),p=boton('Poner',()=>mueve(r.pos,r.n)),b=boton('Quitar',()=>{cambio(()=>e.rutas.splice(k,1));di(`Ruta «${r.n}» quitada. Con «Deshacer» vuelve.`)});if(esta(r.pos)){l.className='puesta';p.textContent='Puesta'}p.className='principal';p.disabled=no;b.setAttribute('aria-label','Quitar la ruta '+r.n);l.append(p,b);return l}));
+ dibuja()}
+function dibujaMover(){let h='';for(const d of C.desvios){const q=puesto(d.id);h+=`<path d="${linea(d.r)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/><path d="${linea(d.d)}" fill="none" stroke="var(--muted)" stroke-width="1.3"/>`+(q?`<path d="${linea(d[q])}" fill="none" stroke="var(--green)" stroke-width="1.9" stroke-linecap="round"/>`:'')}
+ for(const d of C.desvios){const[a,b]=puntoDesvio(d),v=vale(d.id);h+=etiqueta(a,b,v?e.desvios[d.id].dir:'–',v?'#0a5cff':'var(--desv)',v?'#fff':'var(--bg)')}return h}
+function listasRuta(){for(const i of['rde','ra']){const v=$(i).value;$(i).replaceChildren(...para().map(([n,t])=>new Option(t,n)));if(v)$(i).value=v;if(i==='ra'&&$(i).selectedIndex<1&&!v)$(i).selectedIndex=1}}
+// El camino lo busca el mismo motor de los programas, en los dos sentidos.
+function camino(de,a){let m=null;for(const sentido of[1,-1]){const s=Programas.simulador(hazRed(),{trenes:[{dir:3,largo:10,inicio:de,sentido,repite:false,pasos:[{a:'ir',c:a,v:20}]}]},{aceleracion:8,margen:3,semilla:1});if(s.errores.length)continue;const pos={};let mal=false;for(const u of s.usados()){if(pos[u.id]&&pos[u.id]!==u.posicion)mal=true;pos[u.id]=u.posicion}if(!mal&&(!m||Object.keys(pos).length<Object.keys(m).length))m=pos}
+ if(m){const j=hazJuntos();for(const i of Object.keys(m))for(const[b,q]of j[i]?.[m[i]]||[])m[b]??=q}return m}
+const nuevaRuta=(n,pos)=>{if(e.rutas.length>=30)return di('Ya hay 30 rutas: quita alguna antes.');cambio(()=>e.rutas.push({n,pos}));di(`Ruta «${n}» creada. Pulsa «Guardar» para que se quede en la placa.`)};
+$('rbusca').onclick=()=>{const a=+$('rde').value,b=+$('ra').value;if(a===b)return di('Elige dos cantones distintos.');const p=camino(a,b);if(!p)return di(`No encuentro un camino seguido del ${a} al ${b} que no pida un mismo desvío de las dos formas.`);if(!Object.keys(p).length)return di(`Del ${a} al ${b} no hay ningún desvío que mover.`);nuevaRuta(`Del ${a} al ${b}`,p)};
+$('rfoto').onclick=()=>{const p={};for(const d of C.desvios){const q=puesto(d.id);if(q)p[d.id]=q}if(!Object.keys(p).length)return di('Todavía no se sabe cómo está ningún desvío.');nuevaRuta('Como está ahora '+(e.rutas.length+1),p)};
+
+function dibuja(){let h='';const orden=V.map((_,i)=>i).sort((a,b)=>alto(a)-alto(b)),apaga=b=>sel&&vista==='cantones'&&sel!==b.s.num;
+ // por alturas: lo de arriba tapa lo de abajo en los cruces
+ for(let z=0;z<9;z++){const g=orden.filter(i=>Math.min(8,Math.round(alto(i)))===z);if(!g.length)continue;
+  h+=`<path d="${g.map(i=>linea(V[i][4])).join('')}" fill="none" stroke="var(--tabla)" stroke-width="3.1"/>`;
+  if(vista==='cantones')bl.forEach((b,k)=>{const d=g.filter(i=>bl.de[i]===k).map(i=>linea(V[i][4])).join('');if(d)h+=`<path d="${d}" fill="none" stroke="${b.c}" stroke-width="${sel===b.s.num?2.5:1.5}" stroke-linejoin="round" ${b.t==='sin'?'stroke-dasharray="1.2 1"':''} opacity="${apaga(b)?.35:1}"/>`});
+  else if(vista==='corriente')for(const p of'NP')h+=`<path d="${g.map(i=>linea(carril(i,p))).join('')}" fill="none" stroke="var(--${p==='P'?'mas':'menos'})" stroke-width=".42"/>`;
+  else if(vista==='programas')h+=viasPrograma(g);
+  else if(vista==='detectores')bl.forEach((b,k)=>{const d=g.filter(i=>bl.de[i]===k).map(i=>linea(V[i][4])).join(''),q=real(b.ent);if(d)h+=`<path d="${d}" fill="none" stroke="${colorReal(q)}" stroke-width="${sel===b.s.num?2.5:q?.ocupada?2:1.2}" stroke-linejoin="round" opacity="${q?1:.45}"/>`});
+  else h+=`<path d="${g.map(i=>linea(V[i][4])).join('')}" fill="none" stroke="var(--muted)" stroke-width="1.1" opacity=".5"/>`}
+ if(C.placa&&vista==='programas')h+=placaPrograma();
+ else if(C.placa){const[px,py]=C.placa;h+=`<circle cx="${px}" cy="${py}" r="12.5" fill="var(--surface)" stroke="var(--desv)" stroke-width=".5"/><text x="${px}" y="${py}" font-size="2.6" fill="var(--text)">Placa giratoria</text>`}
+ if(vista==='cantones'){const cs=new Set(e.cortes);
+  if(hace.cantones==='cortar')for(const n in N)if(cortable(n)&&!cs.has(n)){const[x,y,,t]=N[n];h+=`<circle cx="${x}" cy="${y}" r="${t==='j'?.42:.2}" fill="#fff"/>`}
+  for(const n of e.cortes)h+=corte(n);
+  for(const b of bl)if(b.t!=='sin'){const[x,y]=centro(b).p;h+=etiqueta(x,y,b.s.num,b.c,tinta(b))}
+ }else if(vista==='corriente'){for(const n of e.cortes)h+=corte(n,!deProg(n));
+  for(const t of e.tomas){const[x,y,a,b]=sitio(t),q=bl[bl.de[t.i]],P=t.p==='P';h+=`<line x1="${x}" y1="${y}" x2="${a}" y2="${b}" stroke="var(--${P?'mas':'menos'})" stroke-width=".5"/>`;
+   h+=P?etiqueta(x,y,q.t==='prog'?'Pr+':q.ent==null?'+':entrada(q),'var(--mas)','light-dark(#fff,#1a0503)',q.ent==null&&q.t!=='prog'?2.4:3.8):`<circle cx="${x}" cy="${y}" r="1.05" fill="var(--menos)" stroke="var(--tabla)" stroke-width=".3"/><rect x="${x-.55}" y="${y-.14}" width="1.1" height=".28" fill="var(--tabla)"/>`}
+ }else if(vista==='detectores'){for(const n of e.cortes)h+=corte(n);for(const b of bl)if(b.ent!=null){const[x,y]=centro(b).p,q=real(b.ent);h+=etiqueta(x,y,entrada(b),colorReal(q),q?.ocupada?'#fff':'var(--bg)')}
+ }else if(vista==='programas')h+=trenesPrograma();
+ else if(moviendo())h+=dibujaMover();
+ else{for(const d of C.desvios){const x=e.desvios[d.id],otra=x.normal==='r'?'d':'r',f=sel&&sel!==d.id?.4:1;h+=`<g opacity="${f}"><path d="${linea(d[otra])}" fill="none" stroke="var(--muted)" stroke-width="1.3"/><path d="${linea(d[x.normal])}" fill="none" stroke="var(--green)" stroke-width="1.7" stroke-linecap="round"/></g>`}
+  for(const d of C.desvios){const x=e.desvios[d.id],[a,b]=puntoDesvio(d);h+=etiqueta(a,b,x.dir||'?',sel===d.id?'var(--text)':x.motor?'#0a5cff':'var(--desv)',sel===d.id?'var(--bg)':x.motor?'#fff':'var(--bg)')}}
+ svg.innerHTML=h}
+const puntoDesvio=d=>d.d[Math.round((d.d.length-1)*(d.ref==='9157'?1:.8))]; // en el triple, al final: si no, se pisan
+
+/* ---------- programas: de momento, solo simulados ---------- */
+const TRENES=[[10,'321-022 Taxi'],[11,'2150 ALSA'],[12,'193 736 SETG'],[13,'340-020 Renfe'],[20,'140 037 DB']].map(([dir,nombre])=>({dir,nombre}));let trenes=TRENES;
+const CT=['#0a5cff','#d62b20','#008a4e','#8a3ffc','#c2570c','#c2188b'],KMH=5.76,nombreTren=d=>trenes.find(t=>t.dir===d)?.nombre||'Tren '+d;
+let prog=0,sim=null,anda=false,rapidez=1,antes=0,ramas=null;
+function hazRamas(){ramas={};const c=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])<.05;for(const d of C.desvios)for(const q of'rd'){const p=d[q],i=V.findIndex((v,i)=>v[3]&&!ramas[i]&&c(v[4][0],p[0])&&c(v[4][v[4].length-1],p[p.length-1]));if(i>=0)ramas[i]=[d.id,q]}}
+// Puente de la 9152: 18,3 cm; con los accesos, 25,2 (medidas de tienda).
+const PUENTE=18.3,bocas=()=>Object.keys(C.nodos).filter(n=>C.nodos[n][3]==='f');
+// Desvíos que se mueven a la vez: los de una misma dirección (dos motores con un cable) y los dos motores del triple.
+const triple=()=>{const t=C.desvios.filter(d=>d.ref==='9157');return t.length===2?t:null};
+function hazJuntos(){const j={},pon=(a,p,b,q)=>((j[a]??={})[p]??=[]).push([b,q]),t=triple();if(t){pon(t[0].id,'d',t[1].id,'r');pon(t[1].id,'d',t[0].id,'r')}
+ for(const a of C.desvios)for(const b of C.desvios){if(a===b||!e.desvios[a.id].dir||e.desvios[a.id].dir!==e.desvios[b.id].dir||t?.includes(a)&&t.includes(b))continue;pon(a.id,'r',b.id,'r');pon(a.id,'d',b.id,'d')}return j}
+// Cómo se ponen los dos motores del triple para cada vía.
+function textoTriple(){const t=triple();if(!t)return'';const[a,b]=t.map(d=>e.desvios[d.id].dir||'?');return a===b&&a!=='?'?'Los dos motores del triple necesitan direcciones distintas.':`Triple: vía 1, el ${a} desviado y el ${b} recto. Vía 2, los dos rectos. Vía 3, el ${a} recto y el ${b} desviado. Los dos desviados, nunca.`}
+const hazRed=()=>Programas.red({juntos:hazJuntos(),placa:C.placa?{centro:C.placa,puente:PUENTE,nodos:bocas()}:null,vias:V,de:bl.de,ramas,bloques:bl.map(b=>({num:b.s.num,desv:b.t==='desv',detector:b.ent!=null}))});
+function prepara(){anda=false;const p=e.programas[prog];sim=p&&p.trenes.length?Programas.simulador(hazRed(),{trenes:p.trenes.map(t=>({...t,nombre:nombreTren(t.dir),pasos:t.pasos.map(x=>x.a==='ir'?{...x,v:x.v/KMH}:{...x}),sentido:t.sentido}))},{aceleracion:8,margen:3,semilla:Date.now()%4294967296}):null}
+// Un programa no puede mover un desvío marcado sin motor: solo pasa por él en su posición normal.
+function sinMotor(){const m=new Set;for(const u of sim&&!sim.errores.length?sim.usados():[]){const d=e.desvios[u.id];if(d&&!d.motor&&u.posicion!==d.normal)m.add(`«${d.n||u.id}»`)}const l=[...m];return l.length?[`Este programa cambia ${l.length>1?l.length+' desvíos marcados':'un desvío marcado'} sin motor: ${l.join(', ')}. En la maqueta habría que ponerles motor o moverlos a mano.`.replace('ponerles motor o moverlos',l.length>1?'ponerles motor o moverlos':'ponerle motor o moverlo')]:[]}
+const pie=()=>{$('simula').textContent=anda?'Pausa':'Simular';$('simula').disabled=!sim||!!sim.errores.length;$('reinicia').disabled=!sim;for(const b of document.querySelectorAll('[data-rapidez]'))b.setAttribute('aria-pressed',+b.dataset.rapidez===rapidez);
+ $('reloj').textContent=sim&&!sim.errores.length?`${Math.floor(sim.t/60)}:${String(Math.floor(sim.t%60)).padStart(2,'0')}`+(sim.bloqueo?' · Bloqueados: cada tren espera la vía de otro':sim.fin?' · Terminado':''):''};
+function viasPrograma(g){const o=sim?sim.ocupados():{};return bl.map((b,k)=>{const d=g.filter(i=>bl.de[i]===k).map(i=>linea(V[i][4])).join(''),t=o[b.s.num];return d?`<path d="${d}" fill="none" stroke="${t==null?'var(--muted)':CT[t%6]}" stroke-width="1.1" opacity="${t==null?.45:.5}"/>`:''}).join('')}
+function placaPrograma(){const[x,y]=C.placa,a=sim?.placa?sim.placa.angulo:0,t=sim?.ocupados().placa,c=t==null?'var(--muted)':CT[t%6],R=PUENTE/2;
+ let h=`<circle cx="${x}" cy="${y}" r="${R+.5}" fill="var(--surface)" stroke="var(--desv)" stroke-width=".4"/>`;
+ for(const n of bocas()){const[p,q]=C.nodos[n],k=R/Math.hypot(p-x,q-y);h+=`<path d="M${p} ${q}L${x+(p-x)*k} ${y+(q-y)*k}" stroke="var(--muted)" stroke-width="1.1" opacity=".45"/>`}
+ return h+`<g transform="translate(${x} ${y}) rotate(${a*180/Math.PI})"><rect x="${-R}" y="-1.7" width="${2*R}" height="3.4" rx=".5" fill="var(--bg)" stroke="var(--desv)" stroke-width=".35"/><path d="M${-R} 0H${R}" stroke="${c}" stroke-width="1.1" opacity="${t==null?.6:.5}"/></g>`}
+function trenesPrograma(){let h='';for(const n of e.cortes)h+=corte(n);
+ for(const d of C.desvios){const q=sim?.desvios?.[d.id]||e.desvios[d.id].normal;h+=`<path d="${linea(d[q])}" fill="none" stroke="var(--green)" stroke-width=".55" stroke-linecap="round"/>`}
+ for(const b of bl)if(!b.t||b.t==='prog'){const[x,y]=centro(b).p;h+=etiqueta(x,y,b.s.num,'var(--surface)','var(--text)',3.2)}
+ if(sim&&!sim.errores.length)for(const s of sim.senales()){const x=s.x-2.1*Math.sin(s.angulo)-1.2*Math.cos(s.angulo),y=s.y+2.1*Math.cos(s.angulo)-1.2*Math.sin(s.angulo);h+=`<circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="1" fill="${s.verde?'#1fc46b':'#e8352a'}" stroke="#111" stroke-width=".35"><title>Señal del cantón ${s.num}: ${s.verde?'vía libre':'parada'}</title></circle>`}
+ if(sim)sim.trenes.forEach((t,k)=>{if(!t.cuerpo?.length)return;const u=t.cuerpo.map(p=>[p[0].toFixed(2),p[1].toFixed(2)]);h+=`<path d="${linea(u)}" fill="none" stroke="var(--tabla)" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round"/><path d="${linea(u)}" fill="none" stroke="${CT[k%6]}" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${t.x}" cy="${t.y}" r="1.35" fill="#fff" stroke="${CT[k%6]}" stroke-width=".6"/>`});return h}
+function cuadro(ahora){if(!anda||vista!=='programas'||!sim)return;const dt=Math.min(.1,(ahora-antes)/1000);antes=ahora;sim.paso(dt*rapidez);dibuja();textosTren();pie();if(sim.fin||sim.bloqueo){anda=false;pie();return}requestAnimationFrame(cuadro)}
+const HACE={marcha:'En marcha',espera:'Espera vía',parado:'Parado',fin:'Ha terminado'};
+function textosTren(){sim?.trenes.forEach((t,k)=>{const x=document.getElementById('hace'+k);if(x)x.textContent=`${(t.estado==='espera'||t.estado==='parado')&&t.motivo?t.motivo.replace(/\.$/,''):HACE[t.estado]||t.estado}${t.v>.05?` a ${Math.round(t.v*KMH)} km/h`:''} · ${t.num==='placa'?'placa giratoria':'cantón '+t.num}`})}
+$('simula').onclick=()=>{if(!sim)return;if(sim.fin||sim.bloqueo)prepara();anda=!anda;antes=performance.now();pie();if(anda)requestAnimationFrame(cuadro)};
+$('reinicia').onclick=()=>{prepara();dibuja();textosTren();pie()};
+for(const b of document.querySelectorAll('[data-rapidez]'))b.onclick=()=>{rapidez=+b.dataset.rapidez;pie()};
+function campo(texto,x){const l=document.createElement('label');l.append(texto,x);return l}
+function elegir(op,v,f){const x=document.createElement('select');x.append(...op.map(([a,t])=>new Option(t,a,false,a===v)));if(!op.some(o=>o[0]===v))x.prepend(new Option('Elige…','',true,true));x.onchange=()=>cambio(()=>f(typeof v==='string'?x.value:Number(x.value)));return x}
+function numero(v,a,b,f,nota){const x=document.createElement('input');x.type='number';x.inputMode='numeric';x.min=a;x.max=b;x.value=v;x.setAttribute('aria-label',nota);x.onchange=()=>{const n=Math.round(Number(x.value));if(!(n>=a&&n<=b)){x.value=v;return di(`${nota}: entre ${a} y ${b}.`)}cambio(()=>f(n))};return x}
+const para=()=>bl.filter(b=>!b.desv||b.t!=='desv').filter(b=>b.t!=='sin').map(b=>[b.s.num,`${b.s.num}. ${b.s.n} (${Math.round(b.L)} cm)`]);
+function ejemplo(){const n=x=>bl.some(b=>b.s.num===x&&b.t!=='desv');return[1,2,8,14].every(n)?{n:'Dos trenes, dos niveles',trenes:[{dir:12,largo:36,inicio:2,sentido:1,repite:true,pasos:[{a:'ir',c:14,v:90},{a:'espera',s:10},{a:'ir',c:8,v:80},{a:'ir',c:2,v:60},{a:'espera',s:10}]},{dir:10,largo:45,inicio:1,sentido:1,repite:true,pasos:[{a:'ir',c:1,v:100},{a:'espera',s:8},{a:'funcion',f:2}]}]}:null}
+// Una locomotora sola: a una vía de la placa, vuelve, y da la vuelta entera en el puente.
+function ejemploPlaca(){if(!C.placa||typeof Programas==='undefined')return null;const red=hazRed(),ff=new Set(bocas()),vp=bl.filter(b=>!b.t&&b.L>=12&&b.v.some(i=>ff.has(V[i][0])||ff.has(V[i][1])));let m=null;
+ for(const b of bl)if(!b.t&&!vp.includes(b)&&b.L>=15)for(const q of[1,-1])for(const w of vp){const x=red.sentidos(b.s.num)[q],y=x&&red.ruta(x,w.s.num,15);if(y&&y.bloques.includes('placa')&&(!m||y.largo<m.l))m={l:y.largo,b:b.s.num,q,w:w.s.num}}
+ if(!m)return null;const d={a:'espera',s:4},v={a:'invierte'};return{n:'Placa giratoria',trenes:[{dir:12,largo:12,inicio:m.b,sentido:m.q,repite:true,pasos:[{a:'ir',c:m.w,v:40},{...d},{...v},{a:'ir',c:m.b,v:40},{...d},{...v},{a:'ir',c:m.b,v:40,placa:true},{...d},{...v}]}]}}
+// Las vías hermanas de un cantón: «Estación de arriba, vía 1, 2 y 3». Si no tiene, él solo.
+function grupoVias(n){const pre=b=>b.s.n.split(',')[0].trim(),l=bl.filter(b=>!b.t),yo=l.find(b=>b.s.num===n),g=yo?l.filter(b=>pre(b)===pre(yo)).map(b=>b.s.num):[];if(g.length>1)return g.slice(0,12);
+ const e=l.filter(b=>/estaci|and[eé]n/i.test(b.s.n)&&b.s.num!==n),m={};for(const b of e)(m[pre(b)]??=[]).push(b.s.num);return Object.values(m).sort((a,b)=>b.length-a.length)[0]?.slice(0,12)||[n]}
+function pintaProgramas(){const z=$('programas'),fila=(...x)=>{const d=document.createElement('div');d.className='fila';d.append(...x);return d},ps=e.programas;prog=Math.max(0,Math.min(prog,ps.length-1));const p=ps[prog],hijos=[],op=para();
+ const nuevo=boton('Programa nuevo',()=>{cambio(()=>{ps.push({n:'Programa '+(ps.length+1),trenes:[]});prog=ps.length-1});di('Programa creado. Añade un tren.')});
+ const deLaPlaca=C.placa&&ps.length<20&&!ps.some(q=>q.n==='Placa giratoria')?[boton('Ejemplo de la placa',()=>{const x=ejemploPlaca();if(!x)return di('En este circuito no encuentro un recorrido por la placa.');cambio(()=>{ps.push(x);prog=ps.length-1});di('Una locomotora sola: en el puente (18,3 cm) no cabe un tren. Pulsa «Simular».')})]:[];
+ if(!p){hijos.push(fila(nuevo,...deLaPlaca,...(ejemplo()?[boton('Poner un ejemplo',()=>{cambio(()=>{ps.push(ejemplo());prog=ps.length-1});di('Pulsa «Simular» para verlo.')})]:[])))}
+ else{const s=document.createElement('select');s.setAttribute('aria-label','Programa');s.append(...ps.map((q,k)=>new Option(q.n,k,false,k===prog)));s.onchange=()=>{prog=+s.value;pinta()};
+  const n=document.createElement('input');n.type='text';n.maxLength=40;n.value=p.n;n.setAttribute('aria-label','Nombre del programa');n.style.maxWidth='280px';n.onchange=()=>{const v=n.value.trim();if(v)cambio(()=>p.n=v);else n.value=p.n};
+  hijos.push(fila(...(ps.length>1?[s]:[]),n,nuevo,boton('Eliminar programa',()=>{cambio(()=>ps.splice(prog,1));di('Programa eliminado. Con «Deshacer» vuelve.')}),...deLaPlaca));
+  p.trenes.forEach((t,k)=>{const c=document.createElement('section'),h=document.createElement('h2'),i=document.createElement('i'),d=document.createElement('div'),es=document.createElement('p');c.className='card';i.style.background=CT[k%6];h.append(i,nombreTren(t.dir));es.className='muted';es.id='hace'+k;es.style.margin='2px 0';d.className='datos';
+   const rep=boton('Se repite',()=>cambio(()=>t.repite=!t.repite));rep.setAttribute('aria-pressed',t.repite);
+   d.append(campo('Tren',elegir(trenes.map(x=>[x.dir,`${x.dir} · ${x.nombre}`]),t.dir,v=>t.dir=v)),campo('Sale del cantón',elegir(op,t.inicio,v=>t.inicio=v)),campo('Largo (cm)',numero(t.largo,5,300,v=>t.largo=v,'Largo')),boton('Cambiar sentido',()=>cambio(()=>t.sentido=-t.sentido)),rep,boton('Quitar tren',()=>cambio(()=>p.trenes.splice(k,1))));
+   c.append(h,es,d);t.pasos.forEach((x,j)=>{const f=document.createElement('div'),m=document.createElement('div'),b=document.createElement('span');f.className='paso';b.className='junto';
+    const tipo=elegir([['ir','Ir al cantón'],['azar','Ir a una vía libre'],...(C.placa?[['placa','Ir por la placa giratoria']]:[]),['invierte','Cambiar de sentido'],['espera','Esperar'],['funcion','Función']],x.cs?'azar':x.placa?'placa':x.a,a=>t.pasos[j]=a==='azar'?{a:'ir',c:x.c||t.inicio,cs:grupoVias(x.c||t.inicio),v:x.v||80}:a==='ir'||a==='placa'?{a:'ir',c:x.c||t.inicio,v:x.v||(a==='placa'?40:80),...(a==='placa'?{placa:true}:{})}:a==='invierte'?{a}:a==='espera'?{a,s:10}:{a,f:2});tipo.setAttribute('aria-label',`Paso ${j+1}`);
+    if(x.cs){for(const n of x.cs){const b=boton(n+' ✕',()=>cambio(()=>x.cs=x.cs.filter(q=>q!==n)));b.setAttribute('aria-label',`Quitar el cantón ${n}`);b.title=op.find(o=>o[0]===n)?.[1]||'';m.append(b)}
+     const mas=document.createElement('select');mas.setAttribute('aria-label','Añadir una vía');mas.append(new Option('Añadir vía…',''),...op.filter(o=>!x.cs.includes(o[0])).map(([a,t])=>new Option(t,a)));mas.onchange=()=>{const n=+mas.value;if(n)cambio(()=>x.cs.push(n))};m.append(mas,numero(x.v,5,300,v=>x.v=v,'Velocidad'),'km/h')}
+    else if(x.a==='ir')m.append(elegir(op,x.c,v=>x.c=v),numero(x.v,5,300,v=>x.v=v,'Velocidad'),'km/h');else if(x.a==='invierte')m.append('La cola pasa a ser la cabeza');else if(x.a==='espera')m.append(numero(x.s,1,3600,v=>x.s=v,'Segundos'),'segundos');else m.append('F',numero(x.f,0,31,v=>x.f=v,'Función'));
+    const sube=boton('↑',()=>cambio(()=>t.pasos.splice(j-1,0,t.pasos.splice(j,1)[0]))),quita=boton('✕',()=>cambio(()=>t.pasos.splice(j,1)));sube.disabled=!j;sube.setAttribute('aria-label','Subir paso');quita.setAttribute('aria-label','Quitar paso');b.append(sube,quita);f.append(tipo,m,b);c.append(f)});
+   c.append(fila(boton('+ Ir a',()=>cambio(()=>t.pasos.push({a:'ir',c:t.inicio,v:80}))),boton('+ Esperar',()=>cambio(()=>t.pasos.push({a:'espera',s:10}))),boton('+ Cambiar de sentido',()=>cambio(()=>t.pasos.push({a:'invierte'}))),boton('+ Función',()=>cambio(()=>t.pasos.push({a:'funcion',f:2})))));hijos.push(c)});
+  if(p.trenes.length<6)hijos.push(fila(boton('Añadir tren',()=>cambio(()=>{const us=p.trenes.map(t=>t.dir),oc=p.trenes.map(t=>t.inicio);p.trenes.push({dir:(trenes.find(t=>!us.includes(t.dir))||trenes[0]).dir,largo:40,inicio:(op.find(o=>!oc.includes(o[0]))||op[0])[0],sentido:1,repite:true,pasos:[]})}))))}
+ z.replaceChildren(...hijos);prepara();avisos([...(sim?.errores||[]),...sinMotor()]);dibuja();textosTren();pie()}
+function boton(t,f){const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=f;return b}
+function renglon({n,c,tc,t,sub,falta,der,puls,toca}){const li=document.createElement('li'),b=boton('',toca),i=document.createElement('i'),a=document.createElement('span'),d=document.createElement('span');b.setAttribute('aria-pressed',!!puls);i.textContent=n;i.style.background=c;i.style.color=tc;a.append(t);
+ if(sub){const p=document.createElement('small');p.textContent=sub;if(falta)p.className='falta';a.append(p)}d.textContent=der||'';b.append(i,a,d);li.append(b);return li}
+const cuentas=(...x)=>$('cuenta').replaceChildren(...x.filter(Boolean).map(([n,t])=>{const s=document.createElement('span'),b=document.createElement('b');b.textContent=n;s.append(b,t);return s}));
+const avisos=x=>$('avisos').replaceChildren(...x.map(t=>{const p=document.createElement('p');p.className='aviso';p.textContent=t;return p}));
+const plural=(n,a,b)=>[n,n===1?a:b];
+
+function pinta(){calcula();if(vista==='desvios'?!C.desvios.some(d=>d.id===sel):!elegido())sel=null;$('programas').hidden=$('mandosim').hidden=vista!=='programas';$('detectores').hidden=vista!=='detectores';$('mueve').hidden=!moviendo();$('lista').hidden=$('cuenta').hidden=$('acciones').hidden=vista==='programas'||moviendo();if(vista!=='programas'){anda=false;dibuja()}const puente=C.placa?1:0,ent=bl.con+puente,det=Math.ceil(ent/8),sobran=det*8-ent;
+ for(const b of document.querySelectorAll('[data-vista]'))b.setAttribute('aria-selected',b.dataset.vista===vista);
+ for(const v of['cantones','corriente','desvios']){$('h'+v).hidden=vista!==v;for(const b of $('h'+v).children)b.setAttribute('aria-pressed',b.dataset.hace===hace[v])}
+ const b=vista==='cantones'?elegido():null;$('fcanton').hidden=!b;
+ if(b){$('fnum').textContent=b.s.num;$('nom').value=b.s.n;$('borra').hidden=b.t==='prog'&&b.desv;$('borra').textContent=b.desv?b.ent==null?'Poner detector':'Quitar detector':b.t==='sin'?'Recuperar cantón':'Eliminar cantón';$('prog').setAttribute('aria-pressed',b.t==='prog');
+  $('unir').replaceChildren(...vecinos(b).map(([x,cs])=>boton(`Unir con el ${x.s.num}: ${x.s.n}`,()=>une(b,x,cs))))}
+ const d=vista==='desvios'&&!moviendo()&&C.desvios.find(d=>d.id===sel);$('fdesvio').hidden=!d;
+ if(d){const x=e.desvios[d.id];$('dnom').value=x.n;$('ddir').value=x.dir||'';$('recto').setAttribute('aria-pressed',x.normal==='r');$('desviado').setAttribute('aria-pressed',x.normal==='d');$('motor').setAttribute('aria-pressed',x.motor);$('alreves').setAttribute('aria-pressed',!!x.inv);const gem=C.desvios.filter(q=>q!==d&&x.dir&&e.desvios[q.id].dir===x.dir);$('dref').textContent=`Pieza ${d.ref} de Fleischmann en el plano.`+(d.ref==='9157'?' '+textoTriple():gem.length?` Se mueve a la vez que ${gem.map(q=>'«'+e.desvios[q.id].n+'»').join(' y ')}: los dos rectos o los dos desviados.`:'')}
+ if(vista==='programas')pintaProgramas();
+ else if(moviendo()){movTexto='';listasRuta();pintaMover()}
+ else if(vista==='detectores'){$('acciones').replaceChildren();detTexto='';notaId();pintaDetectores()}
+ else if(vista==='cantones'){avisos([]);const pro=bl.filter(b=>b.t==='prog').length,sin=bl.filter(b=>b.t==='sin').length;
+  cuentas([bl.con,'cantones con detector'],puente&&[1,'entrada para el puente de la placa'],pro&&[pro,'de programación'],[bl.filter(b=>b.t==='desv').length,'zonas de desvíos, sin detector'],sin&&plural(sin,'eliminado','eliminados'),[det,`detectores 10808${sobran?`, con ${sobran} ${sobran===1?'entrada libre':'entradas libres'}`:''}`],[e.cortes.length,`cortes, ${e.cortes.filter(n=>N[n][3]==='s').length} serrando`]);
+  $('acciones').replaceChildren(boton('Renumerar',()=>{cambio(()=>{const m={};[...bl.filter(b=>b.t!=='sin'),...bl.filter(b=>b.t==='sin')].forEach((b,k)=>{m[b.s.num]=k+1;b.s.num=k+1});for(const p of e.programas)for(const t of p.trenes){t.inicio=m[t.inicio]||t.inicio;for(const x of t.pasos)if(x.a==='ir'){x.c=m[x.c]||x.c;if(x.cs)x.cs=x.cs.map(n=>m[n]||n)}}});di('Numerados de nuevo, con los eliminados al final.')}));
+  $('lista').replaceChildren(...[...bl].sort((a,b)=>(a.t==='sin')-(b.t==='sin')).map(b=>renglon({n:b.s.num,c:b.c,tc:tinta(b),t:b.s.n,sub:b.t==='sin'?'Eliminado: con corriente, sin detector':b.t==='prog'?'Salida «Prog. Track» de la Z21, sin detector':b.t==='desv'?'Desvíos: corriente directa, sin detector':`Detector ${(b.ent>>3)+1}, entrada ${b.ent%8+1}`+(b.desv?'. Con desvíos dentro':''),der:b.t==='desv'?'':Math.round(b.L)+' cm',puls:sel===b.s.num,toca:()=>elige(sel===b.s.num?null:b.s.num,1)})))
+ }else if(vista==='corriente'){const r=revisa(),nums=x=>x.map(b=>b.s.num).join(', ');
+  avisos([...(r.sinP.length?[`Sin toma de +: ${r.sinP.length>1?'cantones':'cantón'} ${nums(r.sinP)}.`]:[]),...(r.sinN.length?[`Sin toma de −: ${r.sinN.length>1?'cantones':'cantón'} ${nums(r.sinN)}.`]:[])]);
+  cuentas([e.tomas.filter(t=>t.p==='P').length,'tomas de + (borne P)'],[e.tomas.filter(t=>t.p==='N').length,'tomas de − (borne N)'],[det,'detectores 10808']);
+  $('acciones').replaceChildren(boton('Proponer tomas',()=>{cambio(()=>e.tomas=tomasPropuestas());di('Una toma de + y otra de − en el centro de cada cantón.')}),boton('Quitar todas',()=>{cambio(()=>e.tomas=[]);di('Sin tomas. Tócalas en el plano o pulsa «Proponer tomas».')}));
+  $('lista').replaceChildren(...bl.map(b=>{const m=e.tomas.filter(t=>bl[bl.de[t.i]]===b),p=m.filter(t=>t.p==='P').length,n=m.length-p;return renglon({n:b.t==='prog'?'Pr':b.ent==null?'+':entrada(b),c:'var(--mas)',tc:'light-dark(#fff,#1a0503)',t:`${b.s.num}. ${b.s.n}`,falta:!p||r.sinN.includes(b),
+    sub:(b.t==='prog'?'+ a P y − a N de «Prog. Track»':b.ent==null?'+ directo a P de «Main Track», − a N':`+ al borne ${b.ent%8+1} del detector ${(b.ent>>3)+1}, − a N`),der:`+${p}  −${n}`,toca:()=>{vista='cantones';elige(b.s.num,1);recuerda()}})}),
+   ...(puente?[renglon({n:`${(bl.con>>3)+1}.${bl.con%8+1}`,c:'var(--mas)',tc:'light-dark(#fff,#1a0503)',t:'Puente de la placa giratoria',sub:`Entrada ${bl.con%8+1} del detector ${(bl.con>>3)+1}. Falta comprobar su conexión`,toca:()=>di('El puente gira: su conexión se mira con el manual de la 9152.')})]:[]))
+ }else{const xs=C.desvios.map(d=>e.desvios[d.id]),rep={};xs.forEach(x=>{if(x.dir)(rep[x.dir]??=[]).push(x.n)});
+  avisos(Object.entries(rep).filter(([,v])=>v.length>1).map(([k,v])=>`La dirección ${k} mueve a la vez ${v.join(' y ')}: todos rectos o todos desviados.`));
+  cuentas([xs.length,'desvíos'],[xs.filter(x=>x.motor).length,'con motor'],[xs.filter(x=>x.dir).length,'con dirección'],[Math.ceil(xs.length/8),'decodificadores 10836 para todos']);
+  $('acciones').replaceChildren(boton('Proponer direcciones',()=>{cambio(()=>C.desvios.forEach((d,k)=>e.desvios[d.id].dir=k+1));di(`Direcciones del 1 al ${C.desvios.length}.`)}));
+  $('lista').replaceChildren(...C.desvios.map(d=>{const x=e.desvios[d.id];return renglon({n:x.dir||'?',c:x.motor?'#0a5cff':'var(--desv)',tc:x.motor?'#fff':'var(--bg)',t:x.n,falta:!x.dir,sub:(x.dir?'':'Sin dirección. ')+(x.motor?'Con motor':'A mano')+`. Normal: ${x.normal==='r'?'recto':'desviado'}`,der:d.ref,puls:sel===d.id,toca:()=>elige(sel===d.id?null:d.id,1)})}))}
+ marca()}
+const di=t=>$('dice').textContent=t;
+function elige(s,ver){sel=s;pinta();if(vista==='desvios'){if(moviendo())return ayuda();const d=C.desvios.find(d=>d.id===sel);di(d?e.desvios[d.id].n+'. En verde, su posición normal.':AYUDA.desvios)}
+ else if(vista==='detectores'){const b=elegido();di(b?`Cantón ${b.s.num}, ${b.s.n}: ${b.ent==null?'sin detector':`detector ${(b.ent>>3)+1}, entrada ${b.ent%8+1}. ${dicen(real(b.ent))}`}.`:AYUDA.detectores)}
+ else{const b=elegido();di(b?b.t==='desv'?`Cantón ${b.s.num}: zona de desvíos, sin detector.`:`Cantón ${b.s.num}: ${Math.round(b.L)} cm.`:AYUDA.elegir)}
+ if(ver&&sel&&vista!=='detectores')$(vista==='desvios'?'fdesvio':'fcanton').scrollIntoView({block:'center'})}
+const AYUDA={detectores:'Rojo, ocupado; verde, libre; gris, sin datos. Para saber cuál es cada detector, pon una locomotora en una vía y mira qué entrada se enciende.',elegir:'Toca un cantón para unirlo, eliminarlo o cambiarle el nombre.',cortar:'Toca la vía para cortar, o un corte para quitarlo. Puntos grandes: juntas. Pequeños: habría que serrar.',P:'Rojo, +: se corta y va al detector (detector.entrada). «+» solo: directo de la Z21, sin detector. Toca la vía para poner una toma, o una toma para quitarla.',programas:'Solo es una simulación: no mueve los trenes de verdad. Las señales se ponen en verde cuando el tren tiene el camino apartado.',desvios:'Toca un desvío para ponerle dirección. En verde, su posición normal.'};
+AYUDA.mover='Toca un desvío para moverlo. En verde, cómo está puesto. La web no sabe si hay un tren encima: míralo antes.';AYUDA.definir=AYUDA.desvios;
+AYUDA.N='Negro (blanco si la pantalla está en oscuro), −: es común y no se corta. Toca la vía para poner una toma, o una toma para quitarla.';
+const ayuda=()=>di(AYUDA[['programas','detectores'].includes(vista)?vista:hace[vista]]),recuerda=()=>mem.pon('tren.tracks.vista',vista);
+
+/* ---------- acciones ---------- */
+// El elegido manda: conserva su número, su nombre y su uso.
+function une(b,x,cs){const num=b.s.num,otro=x.s.num,det=b.ent!=null||x.ent!=null;cambio(()=>{if(det&&b.t!=='prog')b.s.t='det';e.cortes=e.cortes.filter(n=>!cs.has(n));e.semillas=e.semillas.filter(s=>s.num!==otro)});const q=elegido();di(`Unidos: el ${otro} pasa al ${num}${q.t==='desv'?'':`, que mide ${Math.round(q.L)} cm`}.`)}
+function masCerca(p,r){let c=[r];V.forEach((v,i)=>{const q=v[4];for(let j=0;j<q.length-1;j++){const dx=q[j+1][0]-q[j][0],dy=q[j+1][1]-q[j][1],t=Math.max(0,Math.min(1,((p.x-q[j][0])*dx+(p.y-q[j][1])*dy)/(dx*dx+dy*dy))),d=Math.hypot(q[j][0]+t*dx-p.x,q[j][1]+t*dy-p.y)-alto(i)*.02;if(d<c[0])c=[d,i]}});return c[1]}
+svg.addEventListener('click',ev=>{const m=svg.getScreenCTM(),p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(m.inverse()),r=16/m.a;
+ if(vista==='programas')return;
+ if(vista==='desvios'){let c=[Math.max(r,3)];for(const d of C.desvios){const l=puntoDesvio(d),x=Math.min(Math.hypot(l[0]-p.x,l[1]-p.y)-.6,...[...d.r,...d.d].map(q=>Math.hypot(q[0]-p.x,q[1]-p.y)));if(x<c[0])c=[x,d.id]}return moviendo()?c[1]&&tocaDesvio(c[1]):elige(c[1]||null)}
+ if(vista==='corriente'){let c=[Math.max(r*.8,1.5)];e.tomas.forEach((t,k)=>{const s=sitio(t),d=Math.hypot(s[0]-p.x,s[1]-p.y);if(d<c[0])c=[d,k]});
+  if(c[1]!=null){const t=e.tomas[c[1]];cambio(()=>e.tomas.splice(c[1],1));return di(`Toma de ${t.p==='P'?'+':'−'} quitada.`)}
+  const i=masCerca(p,Math.max(r,2));if(i==null)return di('Ahí no hay vía: toca encima de ella.');const q=hace.corriente;
+  if(e.tomas.some(t=>t.i===i&&t.p===q))return di('Ya hay una toma igual en ese punto.');
+  cambio(()=>e.tomas.push({i,p:q}));const b=bl[bl.de[i]];return di(`Toma de ${q==='P'?'+':'−'} en el cantón ${b.s.num}${q==='P'&&b.ent!=null?`: detector ${(b.ent>>3)+1}, entrada ${b.ent%8+1}`:''}.`)}
+ if(vista==='detectores'||hace.cantones==='elegir'){for(const b of bl)if(b.t!=='sin'){const[x,y]=centro(b).p;if(Math.abs(x-p.x)<1.9&&Math.abs(y-p.y)<1.3)return elige(b.s.num)}
+  const i=masCerca(p,Math.max(r,2.2));return elige(i==null?null:bl[bl.de[i]].s.num)}
+ let c=[Math.max(r,1.6)];for(const n in N){if(!cortable(n))continue;const d=Math.hypot(N[n][0]-p.x,N[n][1]-p.y)-(e.cortes.includes(n)?r*.35:N[n][3]==='j'?r*.15:0);if(d<c[0])c=[d,n]}
+ const n=c[1];if(!n)return di('Ahí no se puede cortar: toca encima de la vía, fuera de los desvíos.');const ya=e.cortes.indexOf(n);
+ const antes=[...new Set(junto[n].map(i=>bl[bl.de[i]]))];
+ cambio(()=>{sel=null;if(ya>=0){if(antes.some(b=>b.ent!=null))for(const b of antes)if(!b.s.t)b.s.t='det';e.cortes.splice(ya,1)}
+  else{e.cortes.push(n);calcula();const l=[...new Set(junto[n].map(i=>bl[bl.de[i]]))];if(l.length>1&&l.some(b=>!b.desv))for(const b of l)if(b.s.t==='det')delete b.s.t}});
+ const l=[...new Set(junto[n].map(i=>bl[bl.de[i]]))],tx=b=>b.s.num+(b.t==='desv'?' (desvíos)':` (${Math.round(b.L)} cm)`);
+ di(ya>=0?`Corte quitado: queda el cantón ${tx(l[0])}.`:l.length>1?`Corte ${N[n][3]==='j'?'en una junta':'serrando el carril'}: separa los cantones ${l.map(tx).join(' y ')}. Revisa sus tomas en «Corriente».`:'Corte puesto, pero las dos partes siguen unidas por otro lado.')});
+// Los textos se guardan según se escriben, sin redibujar los botones.
+function escribe(campo,pon,al=apunta){let previo=null;campo.onfocus=()=>previo=copiaDe({e,nombre});campo.oninput=()=>{if(pon(campo.value.trim())===false)return;if(previo){pila.push(previo);previo=null}al()};campo.onkeydown=ev=>{if(ev.key==='Enter')campo.blur()}}
+const enLista=t=>{const f=document.querySelector('#lista [aria-pressed=true] span');if(f)f.firstChild.data=t};
+escribe($('nom'),v=>{const b=elegido();if(!b||!v)return false;b.s.n=v;enLista(v)});$('nom').onblur=()=>{const b=elegido();if(b)$('nom').value=b.s.n};
+escribe($('dnom'),v=>{if(!e.desvios[sel]||!v)return false;e.desvios[sel].n=v;enLista(v)});$('dnom').onblur=()=>{if(e.desvios[sel])$('dnom').value=e.desvios[sel].n};
+$('ddir').onchange=()=>{const n=Number($('ddir').value)||0;if(!e.desvios[sel])return;if(n&&!(Number.isInteger(n)&&n>=1&&n<=2048)){$('ddir').value=e.desvios[sel].dir||'';return di('La dirección va del 1 al 2048.')}cambio(()=>e.desvios[sel].dir=n);di(n?`Dirección ${n}.`:'Sin dirección.')};
+escribe($('cnom'),v=>{if(!v)return false;nombre=v;opciones()});$('cnom').onblur=()=>$('cnom').value=nombre;
+$('borra').onclick=()=>{const b=elegido(),s=b.t!=='sin';if(b.desv){const pon=b.ent==null;cambio(()=>{if(pon)b.s.t='det';else delete b.s.t});return di(`Cantón ${b.s.num}: desvíos ${pon?'con':'sin'} detector.`)}
+ cambio(()=>{if(s)b.s.t='sin';else delete b.s.t});di(s?`Cantón ${b.s.num} eliminado: la vía sigue con corriente, pero sin detector.`:`Cantón ${b.s.num} recuperado.`)};
+$('prog').onclick=()=>{const b=elegido(),s=b.t!=='prog';cambio(()=>{if(s)b.s.t='prog';else delete b.s.t});di(s?`El ${b.s.num} es vía de programación.`:`El ${b.s.num} vuelve a ser un cantón normal.`)};
+$('recto').onclick=()=>cambio(()=>e.desvios[sel].normal='r');$('desviado').onclick=()=>cambio(()=>e.desvios[sel].normal='d');$('motor').onclick=()=>cambio(()=>e.desvios[sel].motor=!e.desvios[sel].motor);
+// Los que comparten dirección comparten orden: se dan la vuelta juntos.
+$('alreves').onclick=()=>{const x=e.desvios[sel],v=!x.inv;cambio(()=>{for(const q of Object.values(e.desvios))if(q===x||x.dir&&q.dir===x.dir){if(v)q.inv=true;else delete q.inv}});di(v?'Se cambian sus dos órdenes: úsalo si recto lo pone desviado.':'Con las órdenes normales.')};
+for(const b of document.querySelectorAll('.cierra'))b.onclick=()=>elige(null);
+for(const b of document.querySelectorAll('[data-vista]'))b.onclick=()=>{vista=b.dataset.vista;sel=null;recuerda();pinta();ayuda();if(vista==='detectores')empieza();empiezaMover()};
+for(const b of document.querySelectorAll('[data-hace]'))b.onclick=()=>{hace[vista]=b.dataset.hace;sel=null;pinta();ayuda();empiezaMover()};
+const amplia=z=>{const c=$('plano'),fx=(c.scrollLeft+c.clientWidth/2)/c.scrollWidth,fy=(c.scrollTop+c.clientHeight/2)/c.scrollHeight;zoom=Math.max(1,Math.min(6,z));svg.style.width=zoom*100+'%';c.scrollLeft=fx*c.scrollWidth-c.clientWidth/2;c.scrollTop=fy*c.scrollHeight-c.clientHeight/2;$('menos').disabled=zoom<=1;$('mas').disabled=zoom>=6};
+$('mas').onclick=()=>amplia(zoom*1.5);$('menos').onclick=()=>amplia(zoom/1.5);
+$('atras').onclick=()=>{const a=pila.pop();if(!a)return;e=a.e;nombre=a.nombre;$('cnom').value=nombre;opciones();pinta();apunta();di('Deshecho.')};
+$('propuesta').onclick=()=>{cambio(()=>e=inicial());di('Vuelve la propuesta. Con «Deshacer» recuperas lo tuyo.')};
+$('guardado').onclick=()=>{cambio(()=>{e=copiaDe(guardado.e);nombre=guardado.nombre});$('cnom').value=nombre;opciones();di('Vuelve lo guardado.')};
+
+/* ---------- circuitos ---------- */
+function opciones(){const v=lista.some(t=>t.id===id)?lista:[...lista,{id,nombre}];$('cual').replaceChildren(...v.map(t=>new Option(t.id===id?nombre:t.nombre,t.id,false,t.id===id)))}
+async function lee(){const r=await api('/api/tracks'),t=(r?.tracks||[]).filter(t=>CIRCUITOS[t.base]);for(const b in CIRCUITOS)if(!t.some(x=>x.id===b))t.unshift({id:b,nombre:CIRCUITOS[b].nombre,base:b,nueva:1});lista=t.sort((a,b)=>(b.id in CIRCUITOS)-(a.id in CIRCUITOS)||a.nombre.localeCompare(b.nombre,'es'))}
+async function abre(n){const t=lista.find(t=>t.id===n)||lista[0],r=t.nueva?null:await api('/api/tracks?id='+t.id);id=t.id;base(t.base);hazRamas();prog=0;pila=[];sel=null;nombre=r?.nombre||t.nombre;const l=r&&limpia(r);guardado=l?{e:copiaDe(l),nombre}:null;e=l||inicial();
+ const vieja=id==='track4'&&!guardado&&mem.lee(VIEJA),b=mem.lee(BORRADOR+id)||(vieja&&{nombre,e:vieja}),x=b&&limpia(b.e);if(x){e=x;nombre=String(b.nombre||nombre).slice(0,40)}
+ mem.pon('tren.tracks.ultimo',id);$('cnom').value=nombre;$('elimina').disabled=id in CIRCUITOS;$('elimina').textContent='Eliminar circuito';opciones();pinta();ayuda();if(x&&sucio())di('Aquí tienes cambios sin guardar, tal como los dejaste.')}
+const aviso=f=>async ev=>{const b=ev?.currentTarget;try{await f(b)}catch(x){di(x.message||'No se ha podido hacer.');marca()}};
+$('cual').onchange=aviso(async()=>{const n=$('cual').value;try{await abre(n)}catch(x){opciones();throw x}});
+$('guardar').onclick=aviso(async()=>{$('guardar').disabled=true;const n=nombre,x=copiaDe(e);await api('/api/tracks','PUT',{id,nombre:n,base:lista.find(t=>t.id===id)?.base||'track4',...x});guardado={e:x,nombre:n};if(PLACA||id==='track4')mem.pon(VIEJA,null);const t=lista.find(t=>t.id===id);if(t){t.nombre=n;delete t.nueva}opciones();apunta();di(PLACA?`«${n}» guardado en la placa.`:`«${n}» guardado en este navegador.`)});
+$('copia').onclick=aviso(async()=>{const b=lista.find(t=>t.id===id).base,n='t'+Date.now().toString(36),x=copiaDe(e),nn=(nombre.slice(0,32)+' copia');await api('/api/tracks','PUT',{id:n,nombre:nn,base:b,...x});await lee();await abre(n);di(`«${nn}» creado. Cámbiale el nombre abajo, en «Nombre, copia y borrado».`)});
+$('elimina').onclick=aviso(async b=>{if(b.dataset.seguro!==id){b.dataset.seguro=id;b.textContent=`Pulsa otra vez para eliminar «${nombre}»`;setTimeout(()=>{b.dataset.seguro='';b.textContent='Eliminar circuito'},5000);return}
+ const n=nombre;b.dataset.seguro='';await api('/api/tracks/borrar','POST',{id});mem.pon(BORRADOR+id,null);await lee();await abre(lista[0].id);di(`«${n}» eliminado.`)});
+$('copiar').onclick=async()=>{const con=bl.map(b=>`${b.s.num}. ${b.s.n}: ${Math.round(b.L)} cm${b.t==='sin'?' (eliminado)':b.t==='prog'?' (programación)':b.t==='desv'?' (desvíos, sin detector)':` · detector ${entrada(b)}`}`),des=C.desvios.map(d=>{const x=e.desvios[d.id];return`${x.dir||'?'} · ${x.n}`});
+ const t=`${nombre}\nCantones\n${con.join('\n')}\nDesvíos\n${des.join('\n')}\nDatos: ${JSON.stringify(e)}`;$('texto').value=t;try{await navigator.clipboard.writeText(t);di('Datos copiados.')}catch{$('texto').focus();$('texto').select();di('Copia el texto que está seleccionado abajo.')}};
+$('traer').onclick=()=>{let o=null;try{const t=$('texto').value;o=limpia(JSON.parse((t.match(/^Datos: (.*)$/m)||[,t])[1]))}catch{}if(!o)return di('Ese texto no trae los datos de un circuito.');cambio(()=>e=o);$('texto').value='';di('Circuito traído. Revísalo y pulsa «Guardar».')};
+if(PLACA){const g=document.createElement('script');g.src='/pie.js';document.body.append(g)}else document.querySelector('nav.pages').hidden=true;
+const vv=mem.lee('tren.tracks.vista');if(['cantones','corriente','desvios','programas','detectores'].includes(vv))vista=vv;
+aviso(async()=>{if(PLACA)try{const l=(await api('/api/trenes'));const v=(Array.isArray(l)?l:l.trenes).map(t=>({dir:t.direccion,nombre:t.nombre}));if(v.length)trenes=v}catch{}await lee();await abre(mem.lee('tren.tracks.ultimo'));amplia(innerWidth<600?2.2:1);if(vista==='detectores')empieza();empiezaMover()})();
+}</script>
+</body></html>

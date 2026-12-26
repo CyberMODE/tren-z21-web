@@ -1,0 +1,13 @@
+{
+ "version": "0.6.0",
+ "fecha": "2026-12-26 11:36",
+ "archivo": "tren-0.6.0.zip",
+ "novedades": [
+  "Mover los desvíos desde el plano, también el triple",
+  "Rutas: todos los desvíos de un camino con un botón",
+  "Aviso de versiones nuevas e instalación desde Ajustes",
+  "Copia de los circuitos en un archivo",
+  "Avisos de cortes, cortocircuitos y atascos de la web",
+  "Icono y créditos de A Industriosa"
+ ]
+}

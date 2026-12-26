@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><title>Tren · A Industriosa</title>
+<rect width="512" height="512" fill="#33353a"/>
+<g fill="none" stroke="#c9a05c" stroke-width="15" stroke-linejoin="round"><path d="M64 176h54l34 34h26M96 268h62M64 360h22l30-30h20"/><path d="M448 176h-54l-34 34h-26M416 268h-62M448 360h-22l-30-30h-20"/></g>
+<g fill="#c9a05c"><circle cx="58" cy="176" r="24"/><circle cx="88" cy="268" r="24"/><circle cx="58" cy="360" r="24"/><circle cx="454" cy="176" r="24"/><circle cx="424" cy="268" r="24"/><circle cx="454" cy="360" r="24"/></g>
+<g fill="#f4f1ea"><path d="M208 196h32L170 452h-62z"/><path d="M304 196h-32l70 256h62z"/><path d="M200 262h112l6 24H194zM182 326h148l9 32H173z"/></g>
+<path d="M256 56c-46 0-66 18-66 54v82c0 20 14 34 34 34h64c20 0 34-14 34-34v-82c0-36-20-54-66-54z" fill="#f4f1ea" stroke="#33353a" stroke-width="12"/>
+<path d="M210 116c0-18 12-26 46-26s46 8 46 26v28h-92z" fill="#33353a"/><g fill="#c9a05c"><circle cx="222" cy="186" r="13"/><circle cx="290" cy="186" r="13"/></g>
+</svg>

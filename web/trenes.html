@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Tren · Listado</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#f3f6f4;--surface:#fff;--soft:#f5f8f6;--text:#192b22;--muted:#586960;--line:#dce5df;--green:#126b46;--tint:#e6f4eb;--warning:#805000;--warning-bg:#fff5da}
+@media(prefers-color-scheme:dark){:root{--bg:#101713;--surface:#19231e;--soft:#202e26;--text:#edf5ef;--muted:#afc2b5;--line:#35483d;--green:#83dfac;--tint:#203e2e;--warning:#f5cf83;--warning-bg:#3e321d}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,sans-serif;-webkit-text-size-adjust:100%}
+header{background:var(--surface);border-bottom:1px solid var(--line)}.wrap{width:min(1440px,100%);margin:auto;padding-inline:clamp(10px,2vw,24px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:5px}h1{font-size:1.1rem;line-height:1.1;margin:0}main{padding-block:10px}
+nav.pages{display:flex;gap:2px}
+nav.pages a{min-height:44px;display:inline-flex;align-items:center;padding:0 9px;border-radius:9px;color:var(--green);font-size:.92rem;font-weight:600;text-decoration:none}
+nav.pages a:hover{text-decoration:underline}
+nav.pages a[aria-current]{color:var(--text)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}h2{margin:0;font-size:1.1rem;line-height:1.3}.card>p,.datos>p{margin:4px 0}
+.muted{color:var(--muted);font-size:.87rem}.dir{float:right;background:var(--tint);color:var(--green);border-radius:8px;padding:3px 9px;font-size:.87rem;font-weight:700;margin-left:10px}
+.aviso{background:var(--warning-bg);color:var(--warning);border-radius:10px;padding:8px 12px}.tabla{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:.8rem}tr:last-child td{border-bottom:0}.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.distinto td{background:var(--warning-bg)}details{border-top:1px solid var(--line)}summary{min-height:44px;display:flex;align-items:center;color:var(--green);font-weight:600;cursor:pointer}:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.foto{margin:8px 0;padding:4px;border-radius:10px;background:#fff;text-align:center}.foto img{display:block;margin:auto;width:auto;height:auto;max-width:min(100%,560px)}.foto figcaption{color:#586960;font-size:.72rem;line-height:1.2}
+.datos td:first-child{color:var(--muted);white-space:nowrap}
+@media(max-width:599px){nav.pages a{padding-inline:7px}nav.pages a[aria-current]{display:none}.foto img{max-width:min(100%,240px)}}
+@media(min-width:700px){.ficha{display:grid;grid-template-columns:minmax(260px,2fr) 3fr;gap:14px;align-items:start}.listas{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;align-items:start}}
+.boton{font:inherit;font-weight:600;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--text);cursor:pointer}.boton.principal{background:var(--green);border-color:var(--green);color:var(--surface)}
+.botones{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#prueba ol{margin:8px 0;padding-left:1.4em}#prueba li{margin:3px 0}.cuenta{font-size:1.15rem;font-weight:700;font-variant-numeric:tabular-nums}[hidden]{display:none!important}
+</style></head><body>
+<header><div class="wrap top"><h1>Listado de trenes</h1><nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes" aria-current="page">Listado</a><a href="/tracks">Tracks</a><a href="/demo">Demo</a><a href="/">Ajustes</a></nav></div></header><main class="wrap" id="lista" aria-live="polite"><p>Cargando…</p></main>
+<script src="/volumen.js"></script>
+<script>
+"use strict";
+const crea=(t,texto,clase)=>{const e=document.createElement(t);if(texto!=null)e.textContent=texto;if(clase)e.className=clase;return e};
+const fecha=f=>f?f.split("-").reverse().join("-"):"";
+function tabla(cab,filas,num=[]){const c=crea("div",null,"tabla"),t=crea("table"),h=t.createTHead().insertRow(),b=t.createTBody();if(!cab.length)t.tHead.remove();cab.forEach((x,i)=>{const e=crea("th",x,num.includes(i)?"num":"");e.scope="col";h.append(e)});
+  for(const f of filas){const r=b.insertRow();if(f.distinto)r.className="distinto";f.celdas.forEach((x,i)=>r.append(crea("td",x??"—",num.includes(i)?"num":"")))}c.append(t);return c}
+function plegable(titulo,contenido){const d=crea("details");d.append(crea("summary",titulo),contenido);return d}
+const volumen=t=>{const v=t.volumen,x=v&&t.cvs.find(c=>c.cv===v.cv);return x&&x.leido!=null?{cv:v.cv,valor:x.leido,maximo:v.maximo,parte:Math.round(v.igualado?50*x.leido/v.igualado:100*x.leido/v.maximo)+" %",igualado:v.igualado}:null};
+function comparar(trenes){const c=crea("article",null,"card");c.id="volumenes";c.append(crea("h2","Volumen de cada máquina"),crea("p","El 50 % es el volumen con el que las bocinas suenan igual, medido con un micrófono. El número del CV cambia de una a otra: cada decoder y cada altavoz suenan distinto.","muted"),
+  tabla(["Dir.","Máquina","CV","Valor","Igualado"],trenes.map(t=>{const v=volumen(t);return{celdas:[t.direccion,t.nombre,v&&v.cv,v&&v.valor+" ("+v.parte+")"+(t.enVivo?"":" *"),v?(v.igualado??"Sin medir"):"Sin sonido"]}}),[0,2,3,4]),
+  crea("p","* Último valor guardado: la máquina no está en la vía o no contesta.","muted"));return c}
+// Test de volumen. El micrófono en directo pide HTTPS, así que se graba un vídeo: la placa toca sola las
+// bocinas y aquí se busca cada una en el sonido. El vídeo no sale del aparato.
+const ESPERA=20,CADA=3.5,PAUSA=6;
+function prueba(trenes,cab){
+  const suenan=trenes.filter(t=>t.volumen?.bocina!=null),c=crea("article",null,"card");c.id="prueba";if(!suenan.length)return c;
+  // La primera es de prueba y no cuenta: tras el silencio, el teléfono graba más alto hasta que se ajusta.
+  const orden=[suenan[0],...suenan,...[...suenan].reverse()],momentos=orden.map((_,i)=>i*CADA+(i>suenan.length?PAUSA-CADA:0)),dura=Math.ceil(momentos[momentos.length-1]+3);
+  const zona=crea("div"),fichero=crea("input");zona.setAttribute("aria-live","off");fichero.type="file";fichero.hidden=true;c.append(crea("h2","Test de volumen"),zona,fichero);
+  let reloj=0,turno=0;
+  const boton=(texto,f,clase="")=>{const b=crea("button",texto,"boton "+clase);b.type="button";b.onclick=f;return b};
+  const botones=(...b)=>{const d=crea("div",null,"botones");d.append(...b);return d};
+  const abre=camara=>{fichero.value="";fichero.accept=camara?"video/*":"audio/*,video/*";if(camara)fichero.setAttribute("capture","environment");else fichero.removeAttribute("capture");fichero.click()};
+  const pide=(ruta,cuerpo)=>fetch(ruta,{method:cuerpo?"POST":"GET",headers:cab,cache:"no-store",...(cuerpo?{body:JSON.stringify(cuerpo)}:{})});
+  function inicio(aviso){clearInterval(reloj);turno++;const pasos=crea("ol");
+    for(const x of ["Pon los trenes en la vía, parados y todos a la misma distancia del teléfono, a unos 60 cm.","Pulsa «Empezar», abre la cámara y graba un vídeo sin mover el teléfono y en silencio.",`Suenan ${orden.length} bocinas: una de prueba y dos de cada tren. Cuando acaben, para el vídeo y pulsa «Usar vídeo».`])pasos.append(crea("li",x));
+    zona.replaceChildren(crea("p","Compara cómo suenan las bocinas con el micrófono del teléfono. Los trenes no se mueven y el vídeo no sale de este aparato.","muted"),pasos,...(aviso?[crea("p",aviso,"aviso")]:[]),botones(boton("Empezar",empezar,"principal")))}
+  async function empezar(e){const b=e.currentTarget;b.disabled=true;
+    try{const r=await pide("/api/volumen/prueba",{bocinas:orden.map((t,i)=>({loco:t.direccion,funcion:t.volumen.bocina,momento:Math.round((ESPERA+momentos[i])*1000)}))});
+      if(!r.ok){let m="";try{m=(await r.json()).error}catch{}return inicio(m||"La placa no ha podido empezar.")}}catch{return inicio("La placa no contesta.")}
+    const fin=Date.now()+ESPERA*1000,cuenta=crea("p",null,"cuenta"),mio=++turno;
+    const pinta=()=>{const s=Math.ceil((fin-Date.now())/1000);cuenta.textContent=s>0?`La primera bocina suena en ${s} s`:s>-dura?"Sonando…":"Ya han sonado todas"};pinta();clearInterval(reloj);reloj=setInterval(pinta,250);
+    zona.replaceChildren(cuenta,crea("p","Abre la cámara y empieza a grabar antes de que suene la primera.","muted"),botones(boton("Grabar vídeo",()=>abre(true),"principal"),boton("Elegir archivo",()=>abre(false)),boton("Cancelar",async()=>{try{await pide("/api/volumen/cancelar",{})}catch{}inicio()})));
+    while(mio===turno){await new Promise(r=>setTimeout(r,1500));if(mio!==turno)return;try{const r=await pide("/api/volumen/prueba"),d=await r.json();if(mio!==turno)return;if(d.cancelada)return inicio("El test se ha parado: algo se ha movido, hay un STOP o la vía no tiene corriente.");if(!d.activa)return}catch{}}}
+  fichero.onchange=async()=>{const f=fichero.files[0];if(!f)return;clearInterval(reloj);turno++;zona.replaceChildren(crea("p","Escuchando el vídeo…","cuenta"));
+    let sonido;try{const C=window.OfflineAudioContext||window.webkitOfflineAudioContext;sonido=await new C(1,1,48000).decodeAudioData(await extraerAac(f)||await f.arrayBuffer())}  // Safari no abre un .mov
+    catch{return inicio("No se ha podido leer el sonido de ese archivo. Graba con Notas de Voz y elígelo con «Elegir archivo».")}
+    await new Promise(r=>setTimeout(r,50));const r=analizarBocinas(sonido.getChannelData(0),sonido.sampleRate,momentos);
+    if(!r.ok)return inicio(r.motivo==="corta"?"El vídeo no recoge todas las bocinas. Empieza a grabar antes de la primera y para después de la última.":"No se oyen las bocinas en la grabación. Acerca el teléfono y comprueba que los trenes están en la vía.");
+    resultado(r.bocinas)};
+  function resultado(b){
+    const m=suenan.map((t,i)=>{const x=[b[i+1].db,b[orden.length-1-i].db].filter(v=>v!=null);return{t,x,db:x.length?x.reduce((a,v)=>a+v)/x.length:null,baila:x.length>1?Math.abs(x[0]-x[1]):null}});
+    const s=m.filter(x=>x.db!=null).map(x=>x.db).sort((a,b)=>a-b),h=s.length>>1,ref=s.length%2?s[h]:(s[h-1]+s[h])/2,signo=n=>(n>=.05?"+":n<=-.05?"−":"")+Math.abs(n).toFixed(1).replace(".",",");
+    const filas=m.map(({t,x,db,baila})=>{if(db==null)return{celdas:[t.nombre,"No se ha oído","",""]};const d=db-ref,v=volumen(t),dudosa=x.length<2||baila>3,igual=Math.abs(d)<=2;
+      return{distinto:dudosa||!igual,celdas:[t.nombre,dudosa?`Dudosa (${x.map(v=>signo(v-ref)).join(" y ")} dB): repite el test`:igual?"Igual que las demás":d>0?"Suena más fuerte":"Suena más floja",dudosa?"":signo(d)+" dB",dudosa||igual||!v?"":`CV ${v.cv}: de ${v.valor} a ${Math.max(1,Math.min(t.volumen.tope,Math.round(v.valor*10**((ref-db)/20))))}`]}});
+    const n=filas.some(f=>f.celdas[3])?4:3;for(const f of filas)f.celdas.length=n;   // la última columna, solo si hace falta
+    zona.replaceChildren(tabla(["Máquina","Resultado","Diferencia","Para igualarla"].slice(0,n),filas,[2]),crea("p","Hasta 2 dB de diferencia apenas se nota. El test no cambia ningún volumen.","muted"),botones(boton("Repetir",()=>inicio(),"principal")))}
+  inicio();return c}
+// Fotos propias: van a la microSD con el nombre de la de serie y se ven en su lugar. Cambiarlas es
+// cosa de quien administra. Se reducen aquí, que además quita el lugar donde se hizo la foto; nunca se amplían.
+const LADO=1200;let fotos={administra:false,tarjeta:false,mias:new Set()};
+async function reducir(archivo){const b=await createImageBitmap(archivo),k=Math.min(1,LADO/Math.max(b.width,b.height)),c=document.createElement("canvas");
+  c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.imageSmoothingQuality="high";x.drawImage(b,0,0,c.width,c.height);
+  return new Promise((si,no)=>c.toBlob(f=>f?si(f):no(Error()),"image/jpeg",.86))}
+function retrato(t){
+  const caja=crea("div"),nombre=t.foto?t.foto.ruta.split("/").pop().replace(".jpg",""):t.id,elegir=crea("input"),aviso=crea("p",null,"muted");
+  elegir.type="file";elegir.accept="image/*";elegir.hidden=true;aviso.setAttribute("role","status");
+  const pinta=()=>{const mia=fotos.mias.has(nombre),m=crea("figure",null,"foto"),botones=crea("div",null,"botones");
+    if(t.foto||mia){const i=mia?new Image():new Image(t.foto.ancho,t.foto.alto);i.alt="Foto de la "+t.nombre;i.onerror=()=>m.remove();i.src="/fotos/"+nombre+".jpg"+(caja.vez?"?"+caja.vez:"");m.append(i,crea("figcaption",mia?"Foto propia, en la microSD":"Foto: "+t.foto.autor))}
+    const boton=(texto,f)=>{const b=crea("button",texto,"boton");b.type="button";b.onclick=f;botones.append(b)};
+    if(fotos.administra&&fotos.tarjeta){boton(t.foto||mia?"Cambiar la foto":"Poner una foto",()=>elegir.click());if(mia)boton(t.foto?"Volver a la de serie":"Quitar la foto",quitar)}
+    caja.replaceChildren(...(m.childNodes.length?[m]:[]),...(botones.childNodes.length?[botones]:[]),aviso,elegir)};
+  const pide=async(ruta,opciones,hecho)=>{for(const b of caja.querySelectorAll("button"))b.disabled=true;
+    try{const r=await fetch(ruta,{cache:"no-store",...opciones});if(!r.ok){let m="";try{m=(await r.json()).error}catch{}throw Error(m||"La placa no ha podido hacerlo.")}
+      hecho();caja.vez=Date.now();aviso.textContent=""}catch(e){aviso.textContent=e instanceof TypeError?"La placa no contesta. Vuelve a intentarlo.":e.message}
+    pinta()};
+  const quitar=()=>{aviso.textContent="Quitando la foto…";pide("/api/fotos/borrar",{method:"POST",headers:{"X-Tren":"1","Content-Type":"application/json"},body:JSON.stringify({nombre})},()=>fotos.mias.delete(nombre))};
+  elegir.onchange=async()=>{const f=elegir.files[0];elegir.value="";if(!f)return;aviso.textContent="Preparando la foto…";let foto;
+    try{foto=await reducir(f)}catch{aviso.textContent="Ese archivo no es una foto que se pueda abrir.";return}
+    aviso.textContent="Guardando la foto…";pide("/api/fotos",{method:"PUT",headers:{"X-Tren":"1","Content-Type":"image/jpeg","X-Foto":nombre},body:foto},()=>fotos.mias.add(nombre))};
+  pinta();return caja}
+(async()=>{const lista=document.getElementById("lista");try{const r=await fetch("/api/trenes");if(!r.ok)throw 0;const {trenes}=await r.json();
+  const cab={"X-Tren":"1","Content-Type":"application/json"},espera=ms=>new Promise(r=>setTimeout(r,ms));
+  try{const g=await fetch("/api/cv/guardados",{headers:cab,cache:"no-store"});if(g.ok)for(const [k,x] of Object.entries(await g.json())){const [l,n]=k.split("_").map(Number),c=trenes.find(t=>t.direccion===l)?.cvs.find(c=>c.cv===n);if(c)c.leido=x}}catch{}
+  try{const [a,b]=await Promise.all(["/api/yo","/api/fotos"].map(u=>fetch(u,{cache:"no-store"}).then(r=>r.ok?r.json():{})));fotos={administra:!!a.administra,tarjeta:!!b.tarjeta,mias:new Set(b.fotos||[])}}catch{}
+  lista.replaceChildren(comparar(trenes),prueba(trenes,cab));
+  for(const t of trenes){const c=crea("article",null,"card");c.append(crea("span","Dirección "+t.direccion,"dir"),crea("h2",t.nombre),crea("p",t.descripcion,"muted"));
+    const ficha=crea("div",null,"ficha"),datos=crea("div",null,"datos"),listas=crea("div",null,"listas");
+    ficha.append(retrato(t));
+    if(t.direccionPrevista&&t.direccionPrevista!==t.direccion)c.append(crea("p","Pendiente: pasarla a la dirección "+t.direccionPrevista+".","aviso"));
+    datos.append(tabla([],[["Fabricante",t.fabricante+" · "+t.referencia],["Escala",t.escala],...(t.epoca?[["Época",t.epoca]]:[]),...(t.comprada?[["Comprada",fecha(t.comprada)]]:[]),["Decoder",t.decoder],...(t.radioMinimo?[["Radio mínimo",t.radioMinimo+" mm"]]:[]),...(v=>v?[["Volumen total","CV "+v.cv+" = "+v.valor+" de "+v.maximo+" ("+v.parte+")"]]:[])(volumen(t)),["CV leídos",fecha(t.leida)]].map(x=>({celdas:x}))));
+    if(t.notas)datos.append(crea("p",t.notas,"muted"));
+    ficha.append(datos);c.append(ficha,listas);
+    listas.append(plegable("Funciones ("+t.funciones.length+")",tabla(["F","Función","Nota"],t.funciones.map(f=>({celdas:["F"+f.f,f.nombre,f.nota||""]})))));
+    const dif=t.cvs.filter(x=>x.pdf!=null&&x.pdf!==x.leido).length;
+    listas.append(plegable("CV ("+t.cvs.length+(t.cvs.some(x=>x.pdf!=null)?", "+dif+" distintos del PDF":"")+")",tabla(["CV","Qué es","Leído",...(t.cvs.some(x=>x.pdf!=null)?["PDF"]:[])],t.cvs.map(x=>({distinto:x.pdf!=null&&x.pdf!==x.leido,celdas:[x.cv,x.nombre,x.leido,...(t.cvs.some(y=>y.pdf!=null)?[x.pdf]:[])]})),[0,2,3])));c.dataset.direccion=t.direccion;lista.append(c)}
+  // Se pregunta a cada máquina que esté en la vía, sin pararla.
+  (async()=>{for(const t of trenes){const v=volumen(t);if(!v||t.volumen.enMarcha===false)continue;try{
+    const p=await fetch("/api/cv/via",{method:"POST",headers:cab,body:JSON.stringify({loco:t.direccion,cv:v.cv})});if(p.status!==202)continue;
+    for(let i=0;i<30;i++){await espera(200);const d=await(await fetch("/api/cv/via",{headers:cab,cache:"no-store"})).json();
+      if(d.loco!==t.direccion||d.cv!==v.cv)break;if(d.leyendo)continue;
+      if(Number.isInteger(d.valor)){t.cvs.find(c=>c.cv===v.cv).leido=d.valor;t.enVivo=true;const n=volumen(t);
+        for(const f of document.querySelectorAll(`[data-direccion="${t.direccion}"] tr`))if(f.cells[0].textContent==="Volumen total")f.cells[1].textContent="CV "+n.cv+" = "+n.valor+" de "+n.maximo+" ("+n.parte+")";
+        document.getElementById("volumenes").replaceWith(comparar(trenes))}
+      break}}catch{}}})();
+}catch{lista.replaceChildren(crea("p","No se ha podido leer el listado. Recarga la página.","aviso"))}})();
+</script><script src="/pie.js"></script></body></html>

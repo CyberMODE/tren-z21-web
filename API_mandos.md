@@ -1,0 +1,61 @@
+# API de los mandos (común a las dos piezas)
+Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 cifras hexadecimales al azar, nuevas en cada carga de la página
+(nunca 00000000). Velocidad 0–126 (0 = parada). Errores: `{"error":"texto para el usuario","campo":""}` con 400, 409 o 503.
+- `/api/mandos/latido` `{"cliente":"a1b2c3d4","locos":[3,44]}` (máx. 8; las que la página tiene en pantalla) -> 200
+  `{"responde":bool,"via":"encendida|apagada|parada|cortocircuito|programacion|desconocida","detenida":bool,"tensionV":17.9,"corrienteA":0.12,
+  "locos":[{"loco":3,"conocida":bool,"velocidad":0,"adelante":true,"funciones":1,"mia":bool,"ajena":bool,"sinConfirmar":bool}]}`
+  (`funciones`: bit 0 = F0 luces, bit 1 = F1…; `mia`: la conduce este cliente; `ajena`: la conduce otro cliente de la web)
+- `/api/mandos/conducir` `{"cliente":"…","n":17,"loco":3,"velocidad":40,"adelante":true}` (`n` crece siempre en cada cliente) -> `{"ok":true}`
+- `/api/mandos/funcion` `{"cliente":"…","loco":3,"funcion":0,"encendida":true}` -> `{"ok":true}`
+- `/api/mandos/stop` `{}` -> `{"ok":true}`. Parada de emergencia de TODO. Se acepta siempre.
+- `/api/mandos/reanudar` `{}` -> quita la parada o devuelve la corriente; todas las locomotoras quedan a velocidad 0.
+- `/api/mandos/corriente` `{"encendida":false}` -> corta la corriente de la vía.
+**Hombre muerto**: si la placa pasa 3 s sin `latido` de quien conduce una locomotora (o esta ya no está en su lista `locos`), la para.
+
+## Demo
+- `GET /api/demo` -> `{"activa":bool,"preparando":bool,"acabando":bool,"fin":"|tiempo|pedido|stop|central|pagina|rechazo","restanteS":n,"sinPagina":bool,"responde":bool,"via":"…","detenida":bool,
+  "trenes":[{"loco":10,"fase":"fuera|espera|aviso|acelera|marcha|frena|parado","velocidad":0}]}`. Pedirlo mantiene viva la demo cuando `sinPagina` es falso (5 s sin página: los trenes frenan).
+- `POST /api/demo` `{"trenes":[{"loco":10,"velocidad":44,"adelante":true,"luces":0,"motor":1,"bocina":3}],"porTurnos":true,"sinPagina":false,"marchaS":60,"paradaS":20,"duracionS":900}` (máx. 4 trenes).
+  Pide la vía encendida y todos los trenes parados.
+- `POST /api/demo/acabar` `{}` -> los trenes frenan poco a poco y acaba. STOP (`/api/mandos/stop`) la corta en el acto.
+
+## Usuarios
+
+- `tren`: conduce, mira los circuitos y maneja la demo. `cybermode`: además cambia los ajustes.
+- Mientras no haya clave de administración, `tren` puede con todo.
+- Solo `cybermode` (401 si no, y el navegador pide otro usuario): `/api/config`, buscar WiFi y Z21, `/api/cv/leer`,
+  guardar y borrar circuitos, `/api/reiniciar`, `/api/fabrica`, `/api/programa` y `/api/tarjeta`.
+- `GET /api/yo` → `{"administra": true|false}`.
+
+## Actualizar el programa por WiFi
+
+`POST /api/programa` con el `.bin` tal cual, `Content-Type: application/octet-stream` y `X-Tren: 1`.
+
+- Hace falta que haya alguna clave puesta, que nada esté en marcha y que el archivo lleve la ficha `TREN-FW1` en el
+  byte 288 (versión en el 296, fecha en el 312). La placa comprueba la suma SHA-256 antes de cambiar de programa.
+- El programa nuevo arranca «a prueba» (`aPrueba` en `/api/estado`). Se da por bueno a los 15 s si hay WiFi o punto
+  de acceso; si se cuelga antes, o pasa 5 min sin red, la placa vuelve sola al anterior.
+- El paquete se prepara con `python3 actualizacion.py [versión]`.
+
+## Tarjeta microSD
+
+`GET /api/tarjeta` → `{"hay","lista","totalMB","usadoMB","cuantos","archivos":[{"nombre","carpeta","bytes"}]}`.
+`POST /api/tarjeta/formatear` con `{"confirmar":"BORRAR"}`. Por USB: `sd` y `sd formatear BORRAR`.
+
+## Fotos
+
+- `GET /fotos/NOMBRE.jpg` (sin clave): la de la microSD si está; si no, la de serie, que va dentro del programa.
+- `GET /api/fotos` → `{"tarjeta":true,"fotos":["321-022"]}`: las que hay en la microSD (`/fotos/NOMBRE.jpg`).
+- `PUT /api/fotos` (cybermode) con el JPEG tal cual, `Content-Type: image/jpeg`, `X-Tren: 1` y `X-Foto: NOMBRE` (letras,
+  números, `-` y `_`). Hasta 1 MB y con los trenes parados. `POST /api/fotos/borrar` con `{"nombre"}`.
+
+## Detectores de vía
+
+- `GET /api/detectores` → `{"responde","via","modulos":[{"dir","bus":"can"|"rbus","red","callado","entradas":[8]}]}`. Cada entrada:
+  `{}` si aún no se sabe nada, o `{"ocupada"}`, y por CAN también `tension`, `sobrecarga` (0 a 3) y `locos` (RailCom).
+  Uno del R-BUS solo sale cuando se ha ocupado alguna de sus entradas: la Z21 no dice cuáles existen.
+- `POST /api/detectores/numerar` (cybermode) con `{"direccion":1..255}`: manda el pulso de desvío (150 ms) que aprende el detector
+  con el botón pulsado. Pide vía encendida y todo parado.
+- `GET /api/desvios?d=1,2,7`: posición de cada uno (salida 0 o 1; si falta, no se sabe), `pendientes`, `enMarcha`, `via`
+- `POST /api/desvios` con `{"ordenes":[{"d":7,"s":1}],"conTrenes":false}`: hasta 24, en ese orden. 409 si hay trenes en marcha y no se pide `conTrenes`, sin vía encendida o en una demo
+- `GET /api/registro` (cybermode): avisos desde que se encendió y máximos

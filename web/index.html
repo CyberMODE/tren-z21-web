@@ -1,0 +1,2033 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f6f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101713" media="(prefers-color-scheme: dark)">
+<title>Tren · Ajustes</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f3f6f4;
+  --surface:#fff;
+  --soft:#f5f8f6;
+  --text:#192b22;
+  --muted:#586960;
+  --line:#dce5df;
+  --green:#126b46;
+  --hover:#0d5738;
+  --tint:#e6f4eb;
+  --danger:#af2929;
+  --danger-bg:#fff0ee;
+  --warning:#805000;
+  --warning-bg:#fff5da;
+  --focus:#168852;
+  --shadow:0 2px 5px #163e2410;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#101713;
+    --surface:#19231e;
+    --soft:#202e26;
+    --text:#edf5ef;
+    --muted:#afc2b5;
+    --line:#35483d;
+    --green:#83dfac;
+    --hover:#a3edc3;
+    --tint:#203e2e;
+    --danger:#ffaaa3;
+    --danger-bg:#432724;
+    --warning:#f5cf83;
+    --warning-bg:#3e321d;
+    --focus:#83dfac;
+    --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+button,input{font:inherit}
+button,input,summary,a{touch-action:manipulation}
+#zCentral{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font:inherit;font-size:16px}
+#zRemove{margin-top:4px}
+button,summary{cursor:pointer}
+button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:46px;
+  min-width:44px;
+  padding:10px 17px;
+  border:1px solid var(--line);
+  border-radius:11px;
+  background:var(--surface);
+  color:var(--text);
+  font-weight:600;
+  line-height:1.35;
+}
+button:disabled{opacity:.5;cursor:default}
+button.primary{background:var(--green);border-color:var(--green);color:var(--surface)}
+button.secondary{color:var(--green);background:var(--tint);border-color:transparent}
+button.danger{color:var(--danger);border-color:var(--danger)}
+button.danger.solid{background:var(--danger);color:var(--surface)}
+@media(hover:hover){
+  button:not(:disabled):hover{background:var(--soft);border-color:var(--green)}
+  button.primary:not(:disabled):hover{background:var(--hover);border-color:var(--hover)}
+  button.danger:not(:disabled):hover{background:var(--danger-bg);border-color:var(--danger);color:var(--danger)}
+}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+a{color:var(--green);overflow-wrap:anywhere}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:1.1rem;line-height:1.1;letter-spacing:-.04em}
+h2{font-size:1.1rem;letter-spacing:-.035em;line-height:1.3}
+h3{font-size:1rem;font-weight:650}
+small,.hint,.muted{color:var(--muted);font-size:.875rem}
+.hint{margin-top:6px;overflow-wrap:anywhere}
+svg{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{width:min(1440px,100%);margin:auto;padding-inline:clamp(10px,2vw,24px)}
+header{background:var(--surface);border-bottom:1px solid var(--line)}
+.top,.row,.heading,.actions,.foot,.brand,.inline{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.top,.row,.heading,.actions,.foot{justify-content:space-between}
+.top{padding-block:5px}
+.brand{gap:11px}
+.logo{
+  display:grid;
+  place-items:center;
+  width:34px;
+  height:34px;
+  border-radius:10px;
+  background:var(--green);
+  color:var(--surface);
+}
+.logo svg{width:22px;height:22px}
+.brand small{display:block;line-height:1.2}
+#deviceName{flex:1;min-width:0;overflow-wrap:anywhere;font-size:.85rem;color:var(--muted)}
+main{padding-top:10px;padding-bottom:max(36px,env(safe-area-inset-bottom))}
+.heading{margin-bottom:8px;flex-wrap:wrap}
+.heading h2,.card-title{display:flex;align-items:center;gap:10px}
+.card-title svg{color:var(--green)}
+.status-grid,.settings-grid{display:grid;gap:10px}
+.status-grid{grid-template-columns:1fr 1fr 1.4fr}
+.settings-grid{grid-template-columns:1fr 1fr;align-items:start;margin-top:10px}
+.card{
+  min-width:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:12px 14px;
+  box-shadow:var(--shadow);
+}
+.status-card{padding:11px 14px}
+.status-card .row{flex-wrap:wrap;gap:8px}
+.status-card h3{display:flex;align-items:center;gap:8px}
+.status-card h3 svg{color:var(--muted)}
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  max-width:100%;
+  border-radius:20px;
+  padding:5px 10px;
+  font-size:.8rem;
+  font-weight:600;
+  line-height:1.4;
+  background:var(--soft);
+  color:var(--muted);
+  overflow-wrap:anywhere;
+}
+.badge::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:currentColor}
+.badge.good{color:var(--green);background:var(--tint)}
+.badge.bad{color:var(--danger);background:var(--danger-bg)}
+.badge.warn{color:var(--warning);background:var(--warning-bg)}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin-top:8px;font-size:.87rem}
+dt{color:var(--muted)}
+dd{text-align:right;font-weight:550;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.metric{background:var(--soft);border-radius:9px;padding:4px;text-align:center;min-width:0}
+.metric strong{display:block;font-size:1rem;letter-spacing:-.035em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.metric small{font-size:.76rem}
+.note{
+  padding:9px 12px;
+  margin-bottom:10px;
+  border-radius:12px;
+  background:var(--tint);
+  color:var(--green);
+  overflow-wrap:anywhere;
+}
+.note p+p{margin-top:5px}
+.note button{margin-top:10px}
+.note.error{background:var(--danger-bg);color:var(--danger)}
+.note.warning{background:var(--warning-bg);color:var(--warning)}
+#apNotice{margin:14px 0 0}
+#restartNotice{margin-top:20px;margin-bottom:0}
+#connectionError .row{flex-wrap:wrap}
+#connectionError p{flex:1 1 220px}
+#connectionError button{margin:0}
+#lastUpdate{font-size:.83rem;color:var(--muted)}
+fieldset{padding:0;margin:0;border:0;min-width:0}
+form .heading{margin-bottom:4px;min-height:44px}
+.field{margin-top:10px;min-width:0}
+.field>label,.label{display:block;font-weight:600;font-size:.9rem;margin-bottom:4px}
+input[type=text],input[type=password]{
+  display:block;
+  width:100%;
+  min-width:0;
+  min-height:44px;
+  padding:8px 12px;
+  color:var(--text);
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:10px;
+  font-size:16px;
+  line-height:1.4;
+}
+input::placeholder{color:var(--muted);opacity:1;font-size:.9rem}
+input:disabled{opacity:.58;background:var(--soft)}
+input[aria-invalid=true]{border-color:var(--danger)}
+.check{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-height:44px;
+  cursor:pointer;
+  font-size:.95rem;
+}
+.check input{width:21px;height:21px;flex:none;margin:0;accent-color:var(--green)}
+.switch{position:relative;display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:.9rem}
+.switch input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.track{display:block;width:47px;height:28px;border-radius:18px;background:var(--muted);padding:3px;flex:none}
+.track::after{content:"";display:block;width:22px;height:22px;border-radius:50%;background:white;transition:transform .15s}
+.switch input:checked+.track{background:#168452}
+.switch input:checked+.track::after{transform:translateX(19px)}
+.switch input:focus-visible+.track{outline:3px solid var(--focus);outline-offset:3px}
+.password{position:relative}
+.password input{padding-right:86px}
+.password button{
+  position:absolute;
+  right:0;
+  top:0;
+  min-height:44px;
+  padding:6px 10px;
+  color:var(--green);
+  background:transparent;
+  border:0;
+  font-size:.875rem;
+}
+.password button:focus-visible{outline-offset:-3px}
+.field-error{color:var(--danger);font-size:.875rem;margin-top:6px;overflow-wrap:anywhere}
+.field-error:empty,.message:empty,.scan-message:empty{display:none}
+.message,.scan-message{font-size:.9rem;color:var(--muted);margin-top:12px;overflow-wrap:anywhere}
+.message.error,.scan-message.error,.error-text{color:var(--danger)}
+.message.success{color:var(--green)}
+.scan{margin-top:10px}
+.scan>button{width:100%}
+.results{list-style:none;padding:0;margin:12px 0 0;border:1px solid var(--line);border-radius:12px;max-height:300px;overflow:auto}
+.results:empty{display:none}
+.results li+li{border-top:1px solid var(--line)}
+.results button{
+  width:100%;
+  min-height:55px;
+  border:0;
+  border-radius:0;
+  background:var(--soft);
+  justify-content:space-between;
+  text-align:left;
+  padding:10px 12px;
+  gap:8px;
+}
+.results button[aria-pressed=true]{background:var(--tint);color:var(--green)}
+.result-name{min-width:0;overflow-wrap:anywhere;white-space:pre-wrap;unicode-bidi:isolate}
+.result-info{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:.82rem;font-weight:500;flex:none}
+.result-info svg{width:16px;height:16px}
+details{margin-top:10px;border-top:1px solid var(--line)}
+summary{min-height:44px;padding:11px 0 8px;font-weight:600;color:var(--green)}
+details .field:first-of-type{margin-top:8px}
+.actions{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);flex-wrap:wrap}
+.actions small{flex:1 1 100px}
+.actions button{margin-left:auto}
+.dirty{color:var(--warning)}
+#boardCard{grid-column:1/-1}
+.board-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.board-grid .field{margin-top:0}
+.driver{margin-top:16px}
+.driver .settings-grid,.driver #restartNotice{display:none}
+.maintenance{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.maintenance .row{gap:18px;flex-wrap:wrap}
+.maintenance .row+.row{margin-top:10px}
+.maintenance .row>div{flex:1 1 230px}
+.maintenance button{min-width:154px}
+.foot{margin-top:12px;color:var(--muted);font-size:.8rem;flex-wrap:wrap;gap:6px 16px}
+dialog{
+  width:min(440px,calc(100% - 32px));
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--text);
+  padding:24px;
+  border-radius:18px;
+  box-shadow:0 18px 70px #0003;
+}
+dialog::backdrop{background:#07160e88}
+dialog h2{margin-bottom:12px}
+dialog .actions{justify-content:flex-end}
+dialog .actions button{margin-left:0}
+dialog p{overflow-wrap:anywhere}
+#bootPanel{text-align:center;padding:35px 20px}
+#bootPanel button{margin-top:16px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+nav.pages{display:flex;gap:2px}
+nav.pages a{min-height:44px;display:inline-flex;align-items:center;padding:0 9px;border-radius:9px;color:var(--green);font-size:.92rem;font-weight:600;text-decoration:none}
+nav.pages a:hover{text-decoration:underline}
+nav.pages a[aria-current]{color:var(--text)}
+@media(max-width:900px){
+  .status-grid{grid-template-columns:1fr 1fr}
+  .status-card:last-child{grid-column:1/-1}
+}
+@media(max-width:720px){
+  .settings-grid,.board-grid{grid-template-columns:1fr}
+  .board-grid{gap:10px}
+}
+@media(max-width:540px){
+  .status-grid{grid-template-columns:1fr;gap:8px}
+  .top{gap:8px}
+  .brand small,#deviceName{display:none}
+  nav.pages a{padding-inline:7px}
+  nav.pages a[aria-current]{display:none}
+  .maintenance button{width:100%}
+  .maintenance .row{gap:10px}
+  .maintenance .row+.row{margin-top:14px}
+  .actions{gap:9px}
+  .actions button{width:100%}
+  .actions small:empty{display:none}
+  .heading{gap:8px}
+  .foot{display:grid}
+  dialog .actions{flex-direction:column-reverse}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-tren" viewBox="0 0 24 24">
+    <rect x="5" y="3" width="14" height="15" rx="4"/>
+    <path d="M5 11h14M12 3v8M8 18l-3 4m11-4 3 4M7 21h10"/>
+    <circle cx="9" cy="14.5" r=".7"/><circle cx="15" cy="14.5" r=".7"/>
+  </symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24">
+    <path d="M2 8a16 16 0 0 1 20 0M5.5 12a11 11 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/>
+    <circle cx="12" cy="20" r="1"/>
+  </symbol>
+  <symbol id="i-cable" viewBox="0 0 24 24">
+    <path d="M5 3h14v11h-3v3H8v-3H5zM9 3v5m3-5v5m3-5v5M12 17v4"/>
+  </symbol>
+  <symbol id="i-board" viewBox="0 0 24 24">
+    <rect x="5" y="5" width="14" height="14" rx="2"/>
+    <rect x="9" y="9" width="6" height="6" rx="1"/>
+    <path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 5 5"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24">
+    <rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
+  </symbol>
+  <symbol id="i-open" viewBox="0 0 24 24">
+    <rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0M12 14v3"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <span class="logo"><svg aria-hidden="true"><use href="#i-tren"/></svg></span>
+      <div><h1>Tren</h1><small>Ajustes de la maqueta</small></div>
+    </div>
+    <div id="deviceName">Conectando…</div>
+    <nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes">Listado</a><a href="/tracks">Tracks</a><a href="/demo">Demo</a><a href="/" aria-current="page">Ajustes</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="bootPanel" class="card" aria-live="polite">
+    <h2 id="bootTitle">Conectando con la placa…</h2>
+    <p class="hint" id="bootText">Leyendo los ajustes guardados.</p>
+    <button class="primary" id="bootRetry" type="button" hidden>Volver a intentar</button>
+  </section>
+
+  <div id="app" hidden>
+    <section aria-labelledby="statusTitle">
+      <div class="heading">
+        <h2 id="statusTitle">Estado</h2>
+        <span id="lastUpdate">Esperando datos…</span>
+      </div>
+      <div id="connectionError" class="note error" role="alert" hidden>
+        <div class="row">
+          <p id="connectionText"></p>
+          <button type="button" id="retryStatus">Reintentar</button>
+        </div>
+      </div>
+      <div class="status-grid">
+        <article class="card status-card">
+          <div class="row">
+            <h3><svg aria-hidden="true"><use href="#i-cable"/></svg>Cable</h3>
+            <span class="badge" id="cableBadge">Sin datos</span>
+          </div>
+          <dl>
+            <dt>IP de la placa</dt><dd id="cableIp">—</dd>
+            <dt>MAC</dt><dd id="cableMac">—</dd>
+          </dl>
+          <p class="hint error-text" id="cableWarning" hidden>Sin enlace de cable. Comprueba el cable y la alimentación de la Z21.</p>
+        </article>
+        <article class="card status-card">
+          <div class="row">
+            <h3><svg aria-hidden="true"><use href="#i-wifi"/></svg>WiFi</h3>
+            <span class="badge" id="wifiBadge">Sin datos</span>
+          </div>
+          <dl>
+            <dt>Red</dt><dd id="wifiName" dir="auto">—</dd>
+            <dt>IP</dt><dd id="wifiIp">—</dd>
+            <dt>Señal</dt><dd id="wifiSignal">—</dd>
+          </dl>
+          <p class="hint error-text" id="wifiWarning" hidden></p>
+        </article>
+        <article class="card status-card">
+          <div class="row">
+            <h3><svg aria-hidden="true"><use href="#i-tren"/></svg>Z21</h3>
+            <span class="badge" id="zBadge">Sin datos</span>
+          </div>
+          <dl>
+            <dt>Modelo</dt><dd id="zModel">—</dd>
+            <dt>IP</dt><dd id="zAddress">—</dd>
+            <dt>Vía</dt><dd id="zTrack">—</dd>
+          </dl>
+          <div class="metrics">
+            <div class="metric"><strong id="voltage">—</strong><small>Tensión</small></div>
+            <div class="metric"><strong id="current">—</strong><small>Corriente</small></div>
+            <div class="metric"><strong id="temperature">—</strong><small>Temperatura</small></div>
+          </div>
+          <p class="hint" id="zLast" hidden></p>
+        </article>
+      </div>
+      <div class="note" id="apNotice" hidden>
+        <strong>Punto de acceso de ajustes activo</strong>
+        <p><bdi id="apName"></bdi> · <span id="apIp"></span></p>
+      </div>
+    </section>
+
+    <aside class="note warning" id="restartNotice" aria-live="polite" hidden>
+      <strong>Hay cambios que necesitan un reinicio.</strong>
+      <p>Después de reiniciar, abre <a id="newAddress" href="/">la página de ajustes</a> desde la WiFi de casa.</p>
+      <button type="button" class="primary" id="restartNow">Reiniciar ahora</button>
+    </aside>
+
+    <div class="settings-grid">
+      <form class="card" id="wifiForm" novalidate autocomplete="off">
+        <fieldset id="wifiFields">
+          <legend class="sr-only">Ajustes de WiFi</legend>
+          <div class="heading">
+            <h2 class="card-title"><svg aria-hidden="true"><use href="#i-wifi"/></svg>WiFi</h2>
+            <label class="switch">
+              <span>Activar WiFi</span>
+              <input id="wifiActive" type="checkbox" role="switch" aria-describedby="errWifiActive">
+              <span class="track" aria-hidden="true"></span>
+            </label>
+          </div>
+          <p id="errWifiActive" class="field-error" aria-live="polite"></p>
+          <p class="muted">Conecta la placa a la red de casa. La dirección IP se obtiene automáticamente.</p>
+          <div class="scan">
+            <button type="button" class="secondary" id="wifiSearch">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <span>Buscar redes</span>
+            </button>
+            <p class="scan-message" id="wifiScanMessage" role="status" aria-live="polite"></p>
+            <ul class="results" id="wifiResults" aria-label="Redes WiFi encontradas"></ul>
+          </div>
+          <div class="field">
+            <label for="ssid">Nombre de la red (SSID)</label>
+            <input id="ssid" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" dir="auto" aria-describedby="ssidHint errSsid">
+            <p class="hint" id="ssidHint">También puedes escribir el nombre de una red oculta. De 1 a 32 bytes.</p>
+            <p class="field-error" id="errSsid" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="wifiPassword">Clave de la WiFi</label>
+            <div class="password">
+              <input id="wifiPassword" type="password" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="wifiKeyHint errWifiKey">
+              <button type="button" data-show="wifiPassword" aria-controls="wifiPassword" aria-pressed="false">Mostrar</button>
+            </div>
+            <p class="hint" id="wifiKeyHint"></p>
+            <p class="field-error" id="errWifiKey" aria-live="polite"></p>
+          </div>
+          <label class="check">
+            <input id="openNetwork" type="checkbox">
+            Red abierta (sin clave)
+          </label>
+          <p class="hint" id="openHint" hidden>Al guardar, se eliminará la clave WiFi anterior.</p>
+          <div class="actions">
+            <small id="wifiDirty"></small>
+            <button class="primary" type="submit" id="wifiSave" disabled>Guardar WiFi</button>
+          </div>
+          <p class="message" id="wifiMessage" role="status" aria-live="polite"></p>
+        </fieldset>
+      </form>
+
+      <form class="card" id="zForm" novalidate autocomplete="off">
+        <fieldset id="zFields">
+          <legend class="sr-only">Ajustes de la Z21</legend>
+          <div class="heading">
+            <h2 class="card-title"><svg aria-hidden="true"><use href="#i-tren"/></svg>Z21</h2>
+          </div>
+          <p class="muted">La Z21 se conecta por cable de red directamente a la placa, sin router.</p>
+          <div class="field">
+            <label for="zCentral">Central que se usa</label>
+            <select id="zCentral"></select>
+          </div>
+          <div class="field">
+            <label for="zName">Nombre de la central</label>
+            <input id="zName" type="text" maxlength="24" autocomplete="off" aria-describedby="errZName">
+            <p class="field-error" id="errZName" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="zIp">IP de la Z21</label>
+            <input id="zIp" type="text" inputmode="decimal" autocapitalize="none" spellcheck="false" placeholder="192.168.0.111" aria-describedby="errZIp">
+            <p class="field-error" id="errZIp" aria-live="polite"></p>
+          </div>
+          <p class="field"><button type="button" class="secondary" id="zRemove">Quitar esta central</button></p>
+          <div class="scan">
+            <button type="button" class="secondary" id="zSearch">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <span>Buscar la Z21</span>
+            </button>
+            <p class="scan-message" id="zScanMessage" role="status" aria-live="polite"></p>
+            <ul class="results" id="zResults" aria-label="Centrales Z21 encontradas"></ul>
+          </div>
+          <details id="advanced">
+            <summary>Avanzado</summary>
+            <p class="hint">Dirección fija del cable. La placa y la Z21 deben tener direcciones distintas en la misma subred.</p>
+            <div class="field">
+              <label for="ethIp">IP de la placa en el cable</label>
+              <input id="ethIp" type="text" inputmode="decimal" spellcheck="false" placeholder="192.168.0.110" aria-describedby="errEthIp">
+              <p class="field-error" id="errEthIp" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="mask">Máscara de subred</label>
+              <input id="mask" type="text" inputmode="decimal" spellcheck="false" placeholder="255.255.255.224" aria-describedby="errMask">
+              <p class="field-error" id="errMask" aria-live="polite"></p>
+            </div>
+          </details>
+          <div class="actions">
+            <small id="zDirty"></small>
+            <button class="primary" type="submit" id="zSave" disabled>Guardar Z21</button>
+          </div>
+          <p class="message" id="zMessage" role="status" aria-live="polite"></p>
+        </fieldset>
+      </form>
+
+      <section class="card" id="boardCard" aria-labelledby="boardTitle">
+        <form id="boardForm" novalidate autocomplete="off">
+          <fieldset id="boardFields">
+            <legend class="sr-only">Ajustes de la placa</legend>
+            <div class="heading">
+              <h2 class="card-title" id="boardTitle"><svg aria-hidden="true"><use href="#i-board"/></svg>Placa</h2>
+              <span class="badge" id="accessBadge">Acceso web</span>
+            </div>
+            <div class="board-grid">
+              <div class="field">
+                <label for="name">Nombre de la placa</label>
+                <input id="name" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="24" aria-describedby="nameHint namePreview errName">
+                <p class="hint" id="nameHint">De 1 a 24 letras minúsculas, números o guiones. Sin guiones al principio ni al final.</p>
+                <p class="hint" id="namePreview"></p>
+                <p class="field-error" id="errName" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="webPassword">Clave de la web</label>
+                <div class="password">
+                  <input id="webPassword" type="password" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="webKeyHint errWebKey">
+                  <button type="button" data-show="webPassword" aria-controls="webPassword" aria-pressed="false">Mostrar</button>
+                </div>
+                <p class="hint" id="webKeyHint"></p>
+                <p class="field-error" id="errWebKey" aria-live="polite"></p>
+                <label class="check" id="removeWebLabel" hidden>
+                  <input type="checkbox" id="removeWeb">
+                  Quitar la clave de la web
+                </label>
+              </div>
+              <div class="field">
+                <label for="adminPassword">Clave de administración</label>
+                <div class="password">
+                  <input id="adminPassword" type="password" autocomplete="new-password" autocapitalize="none" autocorrect="off" spellcheck="false" aria-describedby="adminKeyHint errAdminKey">
+                  <button type="button" data-show="adminPassword" aria-controls="adminPassword" aria-pressed="false">Mostrar</button>
+                </div>
+                <p class="hint" id="adminKeyHint"></p>
+                <p class="field-error" id="errAdminKey" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="actions">
+              <small id="boardDirty"></small>
+              <button class="primary" type="submit" id="boardSave" disabled>Guardar placa</button>
+            </div>
+            <p class="message" id="boardMessage" role="status" aria-live="polite"></p>
+          </fieldset>
+        </form>
+
+        <div class="maintenance">
+          <div class="row">
+            <div>
+              <h3>Actualizar el programa</h3>
+              <p class="hint">Ahora tienes la versión <span id="programNow">—</span>. Busca una nueva en internet o elige su archivo (.zip o .bin), con los trenes parados.</p>
+            </div>
+            <button type="button" id="newsCheck">Buscar versión nueva</button>
+            <input type="file" id="programFile" accept=".zip,.bin" hidden>
+            <button type="button" id="programPick">Elegir archivo</button>
+          </div>
+          <div class="row" id="newsRow" hidden>
+            <div>
+              <h3 id="newsTitle"></h3>
+              <ul class="hint" id="newsList"></ul>
+            </div>
+            <button type="button" class="primary" id="newsGet">Descargar e instalar</button>
+          </div>
+          <div class="row">
+            <div>
+              <h3>Copia de los circuitos</h3>
+              <p class="hint">Un archivo con los cantones, tomas, desvíos, rutas y programas guardados en la placa. No lleva claves ni la configuración de red.</p>
+            </div>
+            <input type="file" id="copyFile" accept=".json" hidden>
+            <button type="button" id="copySave">Descargar copia</button>
+            <button type="button" id="copyPick">Recuperar copia</button>
+          </div>
+          <details id="log">
+            <summary>Avisos desde que se encendió</summary>
+            <p class="hint" id="logPeaks"></p>
+            <ul class="hint" id="logList"></ul>
+          </details>
+          <div class="row">
+            <div>
+              <h3>Tarjeta microSD</h3>
+              <p class="hint" id="cardText">Sin datos todavía.</p>
+            </div>
+            <button type="button" class="danger" id="cardFormat">Formatear</button>
+          </div>
+          <div class="row">
+            <div>
+              <h3>Reiniciar la placa</h3>
+              <p class="hint">Se conservarán los ajustes guardados.</p>
+            </div>
+            <button type="button" id="restart">Reiniciar</button>
+          </div>
+          <div class="row">
+            <div>
+              <h3>Restablecer de fábrica</h3>
+              <p class="hint">Borra todos los ajustes y reinicia la placa. Se generará una nueva clave del punto de acceso, disponible por el puerto serie USB.</p>
+            </div>
+            <button type="button" class="danger" id="factory">Borrar ajustes</button>
+          </div>
+          <p class="message" id="maintenanceMessage" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </div>
+    <footer class="foot">
+      <span id="version">Tren</span>
+    </footer>
+  </div>
+</main>
+
+<dialog id="confirmDialog" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+  <form id="confirmForm" novalidate>
+    <h2 id="confirmTitle"></h2>
+    <p id="confirmText"></p>
+    <p class="hint error-text" id="discardWarning" hidden>Los cambios sin guardar se perderán.</p>
+    <div class="field" id="confirmField" hidden>
+      <label for="confirmInput">Escribe BORRAR para confirmar</label>
+      <input id="confirmInput" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-describedby="confirmError">
+    </div>
+    <p class="field-error" id="confirmError" aria-live="assertive"></p>
+    <div class="actions">
+      <button type="button" id="cancelAction">Cancelar</button>
+      <button type="submit" class="primary" id="confirmAction">Reiniciar</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const sections = ["wifi","z","board"];
+const encoder = new TextEncoder();
+let card={hay:false};
+let program=null;      // {bytes,version,fecha} del archivo elegido
+let running="";        // versión y fecha de lo que lleva la placa
+const bytes = value => encoder.encode(value).length;
+const own = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
+const namePattern = /^(?!-)[a-z0-9-]{1,24}(?<!-)$/;
+const byField = {
+  "wifi.activo":["wifiActive","errWifiActive","wifi"],
+  "wifi.ssid":["ssid","errSsid","wifi"],
+  "wifi.clave":["wifiPassword","errWifiKey","wifi"],
+  "z21.ip":["zIp","errZIp","z"],
+  "z21.nombre":["zName","errZName","z"],
+  "cable.ip":["ethIp","errEthIp","z"],
+  "cable.mascara":["mask","errMask","z"],
+  "nombre":["name","errName","board"],
+  "claveWeb":["webPassword","errWebKey","board"],
+  "claveAdmin":["adminPassword","errAdminKey","board"]
+};
+
+let config = null;
+let loading = false;
+let ready = false;
+let saving = false;
+let restarting = false;
+let actionPending = false;
+let pendingRestart = false;
+let lastCable = null;
+let lastSuccess = 0;
+let bootTimer = 0;
+let statusTimer = 0;
+let statusBusy = false;
+let statusController = null;
+let action = "";
+let allowExit = false;
+let authBlocked = false;
+let requestQueue = Promise.resolve();
+
+const scans = {
+  wifi:{start:"/api/wifi/buscar",read:"/api/wifi/redes",active:false,timer:0,busy:false,started:0},
+  z:{start:"/api/z21/buscar",read:"/api/z21/encontradas",active:false,timer:0,busy:false,started:0}
+};
+
+class ApiError extends Error{
+  constructor(message,status=0,field=""){
+    super(message);
+    this.status=status;
+    this.field=field;
+  }
+}
+
+function putText(id,value){
+  $(id).textContent=value===null||value===undefined||value===""?"—":String(value);
+}
+
+function message(id,text="",kind=""){
+  const el=$(id);
+  el.textContent=text;
+  el.classList.remove("error","success");
+  if(kind) el.classList.add(kind);
+}
+
+function badge(id,text,kind=""){
+  const el=$(id);
+  el.textContent=text;
+  el.className="badge"+(kind?" "+kind:"");
+}
+
+function errorText(error){
+  if(error instanceof ApiError) return error.message;
+  return "La placa no responde. Comprueba la conexión e inténtalo de nuevo.";
+}
+
+// Se serializan las peticiones para evitar solapamientos en el servidor de la placa.
+// El navegador gestiona la autenticación HTTP Digest sin guardar claves en la página.
+function api(path,options={}){
+  const run=async()=>{
+    if(options.skip && options.skip()) throw new DOMException("Cancelada","AbortError");
+    const controller=options.controller||new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),options.timeout||7000);
+    const method=options.method||"GET";
+    const headers={Accept:"application/json"};
+    const init={
+      method,
+      headers,
+      cache:"no-store",
+      credentials:"same-origin",
+      mode:"same-origin",
+      redirect:"error",
+      signal:controller.signal
+    };
+    if(method==="POST"||method==="PUT") headers["X-Tren"]="1";
+    if(options.body!==undefined){
+      headers["Content-Type"]="application/json";
+      init.body=JSON.stringify(options.body);
+    }
+    try{
+      const response=await fetch(path,init);
+      const raw=await response.text();
+      let data=null;
+      if(raw){
+        try{data=JSON.parse(raw)}catch{
+          if(response.ok && method==="GET")
+            throw new ApiError("La placa ha enviado una respuesta no válida.");
+        }
+      }
+      if(!response.ok){
+        const errors={
+          400:"Revisa los datos introducidos.",
+          401:"Se necesita la clave de la web.",
+          403:"La placa ha rechazado la petición.",
+          413:"Los datos superan el límite de 4 KB.",
+          500:"La placa no ha podido completar la operación.",
+          503:"La placa está ocupada. Inténtalo de nuevo."
+        };
+        throw new ApiError(
+          typeof data?.error==="string"?data.error:(errors[response.status]||"Error de la placa ("+response.status+")."),
+          response.status,
+          typeof data?.campo==="string"?data.campo:""
+        );
+      }
+      if(method==="GET" && (!data||typeof data!=="object"))
+        throw new ApiError("No se han recibido datos válidos de la placa.");
+      return data||{};
+    }finally{
+      clearTimeout(timeout);
+    }
+  };
+  const task=requestQueue.then(run,run);
+  requestQueue=task.catch(()=>{});
+  return task;
+}
+
+function validName(value){
+  return namePattern.test(value);
+}
+
+function address(name){
+  return "http://"+name+".local";
+}
+
+function updateRestartNotice(){
+  $("restartNotice").hidden=!pendingRestart;
+  if(config && validName(config.nombre)){
+    const url=address(config.nombre);
+    $("newAddress").href=url;
+    $("newAddress").textContent=url;
+  }
+}
+
+function resetPassword(id){
+  const input=$(id);
+  input.value="";
+  input.type="password";
+  const button=document.querySelector('[data-show="'+id+'"]');
+  button.textContent="Mostrar";
+  button.setAttribute("aria-pressed","false");
+}
+
+document.querySelectorAll("[data-show]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const input=$(button.dataset.show);
+    const show=input.type==="password";
+    input.type=show?"text":"password";
+    button.textContent=show?"Ocultar":"Mostrar";
+    button.setAttribute("aria-pressed",String(show));
+  });
+});
+
+function updateWifiControls(){
+  const different=$("ssid").value!==config.wifi.ssid;
+  const stored=config.wifi.tieneClave&&!different;
+  const open=$("openNetwork").checked;
+  const input=$("wifiPassword");
+  input.disabled=open;
+  document.querySelector('[data-show="wifiPassword"]').disabled=open;
+  input.placeholder=stored&&!open?"Guardada; escribe para cambiarla":"";
+  $("wifiKeyHint").textContent=open?
+    "La red se guardará sin clave.":
+    different?
+      "Para cambiar de red, escribe su clave de 8 a 63 caracteres o marca «Red abierta».":
+      stored?
+        "Guardada; escribe para cambiarla. De 8 a 63 caracteres.":
+        "De 8 a 63 caracteres. Si la red no tiene clave, marca «Red abierta».";
+  $("openHint").hidden=!(open&&config.wifi.tieneClave);
+}
+
+function updateBoardControls(){
+  const stored=config.tieneClaveWeb;
+  const remove=$("removeWeb").checked;
+  $("removeWebLabel").hidden=!stored;
+  $("webPassword").disabled=remove;
+  document.querySelector('[data-show="webPassword"]').disabled=remove;
+  $("webPassword").placeholder=stored&&!remove?"Guardada; escribe para cambiarla":"";
+  $("webKeyHint").textContent=remove?
+    "La web quedará accesible sin contraseña.":
+    (stored?"La clave está guardada. ":"Opcional. ")+"De 8 a 64 caracteres. Usuario «tren».";
+  badge("accessBadge",stored?"Web protegida":"Sin clave web",stored?"good":"");
+  $("namePreview").textContent=validName($("name").value)?
+    "Dirección en la WiFi · "+address($("name").value):"";
+}
+
+// Centrales guardadas: se elige una y la placa ajusta su propia IP del cable a la de ella.
+let centrales=[];
+let central=0;
+let wifiAhora=null;
+const textoIp=n=>[24,16,8,0].map(b=>(n>>>b)&255).join(".");
+
+function pintaCentral(){
+  const select=$("zCentral");
+  select.replaceChildren(...centrales.map((c,i)=>new Option(c.nombre+" · "+(c.ip||"sin IP"),i)));
+  if(centrales.length<4) select.append(new Option("Añadir otra central…","nueva"));
+  select.value=String(central);
+  $("zName").value=centrales[central].nombre;
+  $("zIp").value=centrales[central].ip;
+  $("zRemove").hidden=centrales.length<2;
+}
+
+// La red más pequeña en la que caben las dos: así el cable tapa las menos IP posibles de la WiFi.
+function ajustaCable(){
+  const z=parseIp($("zIp").value);
+  if(z===null) return;
+  if($("zIp").value===config.z21.ip){
+    $("ethIp").value=config.cable.ip;
+    $("mask").value=config.cable.mascara;
+    return;
+  }
+  for(let bits=2;bits<=8;bits++){
+    const inverse=2**bits-1;
+    const net=(z&~inverse)>>>0;
+    const last=net+inverse;
+    if(z===net||z===last) continue;
+    $("ethIp").value=textoIp(z-1>net?z-1:z+1);
+    $("mask").value=textoIp(~inverse>>>0);
+    return;
+  }
+}
+
+function cambiaCentral(){
+  const ip=$("zIp").value;
+  const otra=ip!==centrales[central].ip;
+  centrales[central].nombre=$("zName").value.trim();
+  centrales[central].ip=ip;
+  if(otra) ajustaCable();
+  const option=$("zCentral").options[central];
+  option.textContent=(centrales[central].nombre||"Sin nombre")+" · "+(ip||"sin IP");
+  edited("z");
+}
+
+function loadSection(section){
+  if(section==="wifi"){
+    $("wifiActive").checked=config.wifi.activo;
+    $("ssid").value=config.wifi.ssid;
+    resetPassword("wifiPassword");
+    $("openNetwork").checked=!config.wifi.tieneClave&&!!config.wifi.ssid;
+    updateWifiControls();
+  }else if(section==="z"){
+    centrales=config.centrales.map(c=>({...c}));
+    central=centrales.findIndex(c=>c.ip===config.z21.ip);
+    $("ethIp").value=config.cable.ip;
+    $("mask").value=config.cable.mascara;
+    pintaCentral();
+  }else{
+    $("name").value=config.nombre;
+    resetPassword("webPassword");
+    resetPassword("adminPassword");
+    $("adminPassword").placeholder=config.tieneClaveAdmin?"Guardada; escribe para cambiarla":"";
+    $("adminKeyHint").textContent=config.tieneClaveAdmin?
+      "Usuario «cybermode». Cambia los ajustes; «tren» solo conduce.":
+      "Usuario «cybermode». Al ponerla, «tren» solo podrá conducir y los ajustes serán de quien administra.";
+    $("removeWeb").checked=false;
+    updateBoardControls();
+  }
+  clearErrors(section);
+  updateSelections(section);
+  updateDirty(section);
+}
+
+function patchFor(section){
+  const result={};
+  if(!config) return result;
+  if(section==="wifi"){
+    const wifi={};
+    const ssid=$("ssid").value;
+    const different=ssid!==config.wifi.ssid;
+    if($("wifiActive").checked!==config.wifi.activo) wifi.activo=$("wifiActive").checked;
+    if(different) wifi.ssid=ssid;
+    if($("openNetwork").checked){
+      if(config.wifi.tieneClave||different) wifi.clave="";
+    }else if($("wifiPassword").value!==""){
+      wifi.clave=$("wifiPassword").value;
+    }
+    if(Object.keys(wifi).length) result.wifi=wifi;
+  }else if(section==="z"){
+    const cable={};
+    if($("zIp").value!==config.z21.ip) result.z21={ip:$("zIp").value};
+    if($("ethIp").value!==config.cable.ip) cable.ip=$("ethIp").value;
+    if($("mask").value!==config.cable.mascara) cable.mascara=$("mask").value;
+    if(Object.keys(cable).length) result.cable=cable;
+    if(JSON.stringify(centrales)!==JSON.stringify(config.centrales)) result.centrales=centrales.map(c=>({...c}));
+  }else{
+    if($("name").value!==config.nombre) result.nombre=$("name").value;
+    if($("removeWeb").checked&&config.tieneClaveWeb) result.claveWeb="";
+    else if($("webPassword").value!=="") result.claveWeb=$("webPassword").value;
+    if($("adminPassword").value!=="") result.claveAdmin=$("adminPassword").value;
+  }
+  return result;
+}
+
+function dirty(section){
+  if(!config) return false;
+  if(Object.keys(patchFor(section)).length) return true;
+  if(section==="wifi"){
+    const initialOpen=!config.wifi.tieneClave&&!!config.wifi.ssid;
+    return $("openNetwork").checked!==initialOpen;
+  }
+  return false;
+}
+
+function hasChanges(){
+  return sections.some(dirty);
+}
+
+function updateDirty(section){
+  const changed=dirty(section);
+  const el=$(section+"Dirty");
+  el.textContent=changed?"Cambios sin guardar":"";
+  el.classList.toggle("dirty",changed);
+  $(section+"Save").disabled=!changed||saving||actionPending||restarting;
+}
+
+function updateButtons(){
+  sections.forEach(updateDirty);
+  for(const key of ["wifi","z"]){
+    const button=$(key+"Search");
+    button.disabled=scans[key].active||saving||actionPending||restarting;
+    button.querySelector("span").textContent=scans[key].active?
+      "Buscando…":key==="wifi"?"Buscar redes":"Buscar la Z21";
+  }
+  for(const id of ["restart","restartNow","factory","programPick","cardFormat"]){
+    $(id).disabled=saving||actionPending||restarting||(id==="cardFormat"&&!card.hay);
+  }
+}
+
+function clearErrors(section){
+  for(const [input,error,group] of Object.values(byField)){
+    if(group!==section) continue;
+    $(input).removeAttribute("aria-invalid");
+    $(error).textContent="";
+  }
+}
+
+function fieldError(field,text,focus=true){
+  if(!own(byField,field)) return false;
+  const [id,error]=byField[field];
+  if(id==="ethIp"||id==="mask") $("advanced").open=true;
+  $(id).setAttribute("aria-invalid","true");
+  $(error).textContent=text;
+  if(focus){
+    let target=$(id);
+    if(target.disabled && id==="wifiPassword") target=$("openNetwork");
+    if(target.disabled && id==="webPassword") target=$("removeWeb");
+    target.focus();
+  }
+  return true;
+}
+
+function parseIp(value){
+  const parts=value.split(".");
+  if(parts.length!==4 || parts.some(p=>!/^(0|[1-9]\d{0,2})$/.test(p)||Number(p)>255)) return null;
+  return parts.reduce((n,p)=>(n*256+Number(p))>>>0,0);
+}
+
+function validate(section){
+  const errors=[];
+  const add=(field,text)=>errors.push([field,text]);
+  if(section==="wifi"){
+    const ssid=$("ssid").value;
+    const key=$("wifiPassword").value;
+    const open=$("openNetwork").checked;
+    const changed=ssid!==config.wifi.ssid;
+    const needsNetwork=$("wifiActive").checked||changed||key!==""||open;
+    if(needsNetwork&&(bytes(ssid)<1||bytes(ssid)>32))
+      add("wifi.ssid","Escribe un nombre de red de 1 a 32 bytes.");
+    if(!open){
+      if(key!==""&&(bytes(key)<8||bytes(key)>63))
+        add("wifi.clave","La clave WiFi debe tener de 8 a 63 bytes.");
+      else if(needsNetwork&&!key&&(changed||!config.wifi.tieneClave))
+        add("wifi.clave","Escribe la clave de esta red o marca «Red abierta».");
+    }
+  }else if(section==="z"){
+    const z=parseIp($("zIp").value);
+    const eth=parseIp($("ethIp").value);
+    const mask=parseIp($("mask").value);
+    if(!centrales[central].nombre) add("z21.nombre","Ponle un nombre a la central.");
+    if(z===null) add("z21.ip","Escribe una dirección IPv4 válida.");
+    else if(centrales.some((c,i)=>i!==central&&c.ip===centrales[central].ip)) add("z21.ip","Ya hay otra central con esa IP.");
+    if(eth===null) add("cable.ip","Escribe una dirección IPv4 válida.");
+    const inverse=mask===null?null:(~mask)>>>0;
+    if(mask===null||mask===0||inverse<3||(inverse&(inverse+1))!==0){
+      add("cable.mascara","Escribe una máscara válida con espacio para ambas direcciones.");
+    }else if(z!==null&&eth!==null){
+      const net=(eth&mask)>>>0;
+      const broadcast=(net|inverse)>>>0;
+      if(eth===net||eth===broadcast)
+        add("cable.ip","La IP de la placa no puede ser la de red ni la de difusión.");
+      if(((z&mask)>>>0)!==net)
+        add("z21.ip","La Z21 debe estar en la misma subred que la placa.");
+      else if(z===net||z===broadcast)
+        add("z21.ip","La IP de la Z21 no puede ser la de red ni la de difusión.");
+      else if(z===eth)
+        add("z21.ip","La IP de la Z21 debe ser distinta de la IP de la placa.");
+      else if(wifiAhora!==null&&((wifiAhora&mask)>>>0)===net)
+        add("z21.ip","Esa IP choca con la de la placa en la WiFi ("+textoIp(wifiAhora)+").");
+    }
+  }else{
+    if(!validName($("name").value))
+      add("nombre","Usa de 1 a 24 letras minúsculas, números o guiones, sin guiones en los extremos.");
+    const key=$("webPassword").value;
+    if(!$("removeWeb").checked&&key&&(bytes(key)<8||bytes(key)>64))
+      add("claveWeb","La clave de la web debe tener de 8 a 64 bytes.");
+    const admin=$("adminPassword").value;
+    if(admin&&(bytes(admin)<8||bytes(admin)>64))
+      add("claveAdmin","La clave de administración debe tener de 8 a 64 bytes.");
+    else if(admin&&admin===key)
+      add("claveAdmin","Pon una clave distinta de la de la web.");
+  }
+  errors.forEach(([field,text],i)=>fieldError(field,text,i===0));
+  return !errors.length;
+}
+
+function updateSelections(section){
+  if(section!=="wifi"&&section!=="z") return;
+  const value=$(section==="wifi"?"ssid":"zIp").value;
+  $(section+"Results").querySelectorAll("button").forEach(button=>{
+    button.setAttribute("aria-pressed",String(button._value===value));
+  });
+}
+
+function edited(section){
+  clearErrors(section);
+  message(section+"Message");
+  if(section==="wifi") updateWifiControls();
+  if(section==="board") updateBoardControls();
+  updateSelections(section);
+  updateDirty(section);
+}
+
+let previousSsid="";
+function changeSsid(value,selection=false){
+  if(value!==previousSsid){
+    resetPassword("wifiPassword");
+    $("openNetwork").checked=value===config.wifi.ssid&&!!value&&!config.wifi.tieneClave;
+    previousSsid=value;
+  }
+  if(selection) $("ssid").value=value;
+  edited("wifi");
+}
+
+$("zCentral").addEventListener("change",()=>{
+  const value=$("zCentral").value;
+  if(value==="nueva"){
+    centrales.push({nombre:centrales.some(c=>c.nombre==="Z21 negra")?"Z21":"Z21 negra",ip:""});
+    central=centrales.length-1;
+  }else central=Number(value);
+  pintaCentral();
+  ajustaCable();
+  edited("z");
+  if(value==="nueva") $("zIp").focus();
+});
+$("zRemove").addEventListener("click",()=>{
+  centrales.splice(central,1);
+  central=Math.max(0,centrales.findIndex(c=>c.ip===config.z21.ip));
+  pintaCentral();
+  ajustaCable();
+  edited("z");
+});
+$("zName").addEventListener("input",cambiaCentral);
+$("zIp").addEventListener("input",cambiaCentral);
+$("ssid").addEventListener("input",()=>changeSsid($("ssid").value));
+$("openNetwork").addEventListener("change",()=>{
+  if($("openNetwork").checked) resetPassword("wifiPassword");
+  edited("wifi");
+});
+$("removeWeb").addEventListener("change",()=>{
+  if($("removeWeb").checked) resetPassword("webPassword");
+  edited("board");
+});
+for(const [id,section] of [
+  ["wifiActive","wifi"],["wifiPassword","wifi"],
+  ["ethIp","z"],["mask","z"],
+  ["name","board"],["webPassword","board"],["adminPassword","board"]
+]){
+  $(id).addEventListener("input",()=>edited(section));
+}
+
+function applyPatch(patch){
+  if(own(patch,"nombre")) config.nombre=patch.nombre;
+  if(own(patch,"claveWeb")) config.tieneClaveWeb=patch.claveWeb!=="";
+  if(own(patch,"claveAdmin")) config.tieneClaveAdmin=true;
+  if(patch.wifi){
+    for(const key of ["activo","ssid"]){
+      if(own(patch.wifi,key)) config.wifi[key]=patch.wifi[key];
+    }
+    if(own(patch.wifi,"clave")) config.wifi.tieneClave=patch.wifi.clave!=="";
+  }
+  if(patch.cable) Object.assign(config.cable,patch.cable);
+  if(patch.z21) Object.assign(config.z21,patch.z21);
+  if(patch.centrales) config.centrales=patch.centrales;
+}
+
+async function save(section){
+  if(saving||actionPending||restarting||!dirty(section)) return;
+  clearErrors(section);
+  message(section+"Message");
+  if(!validate(section)) return;
+  const patch=patchFor(section);
+  if(!Object.keys(patch).length) return;
+  saving=true;
+  $(section+"Fields").disabled=true;
+  updateButtons();
+  message(section+"Message","Guardando…");
+  let failure=null;
+  try{
+    const result=await api("/api/config",{method:"PUT",body:patch,timeout:15000});
+    if(result.ok!==true) throw new ApiError("No se ha podido confirmar que los ajustes se hayan guardado.");
+    applyPatch(patch);
+    loadSection(section);
+    if(section==="wifi") previousSsid=config.wifi.ssid;
+    pendingRestart=pendingRestart||result.reiniciar===true;
+    updateRestartNotice();
+    let text="Ajustes guardados.";
+    if(result.reiniciar) text+=" Reinicia la placa para aplicarlos.";
+    if(own(patch,"claveWeb")&&config.tieneClaveWeb)
+      text+=" Si el navegador solicita acceso, usa «tren» y la nueva clave.";
+    if(own(patch,"claveAdmin"))
+      text+=" Para cambiar los ajustes, entra desde ahora como «cybermode» con la clave nueva.";
+    message(section+"Message",text,"success");
+  }catch(error){
+    failure=error;
+  }finally{
+    saving=false;
+    $(section+"Fields").disabled=false;
+    updateButtons();
+  }
+  if(failure){
+    if(failure.status===400&&fieldError(failure.field,failure.message)){
+      message(section+"Message","Revisa el campo indicado.","error");
+    }else{
+      message(section+"Message",errorText(failure),"error");
+    }
+  }
+}
+
+sections.forEach(section=>{
+  $(section+"Form").addEventListener("submit",event=>{
+    event.preventDefault();
+    save(section);
+  });
+});
+
+function numberWithUnit(value,decimals,unit){
+  if(typeof value!=="number"||!Number.isFinite(value)) return "—";
+  return value.toLocaleString("es-ES",{
+    minimumFractionDigits:decimals,
+    maximumFractionDigits:decimals
+  })+" "+unit;
+}
+
+function size(mb){
+  return mb<1024?Math.round(mb||0)+" MB":(mb/1024).toLocaleString("es-ES",{maximumFractionDigits:1})+" GB";
+}
+
+function duration(seconds){
+  if(!Number.isFinite(seconds)||seconds<0) return "—";
+  const s=Math.floor(seconds);
+  const days=Math.floor(s/86400);
+  const hours=Math.floor(s%86400/3600);
+  const minutes=Math.floor(s%3600/60);
+  if(days) return days+" d "+hours+" h";
+  if(hours) return hours+" h "+minutes+" min";
+  if(minutes) return minutes+" min "+s%60+" s";
+  return s+" s";
+}
+
+function timeString(time){
+  return new Date(time).toLocaleTimeString("es-ES",{
+    hour:"2-digit",minute:"2-digit",second:"2-digit"
+  });
+}
+
+// El refresco solo modifica los indicadores de estado. Los formularios se
+// rellenan al cargar la configuración y al guardar su propia sección.
+function renderStatus(data){
+  const {cable,wifi,z21,puntoAcceso:ap}=data;
+  if(!cable||!wifi||!z21||!ap) throw new ApiError("El estado recibido está incompleto.");
+  lastCable=!!cable.enlace;
+  putText("deviceName",data.nombre?data.nombre+".local":"Tren");
+  badge("cableBadge",lastCable?"Con enlace":"Sin enlace",lastCable?"good":"bad");
+  putText("cableIp",cable.ip);
+  putText("cableMac",cable.mac);
+  $("cableWarning").hidden=lastCable;
+
+  badge("wifiBadge",wifi.conectado?"Conectada":"Desconectada",wifi.conectado?"good":"warn");
+  putText("wifiName",wifi.ssid);
+  putText("wifiIp",wifi.conectado?wifi.ip:null);
+  putText("wifiSignal",wifi.conectado?numberWithUnit(wifi.senal,0,"dBm"):null);
+  $("wifiWarning").hidden=!wifi.error;
+  $("wifiWarning").textContent=wifi.error||"";
+
+  $("apNotice").hidden=!ap.activo;
+  putText("apName",ap.ssid);
+  putText("apIp",ap.ip);
+
+  wifiAhora=wifi.conectado&&wifi.ip?parseIp(wifi.ip):null;
+  const responding=!!z21.responde;
+  badge("zBadge",responding?"Responde":"Sin respuesta",responding?"good":"warn");
+  putText("zModel",z21.modelo);
+  putText("zAddress",z21.ip);
+  const track={
+    encendida:"Encendida",
+    apagada:"Apagada",
+    parada:"Parada",
+    cortocircuito:"Cortocircuito",
+    programacion:"Programación",
+    desconocida:"Desconocida"
+  };
+  putText("zTrack",responding&&own(track,z21.via)?track[z21.via]:"Desconocida");
+  $("zTrack").classList.toggle("error-text",responding&&z21.via==="cortocircuito");
+  putText("voltage",responding?numberWithUnit(z21.tensionV,1,"V"):null);
+  putText("current",responding?numberWithUnit(z21.corrienteA,2,"A"):null);
+  putText("temperature",responding?numberWithUnit(z21.temperaturaC,0,"°C"):null);
+  $("zLast").hidden=responding;
+  $("zLast").textContent=z21.hace==null?
+    "La central aún no ha respondido.":
+    "Última respuesta hace "+duration(z21.hace/1000)+".";
+  running=(data.version||"—")+(data.fecha?" del "+data.fecha:"");
+  putText("version","Tren · v"+running);
+  putText("programNow",running);
+  if(!checkNews.done){checkNews.done=true;checkNews(false)}
+  card=data.tarjeta||{hay:false};
+  $("cardText").textContent=card.lista?
+    size(card.usadoMB)+" usados de "+size(card.totalMB)+".":
+    card.hay?"Hay una tarjeta, pero no se puede leer: necesita formato.":"No hay ninguna tarjeta puesta.";
+  $("cardFormat").disabled=!card.hay||saving||actionPending||restarting;
+  lastSuccess=Date.now();
+  $("lastUpdate").textContent="Actualizado a las "+timeString(lastSuccess);
+  $("connectionError").hidden=true;
+}
+
+function scheduleStatus(wait=2000){
+  clearTimeout(statusTimer);
+  if(!ready||document.hidden||restarting||authBlocked) return;
+  statusTimer=setTimeout(refreshStatus,wait);
+}
+
+async function refreshStatus(){
+  if(statusBusy||!ready||document.hidden||restarting||authBlocked) return;
+  clearTimeout(statusTimer);
+  statusBusy=true;
+  $("retryStatus").disabled=true;
+  const started=Date.now();
+  const controller=new AbortController();
+  statusController=controller;
+  try{
+    const data=await api("/api/estado",{
+      controller,
+      timeout:5500,
+      skip:()=>document.hidden||restarting||controller.signal.aborted
+    });
+    if(!document.hidden&&!restarting) renderStatus(data);
+  }catch(error){
+    if(!document.hidden&&!restarting&&statusController===controller){
+      authBlocked=error.status===401;
+      $("connectionText").textContent=authBlocked?
+        errorText(error)+" Pulsa «Reintentar» para identificarte.":
+        "La placa no responde. Se volverá a intentar automáticamente. Los datos mostrados pueden estar desactualizados.";
+      $("connectionError").hidden=false;
+      $("lastUpdate").textContent=lastSuccess?
+        "Últimos datos · "+timeString(lastSuccess):"Sin conexión";
+    }
+  }finally{
+    if(statusController===controller) statusController=null;
+    statusBusy=false;
+    $("retryStatus").disabled=false;
+    scheduleStatus(Math.max(0,2000-(Date.now()-started)));
+  }
+}
+
+$("retryStatus").addEventListener("click",()=>{
+  authBlocked=false;
+  scheduleStatus(0);
+});
+
+function icon(name){
+  const ns="http://www.w3.org/2000/svg";
+  const svg=document.createElementNS(ns,"svg");
+  const use=document.createElementNS(ns,"use");
+  svg.setAttribute("aria-hidden","true");
+  use.setAttribute("href","#i-"+name);
+  svg.append(use);
+  return svg;
+}
+
+function renderResults(key,data){
+  const list=$(key+"Results");
+  list.replaceChildren();
+  const wifi=key==="wifi";
+  let items=[];
+  if(wifi){
+    const unique=new Map();
+    for(const network of Array.isArray(data.redes)?data.redes:[]){
+      if(typeof network?.ssid!=="string"||!network.ssid) continue;
+      const old=unique.get(network.ssid);
+      if(!old||network.senal>old.senal) unique.set(network.ssid,network);
+    }
+    items=[...unique.values()].sort((a,b)=>b.senal-a.senal).slice(0,30);
+  }else{
+    const unique=new Map();
+    for(const central of Array.isArray(data.centrales)?data.centrales:[]){
+      if(typeof central?.ip==="string"&&parseIp(central.ip)!==null)
+        unique.set(central.ip,central);
+    }
+    items=[...unique.values()];
+  }
+  for(const item of items){
+    const li=document.createElement("li");
+    const button=document.createElement("button");
+    const title=document.createElement("bdi");
+    const info=document.createElement("span");
+    const value=wifi?item.ssid:item.ip;
+    button.type="button";
+    button._value=value;
+    title.className="result-name";
+    // Los SSID proceden de emisores desconocidos y se insertan solo como texto.
+    title.textContent=value;
+    info.className="result-info";
+    if(wifi){
+      const label=document.createElement("span");
+      label.className="sr-only";
+      label.textContent=item.abierta?"Red abierta":"Red protegida";
+      const strength=document.createElement("span");
+      strength.textContent=numberWithUnit(item.senal,0,"dBm");
+      info.append(icon(item.abierta?"open":"lock"),label,strength);
+    }else{
+      info.textContent=item.serie?"Serie "+item.serie:"Contesta por el cable";
+    }
+    button.append(title,info);
+    button.addEventListener("click",()=>{
+      if(wifi){
+        changeSsid(value,true);
+        if(!item.abierta&&$("openNetwork").checked){
+          $("openNetwork").checked=false;
+          edited("wifi");
+        }
+        if(item.abierta){
+          message("wifiScanMessage","Red seleccionada. Si quieres conectarte sin clave, marca «Red abierta».");
+          $("openNetwork").focus();
+        }else{
+          message("wifiScanMessage","Red seleccionada.");
+          if(value!==config.wifi.ssid||!config.wifi.tieneClave) $("wifiPassword").focus();
+        }
+      }else{
+        $("zIp").value=value;
+        cambiaCentral();
+        message("zScanMessage","Central seleccionada. Guarda los ajustes para aplicar esta dirección.");
+        $("zIp").focus();
+      }
+    });
+    li.append(button);
+    list.append(li);
+  }
+  updateSelections(key);
+  return items.length;
+}
+
+function finishScan(key,text,kind=""){
+  const scan=scans[key];
+  clearTimeout(scan.timer);
+  scan.active=false;
+  scan.busy=false;
+  message(key+"ScanMessage",text,kind);
+  updateButtons();
+}
+
+function scheduleScan(key,delay=900){
+  const scan=scans[key];
+  clearTimeout(scan.timer);
+  if(!scan.active||document.hidden||restarting) return;
+  scan.timer=setTimeout(()=>pollScan(key),delay);
+}
+
+async function pollScan(key){
+  const scan=scans[key];
+  if(!scan.active||scan.busy||document.hidden||restarting) return;
+  scan.busy=true;
+  try{
+    const data=await api(scan.read,{skip:()=>document.hidden||restarting||!scan.active});
+    if(!scan.active||restarting) return;
+    if(data.buscando){
+      if(Date.now()-scan.started>(key==="z"?240000:120000)){
+        finishScan(key,"La búsqueda está tardando demasiado. Vuelve a intentarlo.","error");
+        return;
+      }
+      scheduleScan(key);
+    }else{
+      const count=renderResults(key,data);
+      let result;
+      if(key==="wifi"){
+        result=count?count+(count===1?" red encontrada.":" redes encontradas.")+" Elige una red.":
+          "No se han encontrado redes. Puedes escribir el nombre manualmente.";
+      }else{
+        result=count?count+(count===1?" central encontrada.":" centrales encontradas.")+" Elige una central.":
+          lastCable===false?"Sin enlace de cable. Comprueba la conexión de la Z21.":
+          "No contesta ninguna central por el cable. Mira que esté encendida.";
+      }
+      finishScan(key,result);
+    }
+  }catch(error){
+    if(error.name==="AbortError"&&document.hidden) return;
+    if(!restarting) finishScan(key,errorText(error),"error");
+  }finally{
+    scan.busy=false;
+    if(scan.active&&!document.hidden&&!restarting) scheduleScan(key);
+  }
+}
+
+async function startScan(key){
+  const scan=scans[key];
+  if(scan.active||saving||actionPending||restarting) return;
+  if(key==="z"&&lastCable===false){
+    message("zScanMessage","Sin enlace de cable. Conecta la Z21 a la placa antes de buscar.","error");
+    return;
+  }
+  scan.active=true;
+  scan.busy=true;
+  scan.started=Date.now();
+  $(key+"Results").replaceChildren();
+  updateButtons();
+  message(key+"ScanMessage",key==="wifi"?
+    "Buscando redes WiFi cercanas…":"Buscando la central por el cable. Puede tardar hasta dos minutos…");
+  try{
+    await api(scan.start,{method:"POST"});
+    scan.busy=false;
+    scheduleScan(key,650);
+  }catch(error){
+    finishScan(key,errorText(error),"error");
+  }
+}
+
+$("wifiSearch").addEventListener("click",()=>startScan("wifi"));
+$("zSearch").addEventListener("click",()=>startScan("z"));
+
+function crc32(bytes){
+  let crc=~0;
+  for(const byte of bytes){
+    crc^=byte;
+    for(let i=0;i<8;i++) crc=crc>>>1^(crc&1?0xedb88320:0);
+  }
+  return ~crc>>>0;
+}
+
+// El archivo puede venir dentro de un .zip: la web de socios no admite .bin.
+async function unzip(bytes){
+  const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+  let end=bytes.length-22;
+  while(end>=0&&view.getUint32(end,true)!==0x06054b50) end--;
+  if(end<0) throw new ApiError("El archivo .zip está dañado.");
+  let at=view.getUint32(end+16,true);
+  for(let i=view.getUint16(end+10,true);i>0;i--){
+    if(view.getUint32(at,true)!==0x02014b50) break;
+    const long=view.getUint16(at+28,true);
+    const name=new TextDecoder().decode(bytes.subarray(at+46,at+46+long));
+    if(name.endsWith(".bin")&&!name.startsWith("__MACOSX")){
+      const local=view.getUint32(at+42,true);
+      const from=local+30+view.getUint16(local+26,true)+view.getUint16(local+28,true);
+      const data=bytes.subarray(from,from+view.getUint32(at+20,true));
+      const plain=view.getUint16(at+10,true)===0?data:new Uint8Array(await new Response(
+        new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer());
+      if(crc32(plain)!==view.getUint32(at+16,true)) throw new ApiError("El archivo .zip está dañado.");
+      return plain;
+    }
+    at+=46+long+view.getUint16(at+30,true)+view.getUint16(at+32,true);
+  }
+  throw new ApiError("Dentro del .zip no hay ningún programa.");
+}
+
+async function readProgram(file){
+  if(file.size>25e6) throw new ApiError("Ese archivo es demasiado grande para ser un programa de Tren.");
+  let bytes=new Uint8Array(await file.arrayBuffer());
+  if(bytes[0]===0x50&&bytes[1]===0x4b){
+    try{bytes=await unzip(bytes)}catch(error){
+      throw error instanceof ApiError?error:new ApiError("No se ha podido abrir el .zip.");
+    }
+  }
+  const text=(from,long)=>new TextDecoder().decode(bytes.subarray(from,from+long)).split("\0")[0];
+  if(bytes.length<336||bytes[0]!==0xe9||text(288,8)!=="TREN-FW1")
+    throw new ApiError("Ese archivo no es un programa de Tren.");
+  return {bytes,version:text(296,16),fecha:text(312,24)};
+}
+
+// Versiones nuevas: las busca y las baja el navegador, no la placa. version.json dice cuál es la última.
+const NEWS="https://raw.githubusercontent.com/CyberMODE/tren-z21-web/main/";
+let news=null;
+const newer=(a,b)=>{
+  const [x,y]=[a,b].map(v=>v.split(".").map(Number));
+  for(let i=0;i<3;i++) if(x[i]!==y[i]) return x[i]>y[i];
+  return false;
+};
+
+async function checkNews(asked){
+  const current=running.split(" del ")[0];
+  if(!/^\d+\.\d+\.\d+$/.test(current)) return;
+  const button=$("newsCheck");
+  button.disabled=true;
+  if(asked) message("maintenanceMessage","Buscando…");
+  try{
+    const answer=await fetch(NEWS+"version.json",{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(10000)});
+    if(!answer.ok) throw 0;
+    const data=await answer.json();
+    if(!/^\d+\.\d+\.\d+$/.test(data.version)||!/^[\w.-]+\.zip$/.test(data.archivo)) throw 0;
+    news=newer(data.version,current)?data:null;
+    $("newsRow").hidden=!news;
+    if(news){
+      $("newsTitle").textContent="Hay una versión nueva: la "+news.version;
+      $("newsList").replaceChildren(...(Array.isArray(news.novedades)?news.novedades:[]).slice(0,12).map(t=>{
+        const item=document.createElement("li");item.textContent=String(t).slice(0,300);return item}));
+    }
+    if(asked) message("maintenanceMessage",news?"":"Ya tienes la última versión.");
+  }catch(error){
+    if(asked) message("maintenanceMessage","No se ha podido mirar si hay una versión nueva. Hace falta internet.","error");
+  }finally{button.disabled=false}
+}
+
+$("newsCheck").addEventListener("click",()=>checkNews(true));
+$("newsGet").addEventListener("click",async()=>{
+  if(!news) return;
+  $("newsGet").disabled=true;
+  message("maintenanceMessage","Descargando la "+news.version+"…");
+  try{
+    const answer=await fetch(NEWS+news.archivo,{cache:"no-store",credentials:"omit",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(120000)});
+    if(!answer.ok) throw new ApiError("No se ha podido descargar la versión nueva.");
+    const got=await readProgram(await answer.blob());
+    if(got.version!==news.version) throw new ApiError("El archivo descargado no es la versión "+news.version+".");
+    program=got;
+    message("maintenanceMessage");
+    askAction("program");
+  }catch(error){
+    message("maintenanceMessage",error instanceof ApiError?error.message:"No se ha podido descargar la versión nueva.","error");
+  }finally{$("newsGet").disabled=false}
+});
+
+$("copySave").addEventListener("click",async()=>{
+  $("copySave").disabled=true;
+  try{
+    const circuitos=[];
+    for(const t of (await api("/api/tracks")).tracks) circuitos.push(await api("/api/tracks?id="+encodeURIComponent(t.id)));
+    if(!circuitos.length) throw new ApiError("No hay ningún circuito guardado en la placa.");
+    const link=document.createElement("a");
+    link.href=URL.createObjectURL(new Blob([JSON.stringify({tren:1,fecha:new Date().toISOString(),circuitos},null,1)],{type:"application/json"}));
+    link.download="tren-circuitos-"+new Date().toISOString().slice(0,10)+".json";
+    link.click();
+    setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+    message("maintenanceMessage",circuitos.length===1?"Copia de 1 circuito.":"Copia de "+circuitos.length+" circuitos.");
+  }catch(error){
+    message("maintenanceMessage",error instanceof ApiError?error.message:"No se ha podido hacer la copia.","error");
+  }finally{$("copySave").disabled=false}
+});
+
+let copy=null;   // copia leída, a la espera de la segunda pulsación
+$("copyPick").addEventListener("click",async()=>{
+  if(!copy) return $("copyFile").click();
+  const list=copy;
+  copy=null;
+  $("copyPick").disabled=true;
+  let done=0;
+  try{
+    for(const c of list){await api("/api/tracks",{method:"PUT",body:c});done++}
+    message("maintenanceMessage",done===1?"1 circuito recuperado.":done+" circuitos recuperados.");
+  }catch(error){
+    message("maintenanceMessage","Recuperados "+done+" de "+list.length+". "+(error instanceof ApiError?error.message:""),"error");
+  }finally{$("copyPick").disabled=false;$("copyPick").textContent="Recuperar copia"}
+});
+$("copyFile").addEventListener("change",async()=>{
+  const file=$("copyFile").files[0];
+  $("copyFile").value="";
+  if(!file) return;
+  try{
+    const data=file.size<1e6?JSON.parse(await file.text()):null;
+    if(data?.tren!==1||!Array.isArray(data.circuitos)||!data.circuitos.length||data.circuitos.length>20||
+      !data.circuitos.every(c=>c&&typeof c.id==="string"&&typeof c.nombre==="string"&&typeof c.base==="string")) throw 0;
+    copy=data.circuitos;
+    $("copyPick").textContent="Sustituir circuitos";
+    message("maintenanceMessage","La copia trae "+copy.map(c=>"«"+c.nombre+"»").join(", ")+". Sustituirá a los que tengan el mismo identificador. Pulsa «Sustituir circuitos» para seguir.");
+  }catch(error){
+    message("maintenanceMessage","Ese archivo no es una copia de los circuitos de Tren.","error");
+  }
+});
+
+$("log").addEventListener("toggle",async()=>{
+  if(!$("log").open) return;
+  try{
+    const data=await api("/api/registro"),start=Date.now()-data.ahoraS*1000;
+    $("logPeaks").textContent="Máximos: "+numberWithUnit(data.corrienteMaximaA,2,"A")+" en la vía, "+numberWithUnit(data.temperaturaMaximaC,0,"°C")+
+      " en la Z21 y "+numberWithUnit(data.atascoMaximoMs/1000,1,"s")+" sin atender la web.";
+    $("logList").replaceChildren(...data.avisos.map(a=>{
+      const item=document.createElement("li");
+      item.textContent=new Date(start+a.s*1000).toLocaleString("es-ES",{weekday:"short",hour:"2-digit",minute:"2-digit",second:"2-digit"})+" · "+a.texto;
+      return item}));
+  }catch(error){$("logPeaks").textContent=error instanceof ApiError?error.message:"No se han podido leer los avisos."}
+});
+
+$("programPick").addEventListener("click",()=>$("programFile").click());
+$("programFile").addEventListener("change",async()=>{
+  const file=$("programFile").files[0];
+  $("programFile").value="";
+  if(!file) return;
+  message("maintenanceMessage");
+  try{
+    program=await readProgram(file);
+    askAction("program");
+  }catch(error){
+    message("maintenanceMessage",error instanceof ApiError?error.message:"No se ha podido leer el archivo.","error");
+  }
+});
+
+// Sube el programa. Va por XMLHttpRequest porque fetch no dice cuánto lleva enviado.
+function sendProgram(bytes,progress){
+  const run=()=>new Promise((resolve,reject)=>{
+    const xhr=new XMLHttpRequest();
+    xhr.open("POST","/api/programa");
+    xhr.timeout=240000;
+    xhr.setRequestHeader("X-Tren","1");
+    xhr.setRequestHeader("Content-Type","application/octet-stream");
+    xhr.upload.onprogress=event=>progress(event.loaded/event.total);
+    xhr.onload=()=>{
+      let data=null;
+      try{data=JSON.parse(xhr.responseText)}catch{}
+      if(xhr.status===200&&data?.ok) resolve();
+      else reject(new ApiError(data?.error||"La placa no ha aceptado el programa ("+xhr.status+").",xhr.status));
+    };
+    xhr.onerror=xhr.ontimeout=()=>reject(new ApiError("Se ha cortado el envío. La placa sigue con el programa de antes."));
+    xhr.send(bytes);
+  });
+  const task=requestQueue.then(run,run);
+  requestQueue=task.catch(()=>{});
+  return task;
+}
+
+async function waitProgram(wanted){
+  const limit=Date.now()+120000;
+  await new Promise(done=>setTimeout(done,5000));
+  while(Date.now()<limit){
+    try{
+      const data=await api("/api/estado",{timeout:5000});
+      return data.version+" del "+data.fecha===wanted;
+    }catch(error){
+      if(error.status===401) return null;
+    }
+    await new Promise(done=>setTimeout(done,2000));
+  }
+  return null;
+}
+
+async function updateProgram(){
+  const wanted=program.version+" del "+program.fecha;
+  actionPending=true;
+  updateButtons();
+  $("confirmAction").disabled=$("cancelAction").disabled=true;
+  $("confirmError").textContent="";
+  $("confirmAction").textContent="Enviando… 0 %";
+  stopPolling();
+  try{
+    await sendProgram(program.bytes,part=>{
+      $("confirmAction").textContent=part<1?"Enviando… "+Math.floor(part*100)+" %":"Comprobando…";
+    });
+  }catch(error){
+    $("confirmError").textContent=errorText(error);
+    $("confirmAction").textContent="Actualizar";
+    $("confirmAction").disabled=$("cancelAction").disabled=false;
+    actionPending=false;
+    updateButtons();
+    scheduleStatus();
+    return;
+  }
+  restarting=true;
+  allowExit=true;
+  $("confirmDialog").close();
+  $("app").hidden=true;
+  $("bootPanel").hidden=false;
+  $("bootRetry").hidden=true;
+  $("bootTitle").textContent="Arrancando el programa nuevo…";
+  $("bootText").textContent="Tarda medio minuto. No desenchufes la placa.";
+  $("deviceName").textContent="Reiniciando…";
+  window.scrollTo(0,0);
+  const good=await waitProgram(wanted);
+  putText("deviceName",location.host);
+  $("bootTitle").textContent=good?"Programa actualizado":good===false?"La placa sigue con el programa de antes":"La placa tarda en volver";
+  $("bootText").textContent=good?"Ya lleva la versión "+wanted+".":
+    good===false?"El nuevo no ha arrancado bien y ha vuelto al anterior, que funciona como siempre.":
+    "Comprueba que estás en la misma WiFi que la placa y vuelve a conectar.";
+  $("bootRetry").textContent="Volver a conectar";
+  $("bootRetry").hidden=false;
+}
+
+$("cardFormat").addEventListener("click",()=>askAction("card"));
+
+async function formatCard(){
+  actionPending=true;
+  updateButtons();
+  $("confirmAction").disabled=$("cancelAction").disabled=$("confirmInput").disabled=true;
+  $("confirmAction").textContent="Formateando…";
+  try{
+    await api("/api/tarjeta/formatear",{method:"POST",body:{confirmar:"BORRAR"},timeout:60000});
+    $("confirmDialog").close();
+    message("maintenanceMessage","Tarjeta formateada y vacía.","success");
+  }catch(error){
+    $("confirmError").textContent=errorText(error);
+    $("confirmAction").textContent="Formatear";
+    $("confirmAction").disabled=false;
+  }finally{
+    $("cancelAction").disabled=$("confirmInput").disabled=false;
+    actionPending=false;
+    updateButtons();
+  }
+}
+
+function askAction(type){
+  if(saving||actionPending||restarting) return;
+  action=type;
+  $("cancelAction").disabled=$("confirmInput").disabled=false;
+  if(type==="program"||type==="card"){
+    const borra=type==="card";
+    $("confirmTitle").textContent=borra?"¿Formatear la tarjeta microSD?":"¿Actualizar el programa?";
+    $("confirmText").textContent=borra?
+      "Se borrará todo lo que tiene ("+(card.lista?size(card.usadoMB)+" usados":"no se puede leer")+"). No se puede deshacer.":
+      "Vas a poner la versión "+program.version+" del "+program.fecha+". Ahora tienes la "+running+"."+
+      (running.split(" del ")[1]>program.fecha?" Ojo: la que has elegido es más antigua.":"")+
+      " Se conservan los ajustes y, si la nueva no arranca bien, la placa vuelve sola a la de ahora.";
+    $("discardWarning").hidden=borra||!hasChanges();
+    $("confirmField").hidden=!borra;
+    $("confirmInput").value="";
+    $("confirmError").textContent="";
+    $("confirmAction").textContent=borra?"Formatear":"Actualizar";
+    $("confirmAction").className=borra?"danger solid":"primary";
+    $("confirmAction").disabled=borra;
+    $("confirmDialog").showModal();
+    (borra?$("confirmInput"):$("cancelAction")).focus();
+    return;
+  }
+  const factory=type==="factory";
+  $("confirmTitle").textContent=factory?"¿Borrar todos los ajustes?":"¿Reiniciar la placa?";
+  $("confirmText").textContent=factory?
+    "Se perderán la configuración de red y las claves guardadas. La placa se reiniciará con los valores de fábrica. Esta acción no se puede deshacer.":
+    "La conexión se interrumpirá unos instantes. Después podrás acceder desde la WiFi de casa en "+address(config.nombre)+".";
+  $("discardWarning").hidden=!hasChanges();
+  $("confirmField").hidden=!factory;
+  $("confirmInput").value="";
+  $("confirmError").textContent="";
+  $("confirmAction").textContent=factory?"Borrar ajustes":"Reiniciar";
+  $("confirmAction").className=factory?"danger solid":"primary";
+  $("confirmAction").disabled=factory;
+  $("confirmDialog").showModal();
+  (factory?$("confirmInput"):$("cancelAction")).focus();
+}
+
+$("restart").addEventListener("click",()=>askAction("restart"));
+$("restartNow").addEventListener("click",()=>askAction("restart"));
+$("factory").addEventListener("click",()=>askAction("factory"));
+$("cancelAction").addEventListener("click",()=>$("confirmDialog").close());
+$("confirmInput").addEventListener("input",()=>{
+  $("confirmAction").disabled=$("confirmInput").value!=="BORRAR";
+  $("confirmError").textContent="";
+});
+$("confirmDialog").addEventListener("cancel",event=>{
+  if(actionPending) event.preventDefault();
+});
+
+function stopPolling(){
+  clearTimeout(statusTimer);
+  if(statusController){
+    const controller=statusController;
+    statusController=null;
+    controller.abort();
+  }
+  for(const scan of Object.values(scans)) clearTimeout(scan.timer);
+}
+
+$("confirmForm").addEventListener("submit",async event=>{
+  event.preventDefault();
+  if(actionPending||saving||restarting) return;
+  if(action==="program") return updateProgram();
+  if(action==="card") return $("confirmInput").value==="BORRAR"&&formatCard();
+  const factory=action==="factory";
+  if(factory&&$("confirmInput").value!=="BORRAR"){
+    $("confirmError").textContent="Escribe BORRAR exactamente como se indica.";
+    $("confirmInput").focus();
+    return;
+  }
+  actionPending=true;
+  $("confirmAction").disabled=true;
+  $("cancelAction").disabled=true;
+  $("confirmInput").disabled=true;
+  $("confirmError").textContent="";
+  $("confirmAction").textContent=factory?"Borrando…":"Reiniciando…";
+  updateButtons();
+  try{
+    await api(factory?"/api/fabrica":"/api/reiniciar",{
+      method:"POST",
+      body:factory?{confirmar:"BORRAR"}:undefined,
+      timeout:12000
+    });
+    restarting=true;
+    allowExit=true;
+    stopPolling();
+    $("confirmDialog").close();
+    $("app").hidden=true;
+    $("bootPanel").hidden=false;
+    $("bootTitle").textContent=factory?"Ajustes borrados":"Reiniciando la placa…";
+    $("deviceName").textContent="Reiniciando…";
+    $("bootRetry").hidden=true;
+    const text=$("bootText");
+    text.replaceChildren();
+    if(factory){
+      text.textContent="Espera a que aparezca la red Tren-XXXX. Consulta su nueva clave por el puerto serie USB y abre http://192.168.4.1 al conectarte.";
+    }else{
+      text.append("Espera unos segundos y vuelve a abrir ");
+      const link=document.createElement("a");
+      link.href=address(config.nombre);
+      link.textContent=link.href.replace(/\/$/,"");
+      text.append(link," desde la WiFi de casa. Si estás en el punto de acceso, vuelve a conectarte a su red.");
+    }
+    $("bootRetry").textContent="Volver a conectar";
+    setTimeout(()=>{$("bootRetry").hidden=false},4500);
+    window.scrollTo(0,0);
+  }catch(error){
+    $("confirmError").textContent=errorText(error)+" Comprueba el estado antes de repetir la operación.";
+    $("confirmAction").textContent=factory?"Borrar ajustes":"Reiniciar";
+    $("confirmAction").disabled=false;
+    $("cancelAction").disabled=false;
+    $("confirmInput").disabled=false;
+  }finally{
+    actionPending=false;
+    updateButtons();
+  }
+});
+
+let enter=false;       // se ha pedido entrar como administrador
+
+async function initialize(){
+  if(loading||ready||document.hidden||restarting) return;
+  loading=true;
+  clearTimeout(bootTimer);
+  $("bootRetry").hidden=true;
+  $("bootTitle").textContent="Conectando con la placa…";
+  $("bootText").textContent="Leyendo los ajustes guardados.";
+  try{
+    const access=await api("/api/acceso");
+    if(access.pideClave){
+      $("bootTitle").textContent="Acceso protegido";
+      $("bootText").textContent="Cuando el navegador lo pida, entra como «tren» o como «cybermode», con su clave.";
+    }
+    const me=await api("/api/yo",{timeout:access.pideClave?120000:8000});
+    if(!me.administra&&!enter){
+      ready=true;
+      $("app").classList.add("driver");
+      $("bootTitle").textContent="Ajustes";
+      $("bootText").textContent="Los ajustes los cambia quien administra: entra con el usuario «cybermode» y su clave.";
+      $("bootRetry").textContent="Entrar como administrador";
+      $("bootRetry").hidden=false;
+      $("app").hidden=false;
+      putText("deviceName",location.host);
+      scheduleStatus(0);
+      return;
+    }
+    const data=await api("/api/config",{timeout:120000});
+    $("app").classList.remove("driver");
+    if(!data.wifi||!data.cable||!data.z21||typeof data.nombre!=="string")
+      throw new ApiError("La configuración recibida está incompleta.");
+    config={
+      nombre:data.nombre,
+      cable:{ip:data.cable.ip,mascara:data.cable.mascara},
+      z21:{ip:data.z21.ip},
+      centrales:Array.isArray(data.centrales)&&data.centrales.some(c=>c.ip===data.z21.ip)?
+        data.centrales.map(c=>({nombre:String(c.nombre),ip:String(c.ip)})):[{nombre:"z21 start",ip:data.z21.ip}],
+      wifi:{
+        activo:!!data.wifi.activo,
+        ssid:data.wifi.ssid||"",
+        tieneClave:!!data.wifi.tieneClave
+      },
+      tieneClaveWeb:!!data.tieneClaveWeb,
+      tieneClaveAdmin:!!data.tieneClaveAdmin
+    };
+    previousSsid=config.wifi.ssid;
+    sections.forEach(loadSection);
+    updateRestartNotice();
+    updateButtons();
+    ready=true;
+    $("bootPanel").hidden=true;
+    $("app").hidden=false;
+    putText("deviceName",config.nombre+".local");
+    scheduleStatus(0);
+  }catch(error){
+    const auth=error.status===401;
+    $("bootTitle").textContent=auth?"Acceso protegido":"No se puede conectar con la placa";
+    $("bootText").textContent=errorText(error)+(auth?"":" Se reintentará automáticamente.");
+    $("bootRetry").hidden=false;
+    $("deviceName").textContent="Sin conexión";
+    if(!auth&&!document.hidden) bootTimer=setTimeout(initialize,5000);
+  }finally{
+    loading=false;
+  }
+}
+
+$("bootRetry").addEventListener("click",()=>{
+  if(restarting) location.reload();
+  else{
+    enter=$("app").classList.contains("driver");
+    if(enter) ready=false;
+    initialize();
+  }
+});
+
+window.addEventListener("beforeunload",event=>{
+  if(!allowExit&&hasChanges()){
+    event.preventDefault();
+    event.returnValue="";
+  }
+});
+
+document.addEventListener("visibilitychange",()=>{
+  if(document.hidden){
+    clearTimeout(bootTimer);
+    stopPolling();
+  }else if(!restarting){
+    if(!ready) initialize();
+    else{
+      scheduleStatus(0);
+      for(const key of Object.keys(scans)){
+        if(scans[key].active) scheduleScan(key,0);
+      }
+    }
+  }
+});
+
+window.addEventListener("pageshow",event=>{
+  if(event.persisted&&!restarting){
+    if(ready) scheduleStatus(0);
+    else initialize();
+  }
+});
+
+window.addEventListener("online",()=>{
+  if(document.hidden||restarting) return;
+  if(ready) scheduleStatus(0);
+  else initialize();
+});
+
+initialize();
+</script>
+<script src="/pie.js"></script>
+</body>
+</html>

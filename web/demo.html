@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Tren · Demo</title><link rel="icon" href="/icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f4,#101713);--surface:light-dark(#fff,#19231e);--soft:light-dark(#f5f8f6,#202e26);--text:light-dark(#192b22,#edf5ef);--muted:light-dark(#586960,#afc2b5);--line:light-dark(#dce5df,#35483d);--green:light-dark(#126b46,#83dfac);--tint:light-dark(#e6f4eb,#203e2e);--warning:light-dark(#805000,#f5cf83);--warning-bg:light-dark(#fff5da,#3e321d);--tabla:light-dark(#efe8d8,#151c18);--desv:light-dark(#38423c,#c6d0ca);--mas:light-dark(#d3261b,#ff5b4d);--menos:light-dark(#111,#f4f6f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow-x:clip}
+header{background:var(--surface);border-bottom:1px solid var(--line)}.wrap{width:min(1440px,100%);margin:auto;padding-inline:clamp(10px,2vw,24px)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:5px;min-height:54px}h1{font-size:1.1rem;line-height:1.1;margin:0}main{padding-block:10px}
+nav.pages{display:flex;gap:2px}nav.pages a{min-height:44px;display:inline-flex;align-items:center;padding:0 9px;border-radius:9px;color:var(--green);font-size:.92rem;font-weight:600;text-decoration:none}
+nav.pages a:hover{text-decoration:underline}nav.pages a[aria-current]{color:var(--text)}
+.fila{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{font-weight:600;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer}
+button:hover{border-color:var(--green)}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.principal:not(:disabled){background:var(--green);border-color:var(--green);color:var(--surface)}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.junto{display:flex}.junto button{border-radius:0;margin-left:-1px}.junto button:first-child{border-radius:10px 0 0 10px;margin:0}.junto button:last-child{border-radius:0 10px 10px 0}
+input[type=text],input[type=number]{width:100%;min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+textarea{width:100%;height:100px;font:14px/1.4 ui-monospace,Menlo,monospace;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 10px}.muted{color:var(--muted);font-size:.87rem}
+[hidden]{display:none!important}h2{font-size:1rem;margin:0 0 6px}main{max-width:760px!important;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+.tren{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.tren:last-child{border:0}
+.tren>input{width:24px;height:24px;margin:10px;accent-color:var(--green)}.tren b{display:block}.tren .ajuste{grid-column:2/-1;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.ajuste input{flex:1 1 140px;min-height:44px;accent-color:var(--green)}.ajuste output{min-width:44px;font-weight:650;font-variant-numeric:tabular-nums}
+.op{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:6px 0}.op .junto button{padding:0 12px}
+label.op input{width:24px;height:24px;accent-color:var(--green);flex:none}
+#dice{font-weight:600;min-height:22px;margin:0 0 10px}.mal{color:var(--mas)}
+#reloj{font-size:2.6rem;font-weight:750;line-height:1.1;font-variant-numeric:tabular-nums}
+.va{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+footer.fijo{position:fixed;inset:auto 0 0;background:var(--surface);border-top:1px solid var(--line);padding:10px max(10px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));display:flex;justify-content:center;gap:10px}
+#stop{background:#c4211a;border-color:#c4211a;color:#fff;font-size:1.25rem;min-height:60px;flex:1 1 auto;max-width:560px;letter-spacing:.06em}#reanuda{min-height:60px}
+@media(max-width:599px){nav.pages a{padding-inline:7px}nav.pages a[aria-current]{display:none}}
+</style></head><body>
+<header><div class="wrap top"><h1>Demo</h1><nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes">Listado</a><a href="/tracks">Tracks</a><a href="/demo" aria-current="page">Demo</a><a href="/">Ajustes</a></nav></div></header>
+<main class="wrap">
+<p id="dice" role="status">Conectando con la placa…</p>
+<section class="card" id="marcha" hidden><h2 id="titulo"></h2><div id="reloj"></div><div id="van"></div><div class="fila" style="margin:10px 0 0"><button id="acabar" type="button">Acabar con suavidad</button></div></section>
+<div id="prepara" hidden>
+<section class="card"><h2>Trenes que salen</h2><div id="trenes"></div></section>
+<section class="card">
+<div class="op"><span>Circulan</span><span class="junto" role="group" aria-label="Circulan"><button data-turnos="1" type="button">Por turnos</button><button data-turnos="0" type="button">A la vez</button></span></div>
+<p class="muted" id="turnosdice" style="margin:0"></p>
+<div class="op"><span>Cada salida</span><span class="junto" role="group" aria-label="Cada salida"><button data-marcha="30" type="button">30 s</button><button data-marcha="60" type="button">1 min</button><button data-marcha="120" type="button">2 min</button></span></div>
+<div class="op"><span>Parada entre salidas</span><span class="junto" role="group" aria-label="Parada"><button data-parada="10" type="button">10 s</button><button data-parada="20" type="button">20 s</button><button data-parada="60" type="button">1 min</button></span></div>
+<div class="op"><span>Dura en total</span><span class="junto" role="group" aria-label="Dura en total"><button data-dura="300" type="button">5 min</button><button data-dura="900" type="button">15 min</button><button data-dura="1800" type="button">30 min</button><button data-dura="3600" type="button">1 h</button></span></div>
+<label class="op"><span>Seguir aunque se apague esta pantalla<br><span class="muted" id="pantalla"></span></span><input id="sin" type="checkbox"></label>
+</section>
+<p class="muted">Sin detectores, la placa no sabe dónde están los trenes: va por tiempo. Cada tren tiene que dar vueltas en una vía cerrada, sin nada parado delante, y contigo cerca.</p>
+<button id="empezar" class="principal" type="button" style="width:100%;min-height:56px;font-size:1.05rem">Empezar la demo</button>
+</div>
+</main>
+<footer class="fijo"><button id="stop" type="button">STOP</button><button id="reanuda" type="button" hidden>Reanudar</button></footer>
+<script>
+(()=>{'use strict';
+const $=i=>document.getElementById(i),CLAVE='tren.demo.v1',MANDOS="tren.mandos.locomotoras.v1",PASOS=126;
+let lista=[],ultimo=null,mando=false,fallos=0,parando=false,avisado='';
+let c={trenes:{},turnos:1,marcha:60,parada:20,dura:900,sin:false};
+try{const x=JSON.parse(localStorage.getItem(CLAVE));if(x&&typeof x.trenes==='object')c={...c,...x}}catch{}
+const guarda=()=>{try{localStorage.setItem(CLAVE,JSON.stringify(c))}catch{}};
+const di=(t,mal)=>{$('dice').textContent=t;$('dice').className=mal?'mal':''};
+async function api(ruta,cuerpo,ms=2500){const a=new AbortController,q=setTimeout(()=>a.abort(),ms);let r;
+ try{r=await fetch(ruta,{method:cuerpo?'POST':'GET',headers:{'X-Tren':'1',...(cuerpo?{'Content-Type':'application/json'}:{})},body:cuerpo?JSON.stringify(cuerpo):undefined,cache:'no-store',credentials:'same-origin',signal:a.signal})}
+ catch{throw Error('La placa no contesta.')}finally{clearTimeout(q)}
+ let j=null;try{j=await r.json()}catch{}
+ if(!r.ok||!j)throw Error(r.status===401?'Debes identificarte otra vez: recarga la página.':j?.error||'La placa no ha podido hacerlo.');return j}
+const nombre=d=>lista.find(t=>t.dir===d)?.nombre||'Tren '+d;
+// Tope de cada una: el del listado o el que tenga puesto en Mandos, el menor.
+function topes(){let m=[];try{m=JSON.parse(localStorage.getItem(MANDOS))||[]}catch{}for(const t of lista){const x=Array.isArray(m)&&m.find(q=>q.loco===t.dir);t.tope=Math.min(t.maxima,x&&x.maxima>=10?x.maxima:100)}}
+function pintaTrenes(){$('trenes').replaceChildren(...lista.map(t=>{const x=c.trenes[t.dir]??={si:false,vel:35,ad:true};x.vel=Math.max(10,Math.min(t.tope,x.vel));
+ const d=document.createElement('div'),s=document.createElement('input'),n=document.createElement('label'),b=document.createElement('b'),p=document.createElement('span'),f=document.createElement('button');d.className='tren';s.type='checkbox';s.checked=x.si;s.id='t'+t.dir;n.htmlFor=s.id;b.textContent=t.nombre;p.className='muted';p.textContent='Dirección '+t.dir+(t.bocina<0?' · sin bocina':'');n.append(b,p);
+ f.type='button';const sen=()=>{f.textContent=x.ad?'Adelante':'Atrás'};sen();f.setAttribute('aria-label','Sentido de '+t.nombre);f.onclick=()=>{x.ad=!x.ad;sen();guarda()};f.hidden=!x.si;d.append(s,n,f);
+ const a=document.createElement('div'),v=document.createElement('input'),o=document.createElement('output');a.className='ajuste';a.hidden=!x.si;v.type='range';v.min=10;v.max=t.tope;v.value=x.vel;v.setAttribute('aria-label','Velocidad de '+t.nombre);o.textContent=x.vel+' %';v.oninput=()=>{x.vel=+v.value;o.textContent=x.vel+' %'};v.onchange=guarda;a.append(v,o);d.append(a);
+ s.onchange=()=>{x.si=s.checked;if(elegidos().length>4){x.si=s.checked=false;di('Como mucho, cuatro trenes.',true)}a.hidden=f.hidden=!x.si;guarda();opciones()};return d}))}
+const elegidos=()=>lista.filter(t=>c.trenes[t.dir]?.si);
+function opciones(){for(const[k,q]of[['turnos','turnos'],['marcha','marcha'],['parada','parada'],['dura','dura']])for(const b of document.querySelectorAll(`[data-${k}]`))b.setAttribute('aria-pressed',+b.dataset[k]===c[q]);
+ $('sin').checked=c.sin;$('pantalla').textContent=c.sin?'La demo sigue hasta que acabe el tiempo. Se para con STOP desde cualquier aparato, o apagando la Z21.':'Si cierras esta página o se apaga la pantalla, los trenes frenan y paran.';
+ $('turnosdice').textContent=c.turnos?'Solo se mueve uno cada vez. Los que esperan no pueden estar en la misma vía.':'Todos a la vez: cada uno en su propia vía cerrada.';$('empezar').disabled=!elegidos().length||mando}
+for(const k of['turnos','marcha','parada','dura'])for(const b of document.querySelectorAll(`[data-${k}]`))b.onclick=()=>{c[k]=+b.dataset[k];guarda();opciones()};
+$('sin').onchange=()=>{c.sin=$('sin').checked;guarda();opciones()};
+const FASE={espera:'Espera su turno',aviso:'Va a salir',acelera:'Acelera',marcha:'En marcha',frena:'Frena',parado:'Parado',fuera:'Ha acabado'};
+const FIN={tiempo:'La demo ha terminado.',pedido:'La demo ha acabado.',stop:'La demo se ha parado con un STOP o un corte de corriente.',central:'La placa ha perdido la Z21 y la demo se ha parado.',pagina:'Se cerró la página o se apagó la pantalla, y los trenes frenaron.',rechazo:'La demo no ha podido seguir: alguna locomotora no contesta o ya se estaba moviendo.'};
+function pinta(){const u=ultimo,v=!!u?.activa;$('marcha').hidden=!v;$('prepara').hidden=v||!lista.length;$('reanuda').hidden=!(u&&u.detenida&&!parando);
+ if(!u)return;if(v){const s=u.restanteS;$('titulo').textContent=u.preparando?'Preguntando a las locomotoras…':u.acabando?'Acabando: los trenes frenan':'Demo en marcha';$('reloj').textContent=u.preparando||u.acabando?'':`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;$('acabar').disabled=u.acabando||mando;
+  $('van').replaceChildren(...u.trenes.map(t=>{const d=document.createElement('div'),a=document.createElement('b'),b=document.createElement('span');d.className='va';a.textContent=nombre(t.loco);b.textContent=(FASE[t.fase]||t.fase)+(t.velocidad?` · ${Math.round(t.velocidad/PASOS*100)} %`:'');d.append(a,b);return d}))}
+ opciones()}
+function estado(){const u=ultimo;if(u.activa){avisado='';return di(u.sinPagina?'Sigue aunque apagues la pantalla.':'Deja esta página abierta.')}
+ if(u.detenida)return di('Todo parado. Pulsa «Reanudar» para devolver la corriente; no arranca ningún tren.',true);
+ if(!u.responde)return di('La Z21 no responde.',true);if(u.via!=='encendida')return di('La vía no tiene corriente.',true);
+ if(u.fin&&avisado!=='-')return di(FIN[u.fin]||'',u.fin==='rechazo'||u.fin==='central');di('Elige los trenes y pulsa «Empezar la demo».')}
+async function mira(){if(!document.hidden){try{ultimo=await api('/api/demo');if(fallos){fallos=0}pinta();if(!mando&&!parando)estado()}catch(x){if(++fallos>1&&!parando){di(x.message,true)}}}setTimeout(mira,1000)}
+async function hace(f){mando=true;opciones();try{await f();ultimo=await api('/api/demo')}catch(x){di(x.message,true);await new Promise(r=>setTimeout(r,2500))}mando=false;if(ultimo){pinta();if(!parando)estado()}}
+$('empezar').onclick=()=>hace(async()=>{avisado='';const l=elegidos();di('Empezando…');await api('/api/demo',{trenes:l.map(t=>({loco:t.dir,velocidad:Math.max(1,Math.round(c.trenes[t.dir].vel/100*PASOS)),adelante:c.trenes[t.dir].ad,luces:t.luces,motor:t.motor,bocina:t.bocina})),porTurnos:!!c.turnos,sinPagina:c.sin,marchaS:c.marcha,paradaS:c.parada,duracionS:c.dura})});
+$('acabar').onclick=()=>hace(()=>api('/api/demo/acabar',{}));
+$('reanuda').onclick=()=>hace(()=>{avisado='-';return api('/api/mandos/reanudar',{})});
+// STOP insiste hasta que la placa lo confirma.
+$('stop').onclick=async()=>{if(parando)return;parando=true;di('Parando…',true);for(;;){try{await api('/api/mandos/stop',{},2000);break}catch(x){di(x.message+' Sigo intentándolo: si no para, corta la corriente de la Z21.',true);await new Promise(r=>setTimeout(r,400))}}
+ try{ultimo=await api('/api/demo')}catch{}parando=false;if(ultimo){pinta();estado()}};
+const busca=(f,...r)=>{for(const q of r){const x=f.find(y=>q.test(y.nombre));if(x)return x.f}return-1};
+(async()=>{for(;;){try{const j=await api('/api/trenes');lista=(Array.isArray(j)?j:j.trenes).map(t=>({dir:t.direccion,nombre:t.nombre,maxima:t.maxima>=10&&t.maxima<=100?t.maxima:40,luces:busca(t.funciones,/^luces$/i),motor:busca(t.funciones,/^motor$/i,/^sonido de marcha$/i),bocina:busca(t.funciones,/^bocina corta/i,/^bocina/i,/^silbato/i)}));break}catch(x){di(x.message,true);await new Promise(r=>setTimeout(r,2000))}}topes();pintaTrenes();opciones();mira()})();
+})();
+</script>
+<script src="/pie.js"></script>
+</body></html>

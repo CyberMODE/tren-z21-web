@@ -1,0 +1,88 @@
+// Pruebas del motor de programaciones: node test/probar_programas.js [ruta de programas.js]
+const fs=require('fs'),path=require('path'),P=require(path.resolve(process.argv[2]||__dirname+'/../web/programas.js'));
+let mal=0;const ok=(c,t)=>{if(!c)mal++;console.log((c?'bien  ':'MAL   ')+t)};
+// Óvalo de 4 cantones de 100 cm; con «doble», una vía de adelantamiento junto al cantón 2.
+function ovalo(doble){const R=400/(2*Math.PI),n=80,pt=k=>[R*Math.cos(2*Math.PI*k/n),R*Math.sin(2*Math.PI*k/n)],vias=[],de=[],ramas={},bloques=[1,2,3,4].map(num=>({num,desv:false,detector:true}));
+ for(let k=0;k<n;k++){vias.push(['n'+k,'n'+(k+1)%n,5,0,[pt(k),pt(k+1)],1]);de.push(Math.floor(k/20))}
+ if(doble){bloques.push({num:5,desv:true,detector:false},{num:6,desv:true,detector:false},{num:7,desv:false,detector:true});
+  // desvíos en k=20 (punta n20) y k=39 (punta n40); la vía 7 va por fuera
+  const f=(k,r)=>{const a=2*Math.PI*k/n;return[r*Math.cos(a),r*Math.sin(a)]},h=k=>R+4*Math.sin(Math.PI*(k-20)/20);
+  vias[20][3]='A';de[20]=4;ramas[20]=['A','r'];vias[39][3]='B';de[39]=5;ramas[39]=['B','r'];
+  for(let k=20;k<40;k++){const a=k===20?'n20':'m'+k,b=k===39?'n40':'m'+(k+1),i=vias.length;vias.push([a,b,5.3,k===20?'A':k===39?'B':0,[k===20?pt(20):f(k,h(k)),k===39?pt(40):f(k+1,h(k+1))],1]);de.push(k===20?4:k===39?5:6);if(k===20)ramas[i]=['A','d'];if(k===39)ramas[i]=['B','d']}}
+ return{vias,de,bloques,ramas}}
+function track4(placa){const C=new Function(fs.readFileSync(__dirname+'/../web/circuitos.js','utf8')+';return CIRCUITOS')().track4,V=C.vias,junto={},cs=new Set(C.cortes),de=Array(V.length).fill(-1);V.forEach((v,i)=>{for(const n of[v[0],v[1]])(junto[n]??=[]).push(i)});let k=0;
+ V.forEach((_,s)=>{if(de[s]>=0)return;const g=[s];de[s]=k;for(let q=0;q<g.length;q++){const u=g[q];for(const n of[V[u][0],V[u][1]])for(const w of junto[n]){if(de[w]>=0||cs.has(n)&&!(V[u][3]&&V[u][3]===V[w][3]))continue;de[w]=k;g.push(w)}}k++});
+ const bloques=Array.from({length:k},()=>({}));C.nombres.forEach(([,i],n)=>bloques[de[i]].num=n+1);V.forEach((v,i)=>{if(v[3])bloques[de[i]].desv=true});bloques.forEach(b=>{b.desv=!!b.desv;b.detector=!b.desv});
+ const ramas={},cerca=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])<.05;for(const d of C.desvios)for(const r of'rd'){const i=V.findIndex((v,i)=>v[3]&&!ramas[i]&&(cerca(v[4][0],d[r][0])&&cerca(v[4].at(-1),d[r].at(-1))));if(i<0)throw Error('rama '+d.id+r);ramas[i]=[d.id,r]}
+ return{vias:V,de,bloques,ramas,...(placa?{placa:{centro:C.placa,puente:18.3,nodos:Object.keys(C.nodos).filter(n=>C.nodos[n][3]==='f')}}:{})}}
+const ir=(c,v=20)=>({a:'ir',c,v});let rojos=0,falsos=0;
+// Comprueba en cada paso que nadie pisa un bloque que no tiene, con la posición del cuerpo entero.
+function corre(datos,prog,s,dt=.1,ver){const red=P.red(datos),sim=P.simulador(red,prog,{aceleracion:8,margen:3,semilla:prog.semilla});let choque=0,salto=0,num=sim.trenes.map(t=>t.num),sen=new Map();const ant=sim.trenes.map(t=>[t.x,t.y,...(t.cuerpo[0]||[])]);
+ const dist=(p,q,r)=>{const dx=r[0]-q[0],dy=r[1]-q[1],t=Math.max(0,Math.min(1,((p[0]-q[0])*dx+(p[1]-q[1])*dy)/(dx*dx+dy*dy||1)));return Math.hypot(q[0]+t*dx-p[0],q[1]+t*dy-p[1])};
+ for(let k=0;k<s/dt&&!sim.errores.length&&!sim.fin&&!sim.bloqueo;k++){{sen=new Map();for(const x of sim.senales())(sen.get(x.num)||sen.set(x.num,[]).get(x.num)).push(x)}sim.paso(dt);falsos+=sim.enFalso();const o=sim.ocupados();
+  sim.trenes.forEach((t,i)=>{if(o[t.num]!==i)choque++;/* al salir de un cantón con señales, alguna tenía que estar en verde */if(t.num!==num[i]){const x=sen.get(num[i]);if(x&&!x.some(q=>q.verde)&&!sim.eventos.some(e=>e.tren===i&&e.tipo==='invierte'&&sim.t-e.t<=dt+.001))rojos++;num[i]=t.num}const A=ant[i],B=t.cuerpo[0],cer=(a,b,c,d)=>Math.hypot(a-c,b-d)<60*dt+.5;/* al cambiar de sentido, cabeza y cola se cruzan */if(!(cer(t.x,t.y,A[0],A[1])&&cer(B[0],B[1],A[2],A[3]))&&!(cer(t.x,t.y,A[2],A[3])&&cer(B[0],B[1],A[0],A[1])&&sim.eventos.some(e=>e.tipo==='invierte'&&e.tren===i&&sim.t-e.t<=dt+.001)))salto++;ant[i]=[t.x,t.y,...B];
+   const L=t.cuerpo.slice(1).reduce((s,p,j)=>s+Math.hypot(p[0]-t.cuerpo[j][0],p[1]-t.cuerpo[j][1]),0);if(Math.abs(L-prog.trenes[i].largo)>1.5)salto++;
+   if(k%5===0)for(const p of[t.cuerpo[0],t.cuerpo[t.cuerpo.length>>1]]){let c=[1e9];datos.vias.forEach((v,j)=>{for(let q=1;q<v[4].length;q++){const d=dist(p,v[4][q-1],v[4][q]);if(d<c[0])c=[d,j]}});
+     const cerca=new Set;datos.vias.forEach((v,j)=>{for(let q=1;q<v[4].length;q++)if(dist(p,v[4][q-1],v[4][q])<.4)cerca.add(datos.bloques[datos.de[j]].num)});if(datos.placa){const c=datos.placa.centro,R=Math.hypot(p[0]-c[0],p[1]-c[1]);if(R<9.2)cerca.add('placa');else if(R<13)datos.placa.nodos.forEach(n=>{const j=datos.vias.findIndex(v=>v[0]===n||v[1]===n),v=datos.vias[j],q=v[0]===n?v[4][0]:v[4].at(-1);if(dist(p,q,c)<.4)cerca.add(datos.bloques[datos.de[j]].num)})}if(![...cerca].some(n=>o[n]===i))choque++}});ver&&ver(sim)}
+ return{sim,choque,salto}}
+{const r=P.red(ovalo()),s=r.sentidos(1),q=r.ruta(s['1'],3);ok(q&&q.bloques.join()==='2,3'||q&&q.bloques.join()==='4,3','ruta de 1 a 3: '+(q&&q.bloques));ok(q&&Math.abs(q.largo-200)<1,'largo 200: '+(q&&q.largo));const v=r.ruta(s['1'],1);ok(v&&v.bloques.length===4&&Math.abs(v.largo-400)<1,'vuelta completa')}
+const base=P.red(ovalo()),sen=[1,-1].find(d=>base.ruta(base.sentidos(1)[d],2)?.bloques.length===1);
+{let para=0;const x=corre(ovalo(),{trenes:[{dir:10,nombre:'A',largo:40,inicio:1,sentido:sen,repite:true,pasos:[ir(2),ir(3),ir(4),ir(1)]}]},120,.1,s=>{if(s.t>8&&s.trenes[0].v<19)para++});ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!para,`un tren da vueltas sin parar (choques ${x.choque}, saltos ${x.salto}, frenazos ${para}) ${x.sim.errores}`)}
+{const t=(d,i,v)=>({dir:d,nombre:'T'+d,largo:40,inicio:i,sentido:sen,repite:true,pasos:[2,3,4,1].map((_,k)=>ir((i+k)%4+1,v))});const a=Date.now(),x=corre(ovalo(),{trenes:[t(1,1,25),t(2,3,12)]},600);ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!x.sim.bloqueo,`dos trenes, 600 s (choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}) ${x.sim.errores}`);
+ const y=corre(ovalo(),{trenes:[t(1,1),t(2,2),t(3,3),t(4,4)]},60);ok(y.sim.bloqueo,'cuatro trenes en cuatro cantones: bloqueo');
+ const s=P.simulador(P.red(ovalo()),{trenes:[t(1,1,25),t(2,3,12)]},{aceleracion:8,margen:3}),b=Date.now();for(let k=0;k<6000;k++)s.paso(.1);ok(Date.now()-b<1000,`600 s en ${Date.now()-b} ms`);ok(s.eventos.length<=200&&s.eventos.length>50,'eventos '+s.eventos.length)}
+{const x=corre(ovalo(),{trenes:[{dir:1,nombre:'A',largo:40,inicio:1,sentido:sen,repite:false,pasos:[ir(3,20),{a:'funcion',f:2,s:1},{a:'espera',s:5},ir(4,10)]}]},100);const e=x.sim.eventos.map(e=>e.tipo),r=Math.hypot(x.sim.trenes[0].x,x.sim.trenes[0].y);ok(x.sim.fin&&e.includes('funcion')&&e.includes('llega')&&!x.choque,'para, toca, espera y acaba');
+ const t=x.sim.trenes[0],R=400/(2*Math.PI),a=(Math.atan2(t.y,t.x)+2*Math.PI)%(2*Math.PI)*R,f=sen>0?1:0,fin=[400,300].map(z=>Math.abs(a-z)).sort((p,q)=>p-q)[0];ok(Math.abs(fin-3)<.6,'para a 3 cm del final: '+fin.toFixed(2))}
+{const d=ovalo(true),r=P.red(d),s=r.sentidos(1)[sen],q2=r.ruta(s,2),q7=r.ruta(s,7);ok(q2?.desvios.A==='r'&&q7?.desvios.A==='d','rama correcta: '+JSON.stringify([q2?.desvios,q7?.desvios]));ok(r.ruta(s,5)===null,'no para en desvíos');
+ const t=(k,i,p,v)=>({dir:k,nombre:'T'+k,largo:40,inicio:i,sentido:sen,repite:true,pasos:p.map(c=>typeof c==='number'?ir(c,v):c)}),x=corre(d,{trenes:[t(1,1,[7,{a:'espera',s:15},3,4,1],15),t(2,3,[4,1,2,3],25)]},600);ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!x.sim.bloqueo,`adelantamiento (choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}) ${x.sim.errores}`)}
+{const e=p=>P.simulador(P.red(ovalo()),{trenes:p},{aceleracion:8,margen:3}).errores,t={dir:1,nombre:'Largo',largo:40,inicio:1,sentido:sen,repite:false,pasos:[ir(2)]};ok(!e([t]).length,'programa correcto sin errores');ok(e([{...t,largo:98}]).length,'no cabe: '+e([{...t,largo:98}])[0]);ok(e([{...t,pasos:[ir(9)]}]).length,'cantón que no existe: '+e([{...t,pasos:[ir(9)]}])[0]);ok(e([t,{...t,dir:2}]).length,'dos en el mismo cantón');ok(e([{...t,pasos:[ir(2,0)]}]).length,'velocidad 0')}
+// Track4: vuelta larga por los dos niveles y, a la vez, otro tren en el óvalo de fuera.
+{const d=track4(),r=P.red(d),de1=[1,-1].map(s=>r.ruta(r.sentidos(1)[s],1));ok(de1.every(q=>q&&Math.abs(q.largo-423)<2),'Track4, óvalo de fuera: '+de1.map(q=>q&&q.largo.toFixed(0)+' cm '+q.bloques));
+ let hecho=0;for(const s of[1,-1]){const st=r.sentidos(2)[s],sube=r.ruta(st,14);if(!sube)continue;const u=sube.pasos.at(-1),baja=r.ruta(u,8);if(!baja)continue;hecho++;console.log('      vuelta larga',sube.bloques.join(),'|',baja.bloques.join(),JSON.stringify(sube.desvios));
+  const x=corre(d,{trenes:[{dir:12,nombre:'SETG',largo:36,inicio:2,sentido:s,repite:true,pasos:[ir(14,20),{a:'espera',s:10},ir(8,15),ir(2,15),{a:'espera',s:5}]},{dir:10,nombre:'321',largo:45,inicio:1,sentido:s,repite:true,pasos:[ir(1,18),{a:'espera',s:8}]}]},400,.2);ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!x.sim.bloqueo,`Track4 con dos trenes, 400 s (choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}) ${x.sim.errores}`)}
+ ok(hecho,'hay vuelta larga por los dos niveles')}
+// Programas al azar (semilla fija) en Track4: pueden bloquearse, pero nunca chocar ni saltar.
+{const d=track4(),r=P.red(d);let z=7;const az=n=>(z=(z*1103515245+12345)%2147483648,Math.floor(z/65536)%n),sit=d.bloques.filter(b=>!b.desv).map(b=>b.num);let val=0,cho=0,sal=0,blo=0,des=0,peor='';
+ for(let k=0;k<4000&&val<40;k++){const n=2+az(3),usa=new Set,trenes=[];for(let j=0;j<n;j++){let i=sit[az(sit.length)];if(usa.has(i))continue;usa.add(i);const sentido=az(2)?1:-1,pasos=[];let u=r.sentidos(i)[sentido];for(let q=0;q<5&&u&&pasos.length<3;q++){const c=sit[az(sit.length)],t=r.ruta(u,c);if(!t)continue;pasos.push(ir(c,8+az(25)));if(az(2))pasos.push({a:'espera',s:1+az(8)});u=t.pasos.at(-1)}
+   if(pasos.length)trenes.push({dir:j+1,nombre:'T'+(j+1),largo:20+az(30),inicio:i,sentido,repite:!!az(2),pasos})}
+  if(trenes.length<2)continue;const x=corre(d,{trenes},90,.2);if(x.sim.errores.length)continue;val++;cho+=x.choque;sal+=x.salto;blo+=x.sim.bloqueo;if((x.choque||x.salto)&&!peor)peor=JSON.stringify(trenes)}
+ ok(val>=20&&!cho&&!sal,`al azar: ${val} programas, choques ${cho}, saltos ${sal}, ${blo} bloqueados ${peor}`)}
+// Cambio de sentido: lanzadera en el óvalo, y vuelta al mismo sitio.
+{const inv={a:'invierte'},x=corre(ovalo(),{trenes:[{dir:1,nombre:'L',largo:40,inicio:1,sentido:sen,repite:true,pasos:[ir(3),{a:'espera',s:2},inv,ir(1),{a:'espera',s:2},inv]}]},600);
+ ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!x.sim.bloqueo,`lanzadera (choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}) ${x.sim.errores}`);
+ const n=x.sim.eventos.filter(e=>e.tipo==='llega').map(e=>e.c);ok(n.length>10&&n.every((c,k)=>!k||c!==n[k-1]),'llega a uno y a otro: '+n.slice(0,6))}
+// Placa giratoria de Track4.
+{const d=track4(true),r=P.red(d),inv={a:'invierte'},esp=s=>({a:'espera',s}),st=r.sentidos(15),sen=[1,-1].find(q=>r.ruta(st[q],27)),q=r.ruta(st[sen],27);
+ ok(q&&q.bloques.includes('placa')&&q.pasos.filter(p=>p.giro!==undefined).length===1,'de 15 a 27 por la placa: '+(q&&q.bloques));
+ ok(r.ruta(st[sen],27,39)===null,'un tren de 36 cm no pasa por el puente');ok(r.ruta(st[1],'placa')===null,'la placa no es un destino');
+ const t=(o)=>({dir:1,nombre:'Loco',largo:12,inicio:15,sentido:sen,repite:true,...o});
+ const lar=P.simulador(r,{trenes:[t({largo:36,pasos:[ir(27)]})]});ok(/puente \(18,3 cm\)/.test(lar.errores.join()),'aviso: '+lar.errores[0]);
+ let gir=0;const x=corre(d,{trenes:[t({pasos:[ir(27,10),esp(3),inv,ir(15,10),esp(3),inv]})]},900,.1,s=>{if(s.placa.gira)gir++});
+ ok(!x.sim.errores.length&&!x.choque&&!x.salto&&!x.sim.bloqueo&&gir>50,`a la vía 27 y vuelta (choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}, girando ${gir}) ${x.sim.errores}`);
+ const n=x.sim.eventos.filter(e=>e.tipo==='llega'&&e.c!=='placa').map(e=>e.c);ok(n.length>=6&&n.every((c,k)=>!k||c!==n[k-1]),'llegadas: '+n);
+ const v=corre(d,{trenes:[t({repite:false,pasos:[{...ir(15,10),placa:true}]})]},300);ok(v.sim.fin&&!v.choque&&!v.salto&&v.sim.eventos.some(e=>e.tipo==='gira'),`da la vuelta en la placa y vuelve a la 15 (choques ${v.choque}, saltos ${v.salto}) ${v.sim.errores}`);
+ const dos=corre(d,{trenes:[t({pasos:[ir(27,10),esp(3),inv,ir(15,10),esp(3),inv]}),{dir:2,nombre:'Otra',largo:12,inicio:28,sentido:[1,-1].find(q=>r.ruta(r.sentidos(28)[q],26)),repite:true,pasos:[ir(26,8),esp(2),inv,ir(28,8),esp(2),inv]}]},900,.1);
+ ok(!dos.sim.errores.length&&!dos.choque&&!dos.salto&&!dos.sim.bloqueo&&dos.sim.t>890,`dos locomotoras comparten la placa (choques ${dos.choque}, saltos ${dos.salto}, bloqueo ${dos.sim.bloqueo}) ${dos.sim.errores}`)}
+// Al azar, con placa y cambios de sentido.
+{const d=track4(true),r=P.red(d);let z=11;const az=n=>(z=(z*1103515245+12345)%2147483648,Math.floor(z/65536)%n),sit=d.bloques.filter(b=>!b.desv).map(b=>b.num);let val=0,cho=0,sal=0,blo=0,gir=0,vue=0,peor='';
+ for(let k=0;k<20000&&val<60;k++){const trenes=[],usa=new Set;for(let j=0;j<1+az(3);j++){const i=k%2?sit[az(sit.length)]:[15,25,26,27,28,29][az(6)];if(usa.has(i))continue;usa.add(i);const pasos=[];for(let q=0;q<2+az(3);q++){pasos.push({...ir(sit[az(sit.length)],8+az(20)),...(az(6)?{}:{placa:true})});if(az(2))pasos.push({a:'invierte'});if(az(2))pasos.push({a:'espera',s:1+az(4)})}trenes.push({dir:j+1,nombre:'T'+(j+1),largo:az(3)?11+az(4):25+az(15),inicio:i,sentido:az(2)?1:-1,repite:!!az(2),pasos})}
+  if(P.simulador(r,{trenes},{aceleracion:8,margen:3}).errores.length)continue;const x=corre(d,{trenes},120,.2);val++;cho+=x.choque;sal+=x.salto;blo+=x.sim.bloqueo;gir+=x.sim.eventos.filter(e=>e.tipo==='gira').length;vue+=x.sim.eventos.filter(e=>e.tipo==='invierte').length;if((x.choque||x.salto)&&!peor)peor=JSON.stringify([x.choque,x.salto,trenes])}
+ ok(val>=40&&!cho&&!sal&&gir>10&&vue>20,`al azar con placa: ${val} programas, ${gir} giros, ${vue} cambios de sentido, choques ${cho}, saltos ${sal}, ${blo} bloqueados ${peor}`)}
+// «A una vía libre»: elige entre las tres de la estación de arriba, y nunca una ocupada.
+{const d=track4(true),r=P.red(d),libre=v=>({a:'ir',cs:[13,14,15],v}),s=[1,-1].find(q=>[13,14,15].every(c=>r.ruta(r.sentidos(2)[q],c,39))),T=(dir,inicio,pasos)=>({dir,nombre:'T'+dir,largo:36,inicio,sentido:s,repite:true,pasos});
+ const va=new Set;for(const semilla of[1,2,3]){const x=corre(d,{semilla,trenes:[T(1,2,[libre(20),{a:'espera',s:5},ir(2,20),{a:'espera',s:3}]),T(2,8,[ir(2,20),{a:'espera',s:4},libre(18),{a:'espera',s:9},ir(8,18)])]},400,.1);
+  const e=x.sim.eventos.filter(e=>e.tipo==='elige');for(const q of e)va.add(q.num);ok(!x.sim.errores.length&&!x.choque&&!x.salto&&e.length>1,`vía libre, semilla ${semilla} (elige ${e.map(q=>q.num)}, choques ${x.choque}, saltos ${x.salto}, bloqueo ${x.sim.bloqueo}) ${x.sim.errores}`)}
+ ok(va.size===3,'usa las tres vías: '+[...va]);const nada=P.simulador(r,{trenes:[T(1,2,[{a:'ir',cs:[],v:20}])]}).errores;ok(nada.length,'sin vías para elegir: '+nada[0]);
+ const uno=P.simulador(r,{trenes:[T(1,2,[ir(14,20)])]},{aceleracion:8,margen:3}),q=uno.senales();ok(q.length>=4&&q.every(x=>!x.verde)&&q.some(x=>x.num===2),'señales en rojo al empezar: '+q.map(x=>x.num));ok(uno.usados().some(x=>x.posicion==='d')||uno.usados().length>0,'desvíos que usa: '+uno.usados().map(x=>x.id+x.posicion));uno.paso(.3);ok(uno.senales().filter(x=>x.verde).map(x=>x.num).join()==='2','verde solo la de salida');while(uno.trenes[0].num===2)uno.paso(.1);ok(!uno.senales().find(x=>x.num===2).verde,'roja al pasar')}
+ok(!rojos,'nadie pasa una señal en rojo: '+rojos);
+ok(!falsos,'ningún tren sobre un desvío mal puesto: '+falsos);
+// El triple: dos motores, tres vías, y nunca los dos desviados.
+{const T10={r:[],d:[['TO11','r']]},T11={r:[],d:[['TO10','r']]},d={...track4(true),juntos:{TO10:T10,TO11:T11}},r=P.red(d),s=[1,-1].find(q=>[13,14,15].every(c=>r.ruta(r.sentidos(2)[q],c,39))),va={};let dos=0;
+ for(const c of[13,14,15]){const x=P.simulador(r,{trenes:[{dir:1,nombre:'T',largo:36,inicio:2,sentido:s,repite:true,pasos:[ir(c,30),{a:'espera',s:2},ir(2,30)]}]},{aceleracion:8,margen:3});for(let k=0;k<4000&&x.trenes[0].num!==c;k++){x.paso(.1);if(x.desvios.TO10==='d'&&x.desvios.TO11==='d')dos++}va[c]=x.desvios.TO10+x.desvios.TO11}
+ ok(va[13]==='dr'&&va[14]==='rr'&&va[15]==='rd'&&!dos,'triple (motor 1, motor 2) para las vías 13, 14 y 15: '+JSON.stringify(va));}
+// Dos desvíos con una sola dirección: los dos rectos o los dos girados, aunque estén en zonas distintas.
+{const par=(a,b)=>({[a]:{r:[[b,'r']],d:[[b,'d']]},[b]:{r:[[a,'r']],d:[[a,'d']]}}),d={...track4(true),juntos:{...par('TO6','TO4'),...par('TO7','TO8'),...par('TO9','TO3')}},r=P.red(d);let z=5,val=0,cho=0,sal=0,sep=0,bl=0,fa=falsos;const az=n=>(z=(z*1103515245+12345)%2147483648,Math.floor(z/65536)%n),sit=d.bloques.filter(b=>!b.desv).map(b=>b.num);
+ for(let k=0;k<9000&&val<40;k++){const trenes=[],usa=new Set;for(let j=0;j<2+az(2);j++){const i=sit[az(sit.length)];if(usa.has(i))continue;usa.add(i);trenes.push({dir:j+1,nombre:'T'+(j+1),largo:20+az(20),inicio:i,sentido:az(2)?1:-1,repite:!!az(2),pasos:[ir(sit[az(sit.length)],10+az(20)),ir(sit[az(sit.length)],10+az(20))]})}
+  if(trenes.length<2||P.simulador(r,{trenes},{aceleracion:8,margen:3}).errores.length)continue;const x=corre(d,{trenes},90,.2,s=>{for(const[a,b]of[['TO6','TO4'],['TO7','TO8'],['TO9','TO3']])if(s.desvios[a]!==s.desvios[b])sep++});val++;cho+=x.choque;sal+=x.salto;bl+=x.sim.bloqueo}
+ ok(val>=20&&!cho&&!sal&&!sep&&fa===falsos,`dos motores con un cable: ${val} programas, choques ${cho}, saltos ${sal}, separados ${sep}, mal puestos ${falsos-fa}, ${bl} bloqueados`)}
+console.log(mal?mal+' MAL':'Todo bien');process.exit(mal?1:0);
