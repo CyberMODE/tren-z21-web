@@ -1,8 +1,9 @@
 {
- "version": "0.8.0",
- "fecha": "2026-12-26 21:23",
- "archivo": "tren-0.8.0.zip",
+ "version": "0.8.1",
+ "fecha": "2026-12-26 21:26",
+ "archivo": "tren-0.8.1.zip",
  "novedades": [
+  "Enlace en el pie al código en GitHub",
   "Fondo claro u oscuro, y web en español, gallego e inglés",
   "Pantalla para la tele con el tren que circula",
   "La web se puede poner como app en el móvil"

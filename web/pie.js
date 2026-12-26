@@ -61,7 +61,10 @@
   const tele = document.createElement("a");
   tele.href = "/tele"; tele.textContent = "Pantalla para la tele";
   tele.style.cssText = "display:inline-flex;align-items:center;min-height:44px;color:inherit";
-  elecciones.append(tele);
+  const codigo = document.createElement("a");
+  codigo.href = "https://github.com/CyberMODE/tren-z21-web"; codigo.rel = "noreferrer"; codigo.textContent = "Código en GitHub";
+  codigo.style.cssText = tele.style.cssText;
+  elecciones.append(tele, codigo);
   creditos.after(elecciones);
   const enAjustes = document.getElementById("aspecto");
   if(enAjustes) aspecto(enAjustes, "ajustes-");

@@ -4825,6 +4825,11 @@
   "texto": "Pantalla para a tele"
  },
  {
+  "id": "af161ae3",
+  "de": "pie.js",
+  "texto": "Código en GitHub"
+ },
+ {
   "id": "e802d434",
   "de": "pie.js",
   "texto": "{0} min"
