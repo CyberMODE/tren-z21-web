@@ -2790,6 +2790,21 @@
   "texto": "Show all"
  },
  {
+  "id": "ef377517",
+  "de": "editor.html",
+  "texto": "Test with trains"
+ },
+ {
+  "id": "f9ca1b81",
+  "de": "editor.html",
+  "texto": "Number of coaches or wagons"
+ },
+ {
+  "id": "3a6cdf43",
+  "de": "editor.html",
+  "texto": "What it hauls"
+ },
+ {
   "id": "d183adf6",
   "de": "editor.html",
   "texto": "Selected piece"
@@ -2878,6 +2893,36 @@
   "id": "6f6a7828",
   "de": "editor.html",
   "texto": "Right ↱"
+ },
+ {
+  "id": "a4e4cb2e",
+  "de": "editor.html",
+  "texto": "Locomotive and"
+ },
+ {
+  "id": "61657670",
+  "de": "editor.html",
+  "texto": "passenger coaches"
+ },
+ {
+  "id": "176054db",
+  "de": "editor.html",
+  "texto": "goods wagons"
+ },
+ {
+  "id": "d35ce788",
+  "de": "editor.html",
+  "texto": "Place train"
+ },
+ {
+  "id": "ed107428",
+  "de": "editor.html",
+  "texto": "Stop all"
+ },
+ {
+  "id": "156f28cc",
+  "de": "editor.html",
+  "texto": "Tap a set of points or the turntable to move it: green shows which way the train will go. The numbers show the length of each section of track between points. The diagram stays the same."
  },
  {
   "id": "415b4afe",
@@ -3513,6 +3558,91 @@
   "id": "f67f1c88",
   "de": "editor.html",
   "texto": "Suggested layout opened in a new plan. Make any changes you like and save it."
+ },
+ {
+  "id": "ed764a8f",
+  "de": "editor.html",
+  "texto": "Draw a layout first."
+ },
+ {
+  "id": "0e79c1f7",
+  "de": "editor.html",
+  "texto": "Train in place. Increase its speed to get it moving."
+ },
+ {
+  "id": "b08ef8c0",
+  "de": "editor.html",
+  "texto": "There’s no room for even a locomotive on these tracks."
+ },
+ {
+  "id": "87499e79",
+  "de": "editor.html",
+  "texto": "That train won’t fit there. Try another track or fewer coaches."
+ },
+ {
+  "id": "8d6b8378",
+  "de": "editor.html",
+  "texto": "There’s a train on the points. Wait for it to clear them."
+ },
+ {
+  "id": "e3822173",
+  "de": "editor.html",
+  "texto": "Speed of train {0}{1}"
+ },
+ {
+  "id": "1beb3cb9",
+  "de": "programas.js",
+  "texto": "Train {0}{1}"
+ },
+ {
+  "id": "8f6f0fee",
+  "de": "editor.html",
+  "texto": "{0} km/h"
+ },
+ {
+  "id": "ed789f03",
+  "de": "editor.html",
+  "texto": "Reverses automatically at the end of the track"
+ },
+ {
+  "id": "abcd4f86",
+  "de": "editor.html",
+  "texto": "It’s {0} long."
+ },
+ {
+  "id": "a0cecad8",
+  "de": "editor.html",
+  "texto": "It’s reached the end of the track."
+ },
+ {
+  "id": "a0f1c76a",
+  "de": "editor.html",
+  "texto": "Waiting for the train ahead to move."
+ },
+ {
+  "id": "0efdee7b",
+  "de": "editor.html",
+  "texto": "Waiting for the turntable to line up with its track."
+ },
+ {
+  "id": "624110b0",
+  "de": "editor.html",
+  "texto": "Running."
+ },
+ {
+  "id": "2927b3da",
+  "de": "editor.html",
+  "texto": "Stopped."
+ },
+ {
+  "id": "6793fdd6",
+  "de": "editor.html",
+  "texto": "It’s on a set of points or a crossing. No other train can pass through."
+ },
+ {
+  "id": "5e981b72",
+  "de": "editor.html",
+  "texto": "Tap the track where you want to place the train."
  },
  {
   "id": "705a5fc6",
@@ -5973,11 +6103,6 @@
   "id": "6011060e",
   "de": "programas.js",
   "texto": "There is not enough continuous track to place the train in starting block {0}."
- },
- {
-  "id": "1beb3cb9",
-  "de": "programas.js",
-  "texto": "Train {0}{1}"
  },
  {
   "id": "efcb73f4",

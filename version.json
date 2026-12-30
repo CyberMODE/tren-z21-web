@@ -1,11 +1,9 @@
 {
- "version": "0.11.0",
- "fecha": "2026-12-30 06:10",
- "archivo": "tren-0.11.0.zip",
+ "version": "0.12.0",
+ "fecha": "2026-12-30 15:23",
+ "archivo": "tren-0.12.0.zip",
  "novedades": [
-  "El editor propone circuitos con las vías que tienes y el tamaño de tu tablero, en una o dos plantas",
-  "También los diseña comprando lo que falte, con su lista de materiales",
-  "«Mis vías»: apunta cuántas piezas tienes y cada dibujo te dice cuáles faltan",
-  "Los dibujos sin guardar se quedan en la lista del editor"
+  "Prueba tus dibujos con trenes: hasta cuatro a la vez, moviendo los desvíos y la placa giratoria",
+  "Mira si un tren cabe en el apartadero: el editor te dice lo que mide cada vía entre desvíos"
  ]
 }

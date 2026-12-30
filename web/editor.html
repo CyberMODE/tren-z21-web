@@ -13,7 +13,7 @@ button,select,input{font:inherit;color:inherit}
 button,select{font-weight:600;min-height:44px;padding:0 14px;border:1px solid var(--line);background:var(--surface);cursor:pointer}
 button:hover{border-color:var(--green)}button:disabled{opacity:.45;cursor:default}
 button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
-.principal:not(:disabled){background:var(--green);border-color:var(--green)}
+.principal:not(:disabled):not([aria-pressed=true]){background:var(--green);border-color:var(--green)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .junto{display:flex}.junto button{border-radius:0;margin-left:-1px}.junto button:first-child{margin:0}
 input[type=text],input[type=number]{min-height:44px;font-size:16px;padding:0 10px;border:1px solid var(--line)}input[type=number]{width:86px}input[type=text]{width:100%}
@@ -40,13 +40,15 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left
 .falta{color:var(--warning);font-weight:700}
 #mias h3{font-size:.82rem;margin:12px 0 5px;color:var(--muted);letter-spacing:0}#mias .rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:4px 14px}
 #mias label{display:flex;align-items:center;gap:8px;font-size:.87rem;line-height:1.25}#mias label>span{flex:1}#mias input{width:66px}#mias input.hay{border-color:var(--green);font-weight:700}
+.taller.rueda{grid-template-columns:minmax(0,1fr)}.rueda #cajon,.rueda #cierres{display:none}.rueda #mesa{height:min(54vh,620px)}.rueda #v .pieza{cursor:grab}.rueda #v .mueve{cursor:pointer}#v .coche{pointer-events:none}
+#trenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}.tren{border:1px solid var(--line);border-left:8px solid var(--c);border-radius:10px;padding:8px 12px;background:var(--soft)}.tren h3{margin:0;font-size:.95rem;display:flex;justify-content:space-between;gap:8px}.tren h3 output{font-variant-numeric:tabular-nums;white-space:nowrap}.tren input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--green)}.tren p{margin:0 0 6px;font-size:.87rem;min-height:1.4em}.tren .fila{margin:6px 0 0}.tren label{font-size:.87rem;display:flex;align-items:center;gap:8px;min-height:44px}.tren input[type=checkbox]{width:20px;height:20px;accent-color:var(--green)}
 [hidden]{display:none!important}
-@media(max-width:799px){.taller{grid-template-columns:minmax(0,1fr)}#mesa{height:52vh}#cajon{height:auto;padding:8px}#piezas{display:flex;gap:6px;overflow:auto hidden;padding-bottom:6px}#piezas h2{display:none}#piezas div{display:flex;gap:6px;flex:none}#piezas button{grid-template-columns:1fr;gap:2px;width:112px;flex:none;align-content:start;font-size:.78rem}#piezas svg{width:100%}}
+@media(max-width:799px){.taller{grid-template-columns:minmax(0,1fr)}#mesa{height:52vh}.rueda #mesa{height:36vh;min-height:250px}#cajon{height:auto;padding:8px}#piezas{display:flex;gap:6px;overflow:auto hidden;padding-bottom:6px}#piezas h2{display:none}#piezas div{display:flex;gap:6px;flex:none}#piezas button{grid-template-columns:1fr;gap:2px;width:112px;flex:none;align-content:start;font-size:.78rem}#piezas svg{width:100%}}
 @media print{body{background:#fff}header,#pie,.fila,#cajon,.lupa,#dice,#ficha,#propone,main~*{display:none!important}.taller{display:block}#mesa{height:auto;aspect-ratio:16/9;border:0}}
 </style><link rel="stylesheet" href="/estilo.css"></head><body>
 <header><div class="wrap top"><a class="marca" href="/mandos" aria-label="Tren. Ir a los mandos"><img src="/icono.svg" alt="" width="44" height="44"></a><h1>Editor</h1><nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes">Listado</a><a href="/tracks">Tracks</a><a href="/editor" aria-current="page">Editor</a><a href="/demo">Demo</a><a href="/">Ajustes</a></nav></div></header>
 <main class="wrap">
-<div class="fila"><select id="cual" aria-label="Dibujo"></select><button id="guardar" class="principal" type="button">Guardar</button><button id="nuevo" type="button">Nuevo</button><button id="abrep" type="button" aria-expanded="false" aria-controls="propone">Proponer circuitos</button><span class="junto"><button id="atras" type="button">Deshacer</button><button id="rehace" type="button">Rehacer</button></span><span id="estado" class="muted"></span></div>
+<div class="fila"><select id="cual" aria-label="Dibujo"></select><button id="guardar" class="principal" type="button">Guardar</button><button id="nuevo" type="button">Nuevo</button><button id="abrep" type="button" aria-expanded="false" aria-controls="propone">Proponer circuitos</button><button id="prueba" type="button" aria-expanded="false" aria-controls="marcha">Probar con trenes</button><span class="junto"><button id="atras" type="button">Deshacer</button><button id="rehace" type="button">Rehacer</button></span><span id="estado" class="muted"></span></div>
 <section class="card" id="propone" hidden aria-label="Proponer circuitos"><h2>Proponer circuitos</h2>
 <div class="fila"><select id="psis" aria-label="Sistema de vía"></select><label class="dato">Tablero (cm)<input id="pancho" type="number" min="20" max="1000" aria-label="Ancho del tablero en cm"></label><label class="dato">×<input id="palto" type="number" min="20" max="1000" aria-label="Fondo del tablero en cm"></label>
 <span class="junto" role="group" aria-label="Plantas"><button data-plantas="1" type="button">Una planta</button><button data-plantas="2" type="button">Dos plantas</button></span>
@@ -60,7 +62,10 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left
 <div id="piezas"></div></section>
 <div><div id="mesa"><svg id="v" role="img" aria-label="Plano del circuito"></svg><div class="lupa"><button id="mas" type="button" aria-label="Acercar">+</button><button id="menos" type="button" aria-label="Alejar">−</button><button id="todo" type="button" aria-label="Ver todo">⤢</button></div></div>
 <p id="dice" role="status">Cargando…</p>
-<div class="fila"><button id="unep" type="button">Cerrar con piezas</button><button id="unef" type="button">Cerrar con flexible</button><button id="refs" type="button">Referencias</button><label class="dato">Pendiente al añadir (%)<input id="pend" type="number" step="0.5" min="-6" max="6" value="0"></label></div>
+<section class="card" id="marcha" hidden aria-label="Probar con trenes"><h2>Probar con trenes</h2>
+<div class="fila"><label class="dato">Locomotora y<input id="tn" type="number" inputmode="numeric" min="0" max="30" value="3" aria-label="Cuántos coches o vagones"></label><select id="tt" aria-label="Qué lleva"><option value="165">coches de viajeros</option><option value="85">vagones de mercancías</option></select><button id="tpon" class="principal" type="button">Poner tren</button><button id="tpara" type="button">Parar todos</button><span id="tlargo" class="muted"></span></div>
+<div id="trenes"></div><p class="muted" style="margin:8px 0 0">Toca un desvío o la placa giratoria para moverlos: lo verde es por donde irá el tren. Los números son lo que mide cada vía entre desvíos. El dibujo no cambia.</p></section>
+<div class="fila" id="cierres"><button id="unep" type="button">Cerrar con piezas</button><button id="unef" type="button">Cerrar con flexible</button><button id="refs" type="button">Referencias</button><label class="dato">Pendiente al añadir (%)<input id="pend" type="number" step="0.5" min="-6" max="6" value="0"></label></div>
 <section class="card" id="ficha" hidden aria-label="Pieza elegida"><h2 id="fnom"></h2>
 <div class="fila"><button id="gira" type="button">Girar</button><button id="voltea" type="button">Voltear</button><button id="conjunto" type="button">Elegir lo que va unido</button><button id="duplica" type="button">Duplicar</button><button id="borra" type="button">Quitar del dibujo</button><button id="suelta" type="button">Cerrar</button></div>
 <div class="fila"><label class="dato">Altura (cm)<input id="fz" type="number" step="0.5" min="-50" max="200"></label><label class="dato" id="lpend">Pendiente (%)<input id="fp" type="number" step="0.5" min="-6" max="6"></label><label class="dato" id="llargo">Largo (mm)<input id="fl" type="number" min="30" max="914"></label><label class="dato" id="lgiro">Giro (°)<input id="fg" type="number" min="-180" max="180"></label></div></section>
@@ -71,7 +76,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left
 <div class="fila"><label class="dato" style="flex:1 1 240px">Nombre<input id="nom" type="text" maxlength="40" autocomplete="off"></label><label class="dato">Tablero (cm)<input id="ancho" type="number" min="20" max="1000" aria-label="Ancho del tablero en cm"></label><label class="dato">×<input id="alto" type="number" min="20" max="1000" aria-label="Fondo del tablero en cm"></label><button id="centra" type="button">Centrar en el tablero</button></div>
 <div class="fila"><button id="ovalo" type="button">Empezar con un óvalo</button><button id="baja" type="button">Descargar archivo</button><button id="abre" type="button">Abrir archivo</button><input id="archivo" type="file" accept=".json,application/json" hidden><button id="elimina" type="button">Eliminar dibujo</button></div></section>
 </main>
-<script src="/vias.js"></script><script src="/trazado.js"></script>
+<script src="/vias.js"></script><script src="/trazado.js"></script><script src="/circula.js"></script>
 <script>
 "use strict";
 const $=i=>document.getElementById(i),{forma,componer,inversa,colocar,gira}=Trazado,svg=$('v');
@@ -99,7 +104,7 @@ function forme(p){const k=[p.s,p.r,p.e?1:0,p.fin||''].join('|');let f=formas.get
 // Pieza: s sistema, r referencia, x y a (pose de su entrada), e espejo, z altura (mm) en la entrada, pe pendiente en %, fin (solo la flexible).
 let MIAS={};
 let D={id:'',nombre:'',ancho:1200,alto:600,piezas:[]},guardado='',lista=[],pila=[],pilaR=[];
-let sel=new Set(),activa=null,modo=null,mano='d',refs=false,U={uniones:[],libres:[]},vista=null,sis=VIAS[0].id;
+let M=null,sel=new Set(),activa=null,modo=null,mano='d',refs=false,U={uniones:[],libres:[]},vista=null,sis=VIAS[0].id;
 const pose=p=>[p.x,p.y,p.a],ponPose=(p,q)=>{p.x=red(q[0],3);p.y=red(q[1],3);p.a=red(q[2],4)};
 const llana=p=>'dxp'.includes(spec(p).t);
 const alturas=p=>{const f=forme(p);return f.puertos.map((_,i)=>i&&!llana(p)?p.z+f.rutas[0].largo*p.pe/100:p.z)};
@@ -123,8 +128,8 @@ const texto=()=>JSON.stringify(empaca()),sucio=()=>texto()!==guardado;
 function marca(){const s=sucio(),hay=D.piezas.length>0;mem.pon(BORRADOR+D.id,s?empaca():null);if(s&&D.piezas.length)mem.pon('tren.editor.ultimo',D.id);$('guardar').disabled=!s;$('estado').textContent=s?'Sin guardar':guardado?'Guardado en la placa':'';$('atras').disabled=!pila.length;$('rehace').disabled=!pilaR.length;
  for(const b of['centra','baja','copia','imprime'])$(b).disabled=!hay;$('ovalo').disabled=hay}
 function apunta(t=JSON.stringify(D)){pila.push(t);if(pila.length>80)pila.shift();pilaR=[]}
-function cambio(f){const t=JSON.stringify(D);f();if(JSON.stringify(D)!==t)apunta(t);pinta()}
-function vuelve(de,a){if(!de.length)return;a.push(JSON.stringify(D));D=JSON.parse(de.pop());sel.clear();activa=null;modo=null;pinta()}
+function cambio(f){apaga();const t=JSON.stringify(D);f();if(JSON.stringify(D)!==t)apunta(t);pinta()}
+function vuelve(de,a){if(!de.length)return;apaga();a.push(JSON.stringify(D));D=JSON.parse(de.pop());sel.clear();activa=null;modo=null;pinta()}
 function di(t,mal){$('dice').textContent=t;$('dice').className=mal?'mal':''}
 
 /* ---------- vista ---------- */
@@ -135,18 +140,20 @@ function acerca(k,cx=vista.x,cy=vista.y){const w=Math.min(20000,Math.max(120,vis
 const enMesa=e=>{const c=svg.getBoundingClientRect();return[vista.x+(e.clientX-c.left-c.width/2)*vista.mm,vista.y+(e.clientY-c.top-c.height/2)*vista.mm]};
 
 const camino=r=>'M'+r.pts.map(q=>red(q[0])+' '+red(q[1])).join('L');
-function dibujo(p,i){const f=forme(p),q=spec(p),w=SIS[p.s].ancho,d=f.rutas.map(camino).join(''),s=sel.has(i);
- let t='';if(q.t==='p')t=`<circle cx="${q.R}" cy="0" r="${q.foso}" fill="var(--soft)" stroke="var(--desv)" stroke-width="2"/><circle cx="${q.R}" cy="0" r="${q.R}" fill="none" stroke="var(--line)" stroke-width="1"/><path d="M${q.R-q.foso} 0H${q.R+q.foso}" stroke="var(--bronce)" stroke-width="22"/>`+vias(`M${q.R-q.foso} 0H${q.R+q.foso}`,0,'var(--bronce)');
- else t=`<path d="${d}" fill="none" stroke="${s?'var(--focus)':p.z>5?'var(--alta)':'var(--balasto)'}" stroke-width="${s?w+7:w}"/>`+vias(d,q.m,p.z>5?'var(--alta)':undefined)+(q.t==='b'?`<path d="M${q.L} -9V9" stroke="var(--danger)" stroke-width="5"/>`:'');
+function dibujo(p,i){const f=forme(p),q=spec(p),w=SIS[p.s].ancho,d=f.rutas.map(camino).join(''),s=sel.has(i),va=M&&M.posiciones(i)>1?M.posicion(i):-1;
+ let t='';if(q.t==='p')t=`<circle cx="${q.R}" cy="0" r="${q.foso}" fill="var(--soft)" stroke="var(--desv)" stroke-width="2"/><circle cx="${q.R}" cy="0" r="${q.R}" fill="none" stroke="var(--line)" stroke-width="1"/><g transform="rotate(${va>0?va*360/q.N:0} ${q.R} 0)"><path d="M${q.R-q.foso} 0H${q.R+q.foso}" stroke="var(--bronce)" stroke-width="22"/>`+vias(`M${q.R-q.foso} 0H${q.R+q.foso}`,0,'var(--bronce)')+'</g>';
+ else t=`<path d="${d}" fill="none" stroke="${s?'var(--focus)':p.z>5?'var(--alta)':'var(--balasto)'}" stroke-width="${s?w+7:w}"/>`+vias(d,q.m,p.z>5?'var(--alta)':undefined)+(q.t==='b'?`<path d="M${q.L} -9V9" stroke="var(--danger)" stroke-width="5"/>`:'')+(va<0?'':`<path d="${abiertas(f,va).map(camino).join('')}" fill="none" stroke="var(--puesto)" stroke-width="5"/>`);
  if(q.t!=='p')t+=f.puertos.map(([x,y,a])=>`<path d="M0 -${w/2}V${w/2}" transform="translate(${red(x)} ${red(y)}) rotate(${red(a)})" stroke="var(--muted)" stroke-width="1"/>`).join('');
  if(refs){const r=f.rutas[f.rutas.length>1&&q.t==='d'?1:0],m=r.pts[r.pts.length>>1],c=r.pts.length>2?m:[(r.pts[0][0]+r.pts.at(-1)[0])/2,(r.pts[0][1]+r.pts.at(-1)[1])/2];t+=`<g transform="translate(${red(c[0])} ${red(c[1])}) rotate(${red(-p.a)})"><rect x="${-p.r.length*4-3}" y="-8" width="${p.r.length*8+6}" height="16" rx="4" fill="var(--surface)" stroke="var(--line)"/><text font-size="12">${esc(p.r)}</text></g>`}
- return`<g class="pieza" data-i="${i}" transform="translate(${p.x} ${p.y}) rotate(${p.a})"${s?' data-sel="1"':''}><path d="${d}" fill="none" stroke="transparent" stroke-width="30"/>${t}</g>`}
+ return`<g class="pieza${va<0?'':' mueve'}" data-i="${i}" transform="translate(${p.x} ${p.y}) rotate(${p.a})"${s?' data-sel="1"':''}><path d="${d}" fill="none" stroke="transparent" stroke-width="30"/>${t}</g>`}
 const vias=(d,motor,fondo='var(--balasto)')=>`<path d="${d}" fill="none" stroke="${motor?'var(--bronce)':'var(--desv)'}" stroke-width="10.6"/><path d="${d}" fill="none" stroke="${fondo}" stroke-width="7.4"/>`;
-function pintaPlano(){const orden=D.piezas.map((p,i)=>i).sort((a,b)=>D.piezas[a].z-D.piezas[b].z||a-b);
+// Por alturas, de 5 en 5 cm: entre una y otra van los trenes, para que pasen por debajo de los puentes.
+const banda=z=>Math.floor((z+25)/50),media=i=>{const z=alturas(D.piezas[i]);return(Math.min(...z)+Math.max(...z))/2};
+function pintaPlano(){const orden=D.piezas.map((p,i)=>i).sort((a,b)=>banda(media(a))-banda(media(b))||D.piezas[a].z-D.piezas[b].z||a-b);
  let r='';for(let x=100;x<D.ancho;x+=100)r+=`M${x} 0V${D.alto}`;for(let y=100;y<D.alto;y+=100)r+=`M0 ${y}H${D.ancho}`;
- svg.innerHTML=`<rect width="${D.ancho}" height="${D.alto}" fill="var(--surface)" stroke="var(--bronce)" stroke-width="3"/><path d="${r}" stroke="var(--line)" stroke-width=".8" opacity=".55"/><g id="vias">${orden.map(i=>dibujo(D.piezas[i],i)).join('')}</g><g id="puntas"></g>`;puntas()}
+ svg.innerHTML=`<rect width="${D.ancho}" height="${D.alto}" fill="var(--surface)" stroke="var(--bronce)" stroke-width="3"/><path d="${r}" stroke="var(--line)" stroke-width=".8" opacity=".55"/><g id="vias">${[...new Set(orden.map(i=>banda(media(i))))].map((b,k,l)=>`<g>${orden.filter(i=>banda(media(i))===b).map(i=>dibujo(D.piezas[i],i)).join('')}</g>${k===l.length-1?'<g id="medidas"></g>':''}<g data-banda="${b}"></g>`).join('')}</g><g id="puntas"></g>`;puntas();pintaTrenes(true)}
 // Los extremos libres, siempre del mismo tamaño en pantalla.
-function puntas(){const g=$('puntas');if(!g)return;const k=vista.mm;
+function puntas(){const g=$('puntas');if(!g)return;const k=vista.mm;if(M){$('medidas').innerHTML=medidas(k);return}
  g.innerHTML=U.libres.filter(([i])=>spec(D.piezas[i]).t!=='p'||sel.has(i)||activa?.[0]===i||modo).map(([i,j])=>{const q=puerto(i,j),a=activa&&activa[0]===i&&activa[1]===j,z=alturas(D.piezas[i])[j],p=spec(D.piezas[i]).t==='p';
   return`<g class="punta" data-p="${i},${j}" transform="translate(${red(q[0])} ${red(q[1])})"><circle r="${(p?7:17)*k}" fill="transparent"/><circle r="${(a?9:p?4:6)*k}" fill="${a?'var(--puesto)':'var(--surface)'}" stroke="${a?'var(--text)':'var(--danger)'}" stroke-width="${2*k}"/>${a?`<path d="M0 0H${22*k}M${15*k} ${-6*k}L${22*k} 0L${15*k} ${6*k}" transform="rotate(${q[2]})" fill="none" stroke="var(--text)" stroke-width="${2.5*k}"/>`:''}${Math.abs(z)>=1&&!p?`<text y="${-17*k}" font-size="${11*k}">${num(z/10,1)} cm</text>`:''}</g>`}).join('')}
 
@@ -252,6 +259,7 @@ svg.addEventListener('pointermove',e=>{if(!dedos.has(e.pointerId)||!gesto)return
   for(const[i,q]of gesto.poses){ponPose(D.piezas[i],componer(T,q));const p=D.piezas[i];svg.querySelector(`[data-i="${i}"]`)?.setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${p.a})`)}}});
 function sueltaPieza(cancela){svg.classList.remove('lleva');if(gesto?.t!=='pieza')return false;if(cancela)D=JSON.parse(gesto.antes);else if(JSON.stringify(D)!==gesto.antes)apunta(gesto.antes);const u=gesto.pega&&!cancela;gesto=null;pinta();if(!cancela)di(u?'Encajada.':'Pieza movida. Al acercarla a un extremo libre, encaja sola.');return true}
 function levanta(e){if(!dedos.delete(e.pointerId))return;const g=gesto;if(g?.t==='pinza'){if(!dedos.size)gesto=null;return}if(sueltaPieza(e.type==='pointercancel'))return;gesto=null;if(g?.t!=='toque'||e.type==='pointercancel')return;
+ if(M)return tocaVia(g.i,g.de);
  if(g.punta){const a=g.punta.split(',').map(Number);if(modo){if(!modo.de){modo.de=activa=a;pinta();return di('Toca el otro extremo.')}if(a[0]===modo.de[0]&&a[1]===modo.de[1])return;return cierra(modo.con,modo.de,a)}
   activa=a;sel.clear();pinta();return di('La siguiente pieza irá en la punta verde.')}
  if(modo){modo=null;pinta();return di('Cierre cancelado.')}
@@ -260,7 +268,7 @@ function levanta(e){if(!dedos.delete(e.pointerId))return;const g=gesto;if(g?.t==
 svg.addEventListener('pointerup',levanta);svg.addEventListener('pointercancel',levanta);
 svg.addEventListener('wheel',e=>{e.preventDefault();const m=enMesa(e);if(e.ctrlKey||e.metaKey||!e.deltaX&&Math.abs(e.deltaY)>=50)acerca(Math.exp(Math.max(-60,Math.min(60,e.deltaY))*(e.ctrlKey?.01:.003)),...m);else{vista.x+=e.deltaX*vista.mm;vista.y+=e.deltaY*vista.mm;enfoca()}},{passive:false});
 addEventListener('resize',()=>{if(vista){enfoca();puntas()}});
-addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))return;const m=e.metaKey||e.ctrlKey,k=e.key.toLowerCase();
+addEventListener('keydown',e=>{if(M||e.target.closest('input,select,textarea'))return;const m=e.metaKey||e.ctrlKey,k=e.key.toLowerCase();
  if(m&&k==='z'){e.preventDefault();e.shiftKey?vuelve(pilaR,pila):vuelve(pila,pilaR)}else if(m&&k==='a'){e.preventDefault();sel=new Set(D.piezas.keys());pinta()}else if(m&&k==='s'){e.preventDefault();$('guardar').click()}else if(m)return;
  else if(k==='backspace'||k==='delete'){e.preventDefault();borrar()}else if(k==='r'&&sel.size)girar();else if(k==='v'&&sel.size)voltear();else if(k==='escape'){sel.clear();modo=null;pinta();di('')}});
 
@@ -365,9 +373,61 @@ for(const b of document.querySelectorAll('[data-plantas]'))b.onclick=()=>{planta
 for(const b of document.querySelectorAll('[data-compra]'))b.onclick=()=>{comprar=!!+b.dataset.compra;caduca();pintaPropone()};
 $('busca').onclick=buscar;
 
+/* ---------- probar con trenes ---------- */
+// M es el simulador (circula.js) mientras se prueba; al tocar el dibujo se apaga.
+const COLORES=['#cf3a2b','#2f7fc4','#b07a16','#8b55b8'],LOCO=110,MMS=1000/3.6/160,cm=mm=>num(mm/10)+' cm';   // 1 km/h a escala N, en mm/s
+let poniendo=false,antes=0,reloj=0,puestas='',TRAMOS=[];const COCHES=new Map();
+// Las rutas abiertas en una pieza que se mueve, según su posición.
+function abiertas(f,v){if(f.puertos.length===2*f.rutas.length&&f.rutas.length>2||f.rutas.every(r=>r.a===0))return[f.rutas[v]];const l=new Set();for(let k=0;k<f.puertos.length;k++){const q=f.rutas.filter(r=>r.a===k||r.b===k);if(q.length>1)l.add(q[v])}return[...l]}
+const posiciones=()=>D.piezas.map((_,i)=>M.posicion(i)).join();
+const largoTren=l=>l.reduce((a,b)=>a+b,0)+(l.length-1)*Circula.HUECO;
+const pedido=n=>[LOCO,...Array(n).fill(+$('tt').value)],cuantos=()=>Math.round(lee($('tn'),0,30)??3);
+function enciende(){if(!D.piezas.length)return di('Dibuja primero un circuito.',true);sel.clear();activa=null;modo=null;$('ficha').hidden=true;
+ M=Circula.crea(D.piezas.map(p=>({t:spec(p).t,p:pose(p),f:forme(p),z:alturas(p)})),U.uniones);TRAMOS=M.tramos();puestas=posiciones();
+ // El primero se pone solo, en la vía más larga y con los coches que quepan.
+ let t=null;for(let n=cuantos();n>=0&&!t;n=n>4?n-3:n-1)for(const v of[...TRAMOS].sort((a,b)=>b.largo-a.largo).slice(0,3)){for(const i of delMedio(v.piezas)){t=pone(n,i,forme(D.piezas[i]).rutas[0].largo/2);if(t)break}if(t)break}
+ modoPrueba(true);pintaPlano();pintaMandos();di(t?'Tren puesto. Sube su velocidad para que ande.':'No cabe ni una locomotora en estas vías.',!t);antes=performance.now();requestAnimationFrame(tic)}
+const delMedio=l=>l.map((i,k)=>[Math.abs(k-(l.length-1)/2),i]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+function modoPrueba(v){$('marcha').hidden=!v;document.querySelector('.taller').classList.toggle('rueda',v);$('prueba').setAttribute('aria-pressed',v);$('prueba').setAttribute('aria-expanded',v);if(vista&&D.piezas.length){encuadra();puntas()}}
+function apaga(){if(!M)return false;M=null;poniendo=false;COCHES.clear();modoPrueba(false);return true}
+function pone(n,i,s){for(const sentido of[1,-1]){const t=M.pon({largos:pedido(n),pieza:i,ruta:rutaDe(i),s,sentido});if(t){const usados=M.trenes.map(x=>x.c);t.c=COLORES.findIndex((_,k)=>!usados.includes(k));return t}}return null}
+const rutaDe=i=>{const f=forme(D.piezas[i]),n=M.posiciones(i),v=M.posicion(i);return n>1?f.rutas.indexOf(abiertas(f,v)[0]):0};
+// Dónde se ha tocado la vía, en mm desde el principio de su ruta.
+function sitio(i,q){const l=componer(inversa(pose(D.piezas[i])),[q[0],q[1],0]),r=forme(D.piezas[i]).rutas[rutaDe(i)];let s=0,mejor=[1e9,0];for(let k=1;k<r.pts.length;k++){const[a,b]=[r.pts[k-1],r.pts[k]],dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,t=Math.max(0,Math.min(1,((l[0]-a[0])*dx+(l[1]-a[1])*dy)/L/L)),d=Math.hypot(a[0]+dx*t-l[0],a[1]+dy*t-l[1]);if(d<mejor[0])mejor=[d,s+t*L];s+=L}return mejor[1]}
+function tocaVia(i,q){if(i<0)return;if(poniendo){const t=pone(cuantos(),i,sitio(i,q));if(!t)return di('Ahí no cabe ese tren. Prueba en otra vía o con menos coches.',true);poniendo=false;pintaPlano();pintaMandos();return di('Tren puesto. Sube su velocidad para que ande.')}
+ const n=M.posiciones(i);if(n<2)return;
+ let v=(M.posicion(i)+1)%n;if(spec(D.piezas[i]).t==='p'){const con=new Set;for(const[a,pa,b,pb]of U.uniones){if(a===i)con.add(pa%n);if(b===i)con.add(pb%n)}for(let k=0;k<n&&con.size&&!con.has(v);k++)v=(v+1)%n}
+ if(!M.mueve(i,v))return di('Hay un tren encima: espera a que pase.',true);di('');pintaPlano()}
+// Lo que mide cada vía entre desvíos, en su pieza del medio.
+function medidas(k){if(TRAMOS.length<2)return'';return TRAMOS.filter(t=>t.largo>=100&&t.largo/k>70).map(t=>{let s=t.largo/2,i=t.piezas[0];for(const j of t.piezas){i=j;const L=forme(D.piezas[j]).rutas[0].largo;if(s<=L)break;s-=L}
+ const r=forme(D.piezas[i]).rutas[0],m=r.pts.length>2?r.pts[r.pts.length>>1]:[(r.pts[0][0]+r.pts[1][0])/2,(r.pts[0][1]+r.pts[1][1])/2],q=componer(pose(D.piezas[i]),[...m,0]),x=cm(t.largo),w=(x.length*7+10)*k;
+ return`<g transform="translate(${red(q[0])} ${red(q[1])})" pointer-events="none"><rect x="${-w/2}" y="${-9*k}" width="${w}" height="${18*k}" rx="${5*k}" fill="var(--surface)" stroke="var(--line)" stroke-width="${k}"/><text font-size="${11.5*k}">${x}</text></g>`}).join('')}
+function pintaTrenes(nuevo){if(nuevo)COCHES.clear();if(!M)return;const vivos=new Set;
+ for(const t of M.trenes)M.coches(t).forEach((c,k)=>{const id=t.c+'.'+k;vivos.add(id);let g=COCHES.get(id);const b=banda(c.z);
+  if(!g){g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('class','coche');const L=c.largo;g.innerHTML=`<rect x="${-L/2}" y="-9.5" width="${L}" height="19" rx="${k?3:5}" fill="${COLORES[t.c]}" stroke="var(--surface)" stroke-width="1.5"/>`+(k?`<path d="M${-L/2+7} 0H${L/2-7}" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>`:`<path d="M${L/2-16} -6.5L${L/2-6} 0L${L/2-16} 6.5" fill="none" stroke="#fff" stroke-width="3"/>`);COCHES.set(id,g)}
+  if(g.banda!==b){const l=[...svg.querySelectorAll('[data-banda]')];(l.filter(e=>+e.dataset.banda<=b).pop()||l[0]).append(g);g.banda=b}
+  g.setAttribute('transform',`translate(${red(c.x)} ${red(c.y)}) rotate(${red(c.a)})`)});
+ for(const[id,g]of COCHES)if(!vivos.has(id)){g.remove();COCHES.delete(id)}}
+function pintaMandos(){$('trenes').innerHTML=M.trenes.map(t=>`<article class="tren" data-t="${t.c}" style="--c:${COLORES[t.c]}"><h3><span>Tren ${t.c+1}</span><output>${Math.round(t.pide/MMS)} km/h</output></h3><input type="range" min="0" max="140" step="5" value="${Math.round(t.pide/MMS)}" aria-label="Velocidad del tren ${t.c+1}"><p class="muted" data-dice></p><label><input type="checkbox"${t.vuelve?' checked':''}>Al llegar al final, vuelve solo</label><div class="fila"><button type="button" data-h="invierte">Cambiar de sentido</button><button type="button" data-h="quita">Quitar</button></div></article>`).join('');$('tpon').disabled=M.trenes.length>=COLORES.length;$('tpon').setAttribute('aria-pressed',poniendo);$('tpara').disabled=!M.trenes.length;pintaLargo();diTrenes()}
+const pintaLargo=()=>{$('tlargo').textContent=`Mide ${cm(largoTren(pedido(cuantos())))}.`};
+function diTrenes(){for(const e of $('trenes').children){const t=deMando(e);if(!t)continue;
+ const l=[`Mide ${cm(largoTren(t.largos))}.`,t.motivo==='fin'?'Ha llegado al final de la vía.':t.motivo==='tren'?'Espera: hay un tren delante.':t.motivo==='puente'?'Espera a que la placa se ponga en su vía.':t.v?'Circulando.':'Parado.'];
+ if(!t.v&&ocupa(t))l.push('Pisa un desvío o un cruce: por ahí no puede pasar otro.');
+ const p=e.querySelector('[data-dice]'),h=l.map(x=>`<span>${x}</span>`).join(' ');if(p.dataset.x!==h){p.dataset.x=h;p.innerHTML=h}}}
+const deMando=e=>M?.trenes.find(t=>t.c===+e.closest('[data-t]')?.dataset.t);
+// Si este tren (y no otro) tiene algo encima de un desvío o de un cruce.
+const ocupa=t=>M.camino(t).some(q=>D.piezas.some((p,i)=>{if(!'dx'.includes(spec(p).t)||!M.ocupada(i))return false;const l=componer(inversa(pose(p)),[q[0],q[1],0]);return forme(p).rutas.some(r=>r.pts.some((b,k)=>k&&cercaDe(l,r.pts[k-1],b)<1))}));
+function cercaDe(p,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],t=Math.max(0,Math.min(1,((p[0]-a[0])*dx+(p[1]-a[1])*dy)/(dx*dx+dy*dy||1)));return Math.hypot(a[0]+dx*t-p[0],a[1]+dy*t-p[1])}
+function tic(t){if(!M)return;M.avanza(Math.min(.1,Math.max(0,(t-antes)/1000)));antes=t;const p=posiciones();if(p!==puestas){puestas=p;pintaPlano()}else pintaTrenes();if(t-reloj>250){reloj=t;diTrenes()}requestAnimationFrame(tic)}
+$('prueba').onclick=()=>{if(apaga()){pinta();di('')}else enciende()};
+$('tpon').onclick=()=>{poniendo=!poniendo;$('tpon').setAttribute('aria-pressed',poniendo);di(poniendo?'Toca la vía donde quieres el tren.':'')};
+$('tpara').onclick=()=>{for(const t of M.trenes)t.pide=0;pintaMandos()};$('tn').onchange=()=>{$('tn').value=cuantos();pintaLargo()};$('tt').onchange=pintaLargo;
+$('trenes').oninput=e=>{const t=deMando(e.target);if(!t)return;if(e.target.type==='range'){t.pide=e.target.value*MMS;e.target.closest('.tren').querySelector('output').textContent=e.target.value+' km/h'}else t.vuelve=e.target.checked};
+$('trenes').onclick=e=>{const h=e.target.closest('[data-h]')?.dataset.h,t=h&&deMando(e.target);if(!t)return;M[h](t);if(h==='quita')pintaMandos();diTrenes()};
+
 /* ---------- guardar ---------- */
 const nuevoId=()=>'v'+Date.now().toString(36);
-function pon(d,g){D=d;guardado=g;pila=[];pilaR=[];sel.clear();activa=null;modo=null;encuadra();pinta();elige()}
+function pon(d,g){apaga();D=d;guardado=g;pila=[];pilaR=[];sel.clear();activa=null;modo=null;encuadra();pinta();elige()}
 const blanco=()=>({id:nuevoId(),nombre:'Circuito '+(lista.length+1),ancho:1200,alto:600,piezas:[]});
 // Dibujos con piezas que solo están en este aparato, el último primero.
 function sueltos(){const l=[];try{for(const k of Object.keys(localStorage).filter(k=>k.startsWith(BORRADOR)).sort().reverse()){const o=mem.lee(k),id=k.slice(BORRADOR.length);if(id&&id!==D.id&&Array.isArray(o?.piezas)&&o.piezas.length&&!lista.some(x=>x.id===id))l.push({id,nombre:String(o.nombre||'Dibujo').slice(0,40),solo:1})}}catch{}return l}

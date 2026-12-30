@@ -77,3 +77,4 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 
 - «Mis vías» se guarda como un dibujo más, con `id` `mis-vias`, `piezas` y `sistemas` vacíos y `vias: {sistema: {referencia: cantidad}}`. La página lo quita de la lista de dibujos.
 - `/proponer.js` (una planta), `/niveles.js` (dos alturas) y `/obrero.js` (los ejecuta en segundo plano en el navegador): la placa solo los sirve.
+- `/circula.js`: los trenes de «Probar con trenes» del editor, también en el navegador. No mueve nada de la maqueta.

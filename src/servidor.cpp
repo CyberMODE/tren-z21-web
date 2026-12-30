@@ -45,6 +45,8 @@ extern const uint8_t proponerJs[] asm("_binary_web_gz_proponer_js_gz_start");
 extern const uint8_t proponerJsFin[] asm("_binary_web_gz_proponer_js_gz_end");
 extern const uint8_t nivelesJs[] asm("_binary_web_gz_niveles_js_gz_start");
 extern const uint8_t nivelesJsFin[] asm("_binary_web_gz_niveles_js_gz_end");
+extern const uint8_t circulaJs[] asm("_binary_web_gz_circula_js_gz_start");
+extern const uint8_t circulaJsFin[] asm("_binary_web_gz_circula_js_gz_end");
 extern const uint8_t obreroJs[] asm("_binary_web_gz_obrero_js_gz_start");
 extern const uint8_t obreroJsFin[] asm("_binary_web_gz_obrero_js_gz_end");
 extern const uint8_t programasJs[] asm("_binary_web_gz_programas_js_gz_start");
@@ -1824,6 +1826,7 @@ void iniciar() {
     web.on("/trazado.js", HTTP_GET, [] { enviarGuion(trazadoJs, trazadoJsFin); });
     web.on("/proponer.js", HTTP_GET, [] { enviarGuion(proponerJs, proponerJsFin); });
     web.on("/niveles.js", HTTP_GET, [] { enviarGuion(nivelesJs, nivelesJsFin); });
+    web.on("/circula.js", HTTP_GET, [] { enviarGuion(circulaJs, circulaJsFin); });
     web.on("/obrero.js", HTTP_GET, [] { enviarGuion(obreroJs, obreroJsFin); });
     web.on("/api/trenes", HTTP_GET, trenesJson);
     web.on("/api/tracks", HTTP_GET, verTracks);

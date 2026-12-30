@@ -2790,6 +2790,21 @@
   "texto": "Ver todo"
  },
  {
+  "id": "ef377517",
+  "de": "editor.html",
+  "texto": "Probar con trenes"
+ },
+ {
+  "id": "f9ca1b81",
+  "de": "editor.html",
+  "texto": "Cuántos coches o vagones"
+ },
+ {
+  "id": "3a6cdf43",
+  "de": "editor.html",
+  "texto": "Qué lleva"
+ },
+ {
   "id": "d183adf6",
   "de": "editor.html",
   "texto": "Pieza elegida"
@@ -2878,6 +2893,36 @@
   "id": "6f6a7828",
   "de": "editor.html",
   "texto": "Derecha ↱"
+ },
+ {
+  "id": "a4e4cb2e",
+  "de": "editor.html",
+  "texto": "Locomotora y"
+ },
+ {
+  "id": "61657670",
+  "de": "editor.html",
+  "texto": "coches de viajeros"
+ },
+ {
+  "id": "176054db",
+  "de": "editor.html",
+  "texto": "vagones de mercancías"
+ },
+ {
+  "id": "d35ce788",
+  "de": "editor.html",
+  "texto": "Poner tren"
+ },
+ {
+  "id": "ed107428",
+  "de": "editor.html",
+  "texto": "Parar todos"
+ },
+ {
+  "id": "156f28cc",
+  "de": "editor.html",
+  "texto": "Toca un desvío o la placa giratoria para moverlos: lo verde es por donde irá el tren. Los números son lo que mide cada vía entre desvíos. El dibujo no cambia."
  },
  {
   "id": "415b4afe",
@@ -3513,6 +3558,91 @@
   "id": "f67f1c88",
   "de": "editor.html",
   "texto": "Propuesta abierta en un dibujo nuevo. Cámbiala como quieras y guárdala."
+ },
+ {
+  "id": "ed764a8f",
+  "de": "editor.html",
+  "texto": "Dibuja primero un circuito."
+ },
+ {
+  "id": "0e79c1f7",
+  "de": "editor.html",
+  "texto": "Tren puesto. Sube su velocidad para que ande."
+ },
+ {
+  "id": "b08ef8c0",
+  "de": "editor.html",
+  "texto": "No cabe ni una locomotora en estas vías."
+ },
+ {
+  "id": "87499e79",
+  "de": "editor.html",
+  "texto": "Ahí no cabe ese tren. Prueba en otra vía o con menos coches."
+ },
+ {
+  "id": "8d6b8378",
+  "de": "editor.html",
+  "texto": "Hay un tren encima: espera a que pase."
+ },
+ {
+  "id": "e3822173",
+  "de": "editor.html",
+  "texto": "Velocidad del tren {0}{1}"
+ },
+ {
+  "id": "1beb3cb9",
+  "de": "editor.html",
+  "texto": "Tren {0}{1}"
+ },
+ {
+  "id": "8f6f0fee",
+  "de": "editor.html",
+  "texto": "{0} km/h"
+ },
+ {
+  "id": "ed789f03",
+  "de": "editor.html",
+  "texto": "Al llegar al final, vuelve solo"
+ },
+ {
+  "id": "abcd4f86",
+  "de": "editor.html",
+  "texto": "Mide {0}."
+ },
+ {
+  "id": "a0cecad8",
+  "de": "editor.html",
+  "texto": "Ha llegado al final de la vía."
+ },
+ {
+  "id": "a0f1c76a",
+  "de": "editor.html",
+  "texto": "Espera: hay un tren delante."
+ },
+ {
+  "id": "0efdee7b",
+  "de": "editor.html",
+  "texto": "Espera a que la placa se ponga en su vía."
+ },
+ {
+  "id": "624110b0",
+  "de": "editor.html",
+  "texto": "Circulando."
+ },
+ {
+  "id": "2927b3da",
+  "de": "editor.html",
+  "texto": "Parado."
+ },
+ {
+  "id": "6793fdd6",
+  "de": "editor.html",
+  "texto": "Pisa un desvío o un cruce: por ahí no puede pasar otro."
+ },
+ {
+  "id": "5e981b72",
+  "de": "editor.html",
+  "texto": "Toca la vía donde quieres el tren."
  },
  {
   "id": "705a5fc6",
@@ -5973,11 +6103,6 @@
   "id": "6011060e",
   "de": "programas.js",
   "texto": "No hay longitud continua suficiente para colocar el tren en el cantón inicial {0}."
- },
- {
-  "id": "1beb3cb9",
-  "de": "programas.js",
-  "texto": "Tren {0}{1}"
  },
  {
   "id": "efcb73f4",
