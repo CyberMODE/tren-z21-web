@@ -985,14 +985,14 @@
   "texto": "Repeat"
  },
  {
-  "id": "5300a702",
-  "de": "trenes.html",
-  "texto": "Your own photo, on the microSD"
- },
- {
   "id": "37c67de5",
   "de": "trenes.html",
   "texto": "Photo: {0}"
+ },
+ {
+  "id": "5300a702",
+  "de": "trenes.html",
+  "texto": "Your own photo, on the microSD"
  },
  {
   "id": "b287d108",
@@ -1045,9 +1045,19 @@
   "texto": "Saving photo…"
  },
  {
-  "id": "93eea85e",
+  "id": "a80a32e9",
+  "de": "tracks.html",
+  "texto": "{0} cm"
+ },
+ {
+  "id": "68ec7216",
   "de": "trenes.html",
-  "texto": "Pending: change to address {0}."
+  "texto": "Coaches and wagons"
+ },
+ {
+  "id": "b44b76ee",
+  "de": "trenes.html",
+  "texto": "There are {0}. In the Editor, ‘Test with trains’ uses their actual lengths."
  },
  {
   "id": "95a7ca4e",
@@ -1055,14 +1065,24 @@
   "texto": "Manufacturer"
  },
  {
-  "id": "0a1628f5",
-  "de": "trenes.html",
-  "texto": "Scale"
- },
- {
   "id": "63c70961",
   "de": "trenes.html",
   "texto": "Era"
+ },
+ {
+  "id": "bbf56e15",
+  "de": "tracks.html",
+  "texto": "Length"
+ },
+ {
+  "id": "93eea85e",
+  "de": "trenes.html",
+  "texto": "Pending: change to address {0}."
+ },
+ {
+  "id": "0a1628f5",
+  "de": "trenes.html",
+  "texto": "Scale"
  },
  {
   "id": "ce6ec414",
@@ -2080,11 +2100,6 @@
   "texto": "Length (cm)"
  },
  {
-  "id": "bbf56e15",
-  "de": "tracks.html",
-  "texto": "Length"
- },
- {
   "id": "c12ec4af",
   "de": "tracks.html",
   "texto": "Reverse direction"
@@ -2308,11 +2323,6 @@
   "id": "bb0dd13d",
   "de": "tracks.html",
   "texto": ". Includes points"
- },
- {
-  "id": "a80a32e9",
-  "de": "tracks.html",
-  "texto": "{0} cm"
  },
  {
   "id": "abe125fd",
@@ -2895,9 +2905,14 @@
   "texto": "Right ↱"
  },
  {
-  "id": "a4e4cb2e",
+  "id": "cffc68da",
   "de": "editor.html",
-  "texto": "Locomotive and"
+  "texto": "Locomotive"
+ },
+ {
+  "id": "326a28e4",
+  "de": "editor.html",
+  "texto": "Example"
  },
  {
   "id": "61657670",
@@ -2918,6 +2933,11 @@
   "id": "ed107428",
   "de": "editor.html",
   "texto": "Stop all"
+ },
+ {
+  "id": "89ae03cc",
+  "de": "editor.html",
+  "texto": "Tap the wagons in the order they go behind the locomotive."
  },
  {
   "id": "156f28cc",
@@ -3575,9 +3595,9 @@
   "texto": "There’s no room for even a locomotive on these tracks."
  },
  {
-  "id": "87499e79",
+  "id": "889d3a93",
   "de": "editor.html",
-  "texto": "That train won’t fit there. Try another track or fewer coaches."
+  "texto": "That train won’t fit there. Try another track or fewer wagons."
  },
  {
   "id": "8d6b8378",
@@ -7168,6 +7188,171 @@
   "id": "5b0c8903",
   "de": "trenes.json",
   "texto": "Decoder model (177 = MX617)"
+ },
+ {
+  "id": "ede4b193",
+  "de": "trenes.json",
+  "texto": "8000 first-class coach"
+ },
+ {
+  "id": "e3a823a3",
+  "de": "trenes.json",
+  "texto": "Renfe 8000 series first-class passenger coach"
+ },
+ {
+  "id": "79c31b3a",
+  "de": "trenes.json",
+  "texto": "8000 second-class coach"
+ },
+ {
+  "id": "bddf9704",
+  "de": "trenes.json",
+  "texto": "Renfe 8000 series second-class passenger coach"
+ },
+ {
+  "id": "9696943b",
+  "de": "trenes.json",
+  "texto": "Renfe Shimms"
+ },
+ {
+  "id": "c61fb265",
+  "de": "trenes.json",
+  "texto": "Renfe Shimms wagon with telescopic hood"
+ },
+ {
+  "id": "b96130a3",
+  "de": "trenes.json",
+  "texto": "Tramesa Shimmns"
+ },
+ {
+  "id": "84676c20",
+  "de": "trenes.json",
+  "texto": "Tramesa Shimmns steel coil wagon with sliding tarpaulin"
+ },
+ {
+  "id": "2ed7b779",
+  "de": "trenes.json",
+  "texto": "Ermefer tank wagon"
+ },
+ {
+  "id": "b2d6e990",
+  "de": "trenes.json",
+  "texto": "Ermefer Zaes tank wagon (formerly Savesa)"
+ },
+ {
+  "id": "bb449fcf",
+  "de": "trenes.json",
+  "texto": "Ferrovial tank wagon"
+ },
+ {
+  "id": "69778eae",
+  "de": "trenes.json",
+  "texto": "Ferrovial Zaes tank wagon, weed-killing train"
+ },
+ {
+  "id": "9b739886",
+  "de": "trenes.json",
+  "texto": "DB goods wagons"
+ },
+ {
+  "id": "4fb5163f",
+  "de": "trenes.json",
+  "texto": "Set of four DB wagons"
+ },
+ {
+  "id": "b65d567a",
+  "de": "trenes.json",
+  "texto": "Pwg brake van"
+ },
+ {
+  "id": "810aa931",
+  "de": "trenes.json",
+  "texto": "Otmm 64 hopper"
+ },
+ {
+  "id": "90798f9c",
+  "de": "trenes.json",
+  "texto": "Gmhs 53 goods van"
+ },
+ {
+  "id": "1552d266",
+  "de": "trenes.json",
+  "texto": "Rms flat wagon with stanchions"
+ },
+ {
+  "id": "6e0d232d",
+  "de": "trenes.json",
+  "texto": "The set is 251 mm long. The lengths of the hopper and goods van are approximate."
+ },
+ {
+  "id": "758ba6ec",
+  "de": "trenes.json",
+  "texto": "DRG goods wagons"
+ },
+ {
+  "id": "5aa474f8",
+  "de": "trenes.json",
+  "texto": "Set of four DRG wagons"
+ },
+ {
+  "id": "a5653bbc",
+  "de": "trenes.json",
+  "texto": "G 10 goods van with brakeman’s cabin"
+ },
+ {
+  "id": "b6685fc0",
+  "de": "trenes.json",
+  "texto": "Talbot hopper 1"
+ },
+ {
+  "id": "2d2ec302",
+  "de": "trenes.json",
+  "texto": "Talbot hopper 2"
+ },
+ {
+  "id": "4050ad7b",
+  "de": "trenes.json",
+  "texto": "Tank wagon with brake platform"
+ },
+ {
+  "id": "58c8c63d",
+  "de": "trenes.json",
+  "texto": "The set is 196 mm long. The lengths of the hoppers and tank wagon are approximate."
+ },
+ {
+  "id": "3109c0ae",
+  "de": "trenes.json",
+  "texto": "5170002-tolvas"
+ },
+ {
+  "id": "07db5460",
+  "de": "trenes.json",
+  "texto": "DB AG hoppers"
+ },
+ {
+  "id": "8be8399a",
+  "de": "trenes.json",
+  "texto": "Three self-unloading hoppers from the BR 140 starter set"
+ },
+ {
+  "id": "631ca8d5",
+  "de": "trenes.json",
+  "texto": "DB AG hopper 1"
+ },
+ {
+  "id": "a12be82d",
+  "de": "trenes.json",
+  "texto": "DB AG hopper 2"
+ },
+ {
+  "id": "6dcf1877",
+  "de": "trenes.json",
+  "texto": "DB AG hopper 3"
+ },
+ {
+  "id": "75909712",
+  "de": "trenes.json",
+  "texto": "The length is calculated by subtracting the locomotive’s length from the total train length of 338 mm."
  },
  {
   "id": "cb55085b",

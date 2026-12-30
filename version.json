@@ -1,9 +1,9 @@
 {
- "version": "0.12.0",
- "fecha": "2026-12-30 15:23",
- "archivo": "tren-0.12.0.zip",
+ "version": "0.13.0",
+ "fecha": "2026-12-30 17:03",
+ "archivo": "tren-0.13.0.zip",
  "novedades": [
-  "Prueba tus dibujos con trenes: hasta cuatro a la vez, moviendo los desvíos y la placa giratoria",
-  "Mira si un tren cabe en el apartadero: el editor te dice lo que mide cada vía entre desvíos"
+  "Coches y vagones en el Listado, con su foto, su referencia y su largo",
+  "Prueba tus dibujos con las locomotoras y los vagones de la lista, en el orden que quieras"
  ]
 }

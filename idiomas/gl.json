@@ -985,14 +985,14 @@
   "texto": "Repetir"
  },
  {
-  "id": "5300a702",
-  "de": "trenes.html",
-  "texto": "Foto propia, na microSD"
- },
- {
   "id": "37c67de5",
   "de": "trenes.html",
   "texto": "Foto: {0}"
+ },
+ {
+  "id": "5300a702",
+  "de": "trenes.html",
+  "texto": "Foto propia, na microSD"
  },
  {
   "id": "b287d108",
@@ -1045,9 +1045,19 @@
   "texto": "Gardando a foto…"
  },
  {
-  "id": "93eea85e",
+  "id": "a80a32e9",
+  "de": "tracks.html",
+  "texto": "{0} cm"
+ },
+ {
+  "id": "68ec7216",
   "de": "trenes.html",
-  "texto": "Pendente: pasala ao enderezo {0}."
+  "texto": "Coches e vagóns"
+ },
+ {
+  "id": "b44b76ee",
+  "de": "trenes.html",
+  "texto": "Son {0}. No Editor, «Probar con trens» úsaos coa súa lonxitude."
  },
  {
   "id": "95a7ca4e",
@@ -1055,14 +1065,24 @@
   "texto": "Fabricante"
  },
  {
-  "id": "0a1628f5",
-  "de": "trenes.html",
-  "texto": "Escala"
- },
- {
   "id": "63c70961",
   "de": "trenes.html",
   "texto": "Época"
+ },
+ {
+  "id": "bbf56e15",
+  "de": "tracks.html",
+  "texto": "Lonxitude"
+ },
+ {
+  "id": "93eea85e",
+  "de": "trenes.html",
+  "texto": "Pendente: pasala ao enderezo {0}."
+ },
+ {
+  "id": "0a1628f5",
+  "de": "trenes.html",
+  "texto": "Escala"
  },
  {
   "id": "ce6ec414",
@@ -2080,11 +2100,6 @@
   "texto": "Lonxitude (cm)"
  },
  {
-  "id": "bbf56e15",
-  "de": "tracks.html",
-  "texto": "Lonxitude"
- },
- {
   "id": "c12ec4af",
   "de": "tracks.html",
   "texto": "Cambiar sentido"
@@ -2308,11 +2323,6 @@
   "id": "bb0dd13d",
   "de": "tracks.html",
   "texto": ". Con desvíos dentro"
- },
- {
-  "id": "a80a32e9",
-  "de": "tracks.html",
-  "texto": "{0} cm"
  },
  {
   "id": "abe125fd",
@@ -2895,9 +2905,14 @@
   "texto": "Dereita ↱"
  },
  {
-  "id": "a4e4cb2e",
+  "id": "cffc68da",
   "de": "editor.html",
-  "texto": "Locomotora e"
+  "texto": "Locomotora"
+ },
+ {
+  "id": "326a28e4",
+  "de": "editor.html",
+  "texto": "De exemplo"
  },
  {
   "id": "61657670",
@@ -2918,6 +2933,11 @@
   "id": "ed107428",
   "de": "editor.html",
   "texto": "Parar todos"
+ },
+ {
+  "id": "89ae03cc",
+  "de": "editor.html",
+  "texto": "Toca os vagóns na orde en que van detrás da locomotora."
  },
  {
   "id": "156f28cc",
@@ -3575,9 +3595,9 @@
   "texto": "Non cabe nin unha locomotora nestas vías."
  },
  {
-  "id": "87499e79",
+  "id": "889d3a93",
   "de": "editor.html",
-  "texto": "Aí non cabe ese tren. Proba noutra vía ou con menos coches."
+  "texto": "Aí non cabe ese tren. Proba noutra vía ou con menos vagóns."
  },
  {
   "id": "8d6b8378",
@@ -7168,6 +7188,171 @@
   "id": "5b0c8903",
   "de": "trenes.json",
   "texto": "Modelo do descodificador (177 = MX617)"
+ },
+ {
+  "id": "ede4b193",
+  "de": "trenes.json",
+  "texto": "Coche 8000 de 1.ª"
+ },
+ {
+  "id": "e3a823a3",
+  "de": "trenes.json",
+  "texto": "Coche de viaxeiros de 1.ª clase, serie 8000 de Renfe"
+ },
+ {
+  "id": "79c31b3a",
+  "de": "trenes.json",
+  "texto": "Coche 8000 de 2.ª"
+ },
+ {
+  "id": "bddf9704",
+  "de": "trenes.json",
+  "texto": "Coche de viaxeiros de 2.ª clase, serie 8000 de Renfe"
+ },
+ {
+  "id": "9696943b",
+  "de": "trenes.json",
+  "texto": "Shimms de Renfe"
+ },
+ {
+  "id": "c61fb265",
+  "de": "trenes.json",
+  "texto": "Vagón Shimms de Renfe, con capota telescópica"
+ },
+ {
+  "id": "b96130a3",
+  "de": "trenes.json",
+  "texto": "Shimmns de Tramesa"
+ },
+ {
+  "id": "84676c20",
+  "de": "trenes.json",
+  "texto": "Vagón Shimmns de Tramesa para bobinas de aceiro, con toldo corredío"
+ },
+ {
+  "id": "2ed7b779",
+  "de": "trenes.json",
+  "texto": "Cisterna Ermefer"
+ },
+ {
+  "id": "b2d6e990",
+  "de": "trenes.json",
+  "texto": "Cisterna Zaes de Ermefer (antes Savesa)"
+ },
+ {
+  "id": "bb449fcf",
+  "de": "trenes.json",
+  "texto": "Cisterna Ferrovial"
+ },
+ {
+  "id": "69778eae",
+  "de": "trenes.json",
+  "texto": "Cisterna Zaes de Ferrovial, tren herbicida"
+ },
+ {
+  "id": "9b739886",
+  "de": "trenes.json",
+  "texto": "Mercadorías da DB"
+ },
+ {
+  "id": "4fb5163f",
+  "de": "trenes.json",
+  "texto": "Conxunto de catro vagóns da DB"
+ },
+ {
+  "id": "b65d567a",
+  "de": "trenes.json",
+  "texto": "Furgón Pwg"
+ },
+ {
+  "id": "810aa931",
+  "de": "trenes.json",
+  "texto": "Moega Otmm 64"
+ },
+ {
+  "id": "90798f9c",
+  "de": "trenes.json",
+  "texto": "Pechado Gmhs 53"
+ },
+ {
+  "id": "1552d266",
+  "de": "trenes.json",
+  "texto": "Plataforma Rms con estadullos"
+ },
+ {
+  "id": "6e0d232d",
+  "de": "trenes.json",
+  "texto": "O conxunto mide 251 mm. As lonxitudes da moega e do vagón pechado son aproximadas."
+ },
+ {
+  "id": "758ba6ec",
+  "de": "trenes.json",
+  "texto": "Mercadorías da DRG"
+ },
+ {
+  "id": "5aa474f8",
+  "de": "trenes.json",
+  "texto": "Conxunto de catro vagóns da DRG"
+ },
+ {
+  "id": "a5653bbc",
+  "de": "trenes.json",
+  "texto": "Pechado G 10 con garita"
+ },
+ {
+  "id": "b6685fc0",
+  "de": "trenes.json",
+  "texto": "Moega Talbot 1"
+ },
+ {
+  "id": "2d2ec302",
+  "de": "trenes.json",
+  "texto": "Moega Talbot 2"
+ },
+ {
+  "id": "4050ad7b",
+  "de": "trenes.json",
+  "texto": "Cisterna con balconciño"
+ },
+ {
+  "id": "58c8c63d",
+  "de": "trenes.json",
+  "texto": "O conxunto mide 196 mm. As lonxitudes das moegas e da cisterna son aproximadas."
+ },
+ {
+  "id": "3109c0ae",
+  "de": "trenes.json",
+  "texto": "5170002-tolvas"
+ },
+ {
+  "id": "07db5460",
+  "de": "trenes.json",
+  "texto": "Moegas da DB AG"
+ },
+ {
+  "id": "8be8399a",
+  "de": "trenes.json",
+  "texto": "Tres moegas de descarga automática do conxunto de iniciación da BR 140"
+ },
+ {
+  "id": "631ca8d5",
+  "de": "trenes.json",
+  "texto": "Moega DB AG 1"
+ },
+ {
+  "id": "a12be82d",
+  "de": "trenes.json",
+  "texto": "Moega DB AG 2"
+ },
+ {
+  "id": "6dcf1877",
+  "de": "trenes.json",
+  "texto": "Moega DB AG 3"
+ },
+ {
+  "id": "75909712",
+  "de": "trenes.json",
+  "texto": "A lonxitude obtense ao restar a da locomotora da do tren enteiro, 338 mm."
  },
  {
   "id": "cb55085b",
