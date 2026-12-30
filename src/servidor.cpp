@@ -35,6 +35,12 @@ extern const uint8_t circuitosJs[] asm("_binary_web_gz_circuitos_js_gz_start");
 extern const uint8_t circuitosJsFin[] asm("_binary_web_gz_circuitos_js_gz_end");
 extern const uint8_t paginaDemo[] asm("_binary_web_gz_demo_html_gz_start");
 extern const uint8_t paginaDemoFin[] asm("_binary_web_gz_demo_html_gz_end");
+extern const uint8_t paginaEditor[] asm("_binary_web_gz_editor_html_gz_start");
+extern const uint8_t paginaEditorFin[] asm("_binary_web_gz_editor_html_gz_end");
+extern const uint8_t viasJs[] asm("_binary_web_gz_vias_js_gz_start");
+extern const uint8_t viasJsFin[] asm("_binary_web_gz_vias_js_gz_end");
+extern const uint8_t trazadoJs[] asm("_binary_web_gz_trazado_js_gz_start");
+extern const uint8_t trazadoJsFin[] asm("_binary_web_gz_trazado_js_gz_end");
 extern const uint8_t programasJs[] asm("_binary_web_gz_programas_js_gz_start");
 extern const uint8_t programasJsFin[] asm("_binary_web_gz_programas_js_gz_end");
 extern const uint8_t iconoSvg[] asm("_binary_web_gz_icono_svg_gz_start");
@@ -497,6 +503,7 @@ void pagina() { servirPagina(paginaInicio, paginaInicioFin); }
 void mandosWeb() { servirPagina(paginaMandos, paginaMandosFin); }
 void trenesWeb() { servirPagina(paginaTrenes, paginaTrenesFin); }
 void tracksWeb() { servirPagina(paginaTracks, paginaTracksFin); }
+void editorWeb() { servirPagina(paginaEditor, paginaEditorFin); }
 void demoWeb() { servirPagina(paginaDemo, paginaDemoFin); }
 
 // Las fotos de serie van en el programa (aquí, en platformio.ini y en trenes.json). Si
@@ -1045,6 +1052,11 @@ bool trackHecho(tracks::Resultado resultado) {
     return false;
 }
 
+// Los dibujos del editor (/api/disenos) se guardan igual que los circuitos, en otra carpeta.
+tracks::Clase claseDe() {
+    return web.uri().startsWith("/api/disenos") ? tracks::Clase::dibujo : tracks::Clase::circuito;
+}
+
 // Sin «id», la lista; con él, el circuito tal como se guardó.
 void verTracks() {
     if (!comprobarPeticion()) {
@@ -1057,7 +1069,7 @@ void verTracks() {
 
         if (!tracks::idValido(id)) {
             error(400, "El circuito no es válido.", "id");
-        } else if (trackHecho(tracks::leer(id, texto))) {
+        } else if (trackHecho(tracks::leer(id, texto, claseDe()))) {
             cabecerasComunes();
             web.send(200, tipoJson, texto);
         }
@@ -1066,19 +1078,23 @@ void verTracks() {
 
     JsonDocument documento;
 
-    if (trackHecho(tracks::listar(documento["tracks"].to<JsonArray>()))) {
+    if (trackHecho(tracks::listar(documento["tracks"].to<JsonArray>(), claseDe()))) {
         responder(200, documento);
     }
 }
 
 void guardarTrack() {
-    if (!comprobarAdministrador(tracks::maximoTexto)) {
+    const tracks::Clase clase = claseDe();
+    const bool dibujo = clase == tracks::Clase::dibujo;
+    const size_t maximo = dibujo ? tracks::maximoDibujo : tracks::maximoTexto;
+
+    if (!comprobarAdministrador(maximo)) {
         return;
     }
 
     JsonDocument entrada;
 
-    if (!leerJson(entrada, tracks::maximoTexto)) {
+    if (!leerJson(entrada, maximo)) {
         return;
     }
 
@@ -1095,9 +1111,11 @@ void guardarTrack() {
         return;
     }
 
-    if (!tracks::idValido(entrada["base"] | "") ||
-        !entrada["cortes"].is<JsonArray>() ||
-        !entrada["semillas"].is<JsonArray>()) {
+    const bool completo = dibujo ? entrada["piezas"].is<JsonArray>() && entrada["sistemas"].is<JsonArray>()
+                                 : tracks::idValido(entrada["base"] | "") && entrada["cortes"].is<JsonArray>() &&
+                                       entrada["semillas"].is<JsonArray>();
+
+    if (!completo) {
         error(400, "Al circuito le faltan datos.");
         return;
     }
@@ -1105,7 +1123,7 @@ void guardarTrack() {
     String texto;
     serializeJson(entrada, texto);
 
-    if (trackHecho(tracks::guardar(id, texto))) {
+    if (trackHecho(tracks::guardar(id, texto, clase))) {
         JsonDocument documento;
         documento["ok"] = true;
         responder(200, documento);
@@ -1130,7 +1148,7 @@ void borrarTrack() {
         return;
     }
 
-    if (trackHecho(tracks::borrar(id))) {
+    if (trackHecho(tracks::borrar(id, claseDe()))) {
         JsonDocument documento;
         documento["ok"] = true;
         responder(200, documento);
@@ -1763,6 +1781,7 @@ void iniciar() {
     web.on("/mandos", HTTP_GET, mandosWeb);
     web.on("/trenes", HTTP_GET, trenesWeb);
     web.on("/tracks", HTTP_GET, tracksWeb);
+    web.on("/editor", HTTP_GET, editorWeb);
     web.on("/demo", HTTP_GET, demoWeb);
     web.on("/tele", HTTP_GET, [] { enviarComprimido("text/html; charset=utf-8", teleHtml, teleHtmlFin); });
     web.on("/api/demo", HTTP_GET, verDemo);
@@ -1795,10 +1814,15 @@ void iniciar() {
     web.on("/volumen.js", HTTP_GET, [] { enviarGuion(volumenJs, volumenJsFin); });
     web.on("/programas.js", HTTP_GET, [] { enviarGuion(programasJs, programasJsFin); });
     web.on("/circuitos.js", HTTP_GET, [] { enviarGuion(circuitosJs, circuitosJsFin); });
+    web.on("/vias.js", HTTP_GET, [] { enviarGuion(viasJs, viasJsFin); });
+    web.on("/trazado.js", HTTP_GET, [] { enviarGuion(trazadoJs, trazadoJsFin); });
     web.on("/api/trenes", HTTP_GET, trenesJson);
     web.on("/api/tracks", HTTP_GET, verTracks);
     web.on("/api/tracks", HTTP_PUT, guardarTrack);
     web.on("/api/tracks/borrar", HTTP_POST, borrarTrack);
+    web.on("/api/disenos", HTTP_GET, verTracks);
+    web.on("/api/disenos", HTTP_PUT, guardarTrack);
+    web.on("/api/disenos/borrar", HTTP_POST, borrarTrack);
 
     web.on("/api/mandos/latido", HTTP_POST, mandoLatido);
     web.on("/api/mandos/conducir", HTTP_POST, mandoConducir);

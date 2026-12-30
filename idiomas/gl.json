@@ -95,6 +95,11 @@
   "texto": "Tracks"
  },
  {
+  "id": "c7e9fb2e",
+  "de": "mandos.html",
+  "texto": "Editor"
+ },
+ {
   "id": "e52c854d",
   "de": "mandos.html",
   "texto": "Demo"
@@ -2735,6 +2740,546 @@
   "texto": "Circuíto importado. Revísao e preme «Gardar»."
  },
  {
+  "id": "9e14b57a",
+  "de": "editor.html",
+  "texto": "Debuxo"
+ },
+ {
+  "id": "49969d40",
+  "de": "editor.html",
+  "texto": "Pezas"
+ },
+ {
+  "id": "2923b444",
+  "de": "editor.html",
+  "texto": "Sistema de vía"
+ },
+ {
+  "id": "c8af58ba",
+  "de": "editor.html",
+  "texto": "Cara a onde xira a curva"
+ },
+ {
+  "id": "486f7ff0",
+  "de": "editor.html",
+  "texto": "Ver todo"
+ },
+ {
+  "id": "d183adf6",
+  "de": "editor.html",
+  "texto": "Peza escollida"
+ },
+ {
+  "id": "2badc145",
+  "de": "editor.html",
+  "texto": "Lista de pezas"
+ },
+ {
+  "id": "00404742",
+  "de": "editor.html",
+  "texto": "Debuxo e taboleiro"
+ },
+ {
+  "id": "3c1d00b3",
+  "de": "editor.html",
+  "texto": "Ancho do taboleiro en cm"
+ },
+ {
+  "id": "77810aff",
+  "de": "editor.html",
+  "texto": "Fondo do taboleiro en cm"
+ },
+ {
+  "id": "4c97ff41",
+  "de": "editor.html",
+  "texto": "Tren · Editor"
+ },
+ {
+  "id": "a959909c",
+  "de": "editor.html",
+  "texto": "Novo"
+ },
+ {
+  "id": "81f3af24",
+  "de": "editor.html",
+  "texto": "Refacer"
+ },
+ {
+  "id": "7a3d734a",
+  "de": "editor.html",
+  "texto": "↰ Esquerda"
+ },
+ {
+  "id": "6f6a7828",
+  "de": "editor.html",
+  "texto": "Dereita ↱"
+ },
+ {
+  "id": "415b4afe",
+  "de": "editor.html",
+  "texto": "Pechar con pezas"
+ },
+ {
+  "id": "d3880914",
+  "de": "editor.html",
+  "texto": "Pechar con flexible"
+ },
+ {
+  "id": "382921ec",
+  "de": "editor.html",
+  "texto": "Referencias"
+ },
+ {
+  "id": "947a0aa2",
+  "de": "editor.html",
+  "texto": "Pendente ao engadir (%)"
+ },
+ {
+  "id": "6308d99b",
+  "de": "editor.html",
+  "texto": "Xirar"
+ },
+ {
+  "id": "4b692a8b",
+  "de": "editor.html",
+  "texto": "Voltear"
+ },
+ {
+  "id": "00de5e43",
+  "de": "editor.html",
+  "texto": "Escoller o que vai unido"
+ },
+ {
+  "id": "c30e1ec1",
+  "de": "editor.html",
+  "texto": "Quitar do debuxo"
+ },
+ {
+  "id": "f2531272",
+  "de": "editor.html",
+  "texto": "Altura (cm)"
+ },
+ {
+  "id": "10811b19",
+  "de": "editor.html",
+  "texto": "Pendente (%)"
+ },
+ {
+  "id": "54d92621",
+  "de": "editor.html",
+  "texto": "Lonxitude (mm)"
+ },
+ {
+  "id": "af4557b9",
+  "de": "editor.html",
+  "texto": "Xiro (°)"
+ },
+ {
+  "id": "123407fa",
+  "de": "editor.html",
+  "texto": "Referencia"
+ },
+ {
+  "id": "54f2e531",
+  "de": "editor.html",
+  "texto": "Copiar a lista"
+ },
+ {
+  "id": "6d7683d2",
+  "de": "editor.html",
+  "texto": "Imprimir"
+ },
+ {
+  "id": "e9ae053f",
+  "de": "editor.html",
+  "texto": "Taboleiro (cm)"
+ },
+ {
+  "id": "59b74d17",
+  "de": "editor.html",
+  "texto": "Centrar no taboleiro"
+ },
+ {
+  "id": "f0c94dea",
+  "de": "editor.html",
+  "texto": "Comezar cun óvalo"
+ },
+ {
+  "id": "f6414eda",
+  "de": "editor.html",
+  "texto": "Descargar ficheiro"
+ },
+ {
+  "id": "45c91715",
+  "de": "editor.html",
+  "texto": "Abrir ficheiro"
+ },
+ {
+  "id": "8ea0cfea",
+  "de": "editor.html",
+  "texto": "Eliminar debuxo"
+ },
+ {
+  "id": "c07da6ce",
+  "de": "editor.html",
+  "texto": "Recta {0}"
+ },
+ {
+  "id": "79595574",
+  "de": "editor.html",
+  "texto": "Curva R {0}, {1}"
+ },
+ {
+  "id": "3b9c4b12",
+  "de": "editor.html",
+  "texto": "Topeira {0}"
+ },
+ {
+  "id": "bb4b63fd",
+  "de": "editor.html",
+  "texto": "Flexible, ata {0}"
+ },
+ {
+  "id": "416293fd",
+  "de": "editor.html",
+  "texto": "Cruzamento"
+ },
+ {
+  "id": "428130a6",
+  "de": "editor.html",
+  "texto": "Desvío"
+ },
+ {
+  "id": "8f639c1d",
+  "de": "editor.html",
+  "texto": "Rectas"
+ },
+ {
+  "id": "f610b6d3",
+  "de": "editor.html",
+  "texto": "Curvas"
+ },
+ {
+  "id": "8bb749a0",
+  "de": "editor.html",
+  "texto": "Flexible"
+ },
+ {
+  "id": "7bc4360b",
+  "de": "editor.html",
+  "texto": "Cruzamentos e diagonais"
+ },
+ {
+  "id": "6dd63667",
+  "de": "editor.html",
+  "texto": "Placa e topeiras"
+ },
+ {
+  "id": "a980a868",
+  "de": "editor.html",
+  "texto": "data-sel=\"1\""
+ },
+ {
+  "id": "078fc179",
+  "de": "editor.html",
+  "texto": "Non caben máis pezas neste debuxo."
+ },
+ {
+  "id": "4de7f8c0",
+  "de": "editor.html",
+  "texto": "Circuíto pechado! Non queda ningún extremo solto."
+ },
+ {
+  "id": "7e3b612f",
+  "de": "editor.html",
+  "texto": "{0} colocada. A seguinte vai na punta verde."
+ },
+ {
+  "id": "6719b2fe",
+  "de": "editor.html",
+  "texto": "Esta vía xa non ten máis saídas libres. Toca un extremo vermello para seguir desde alí."
+ },
+ {
+  "id": "56470c39",
+  "de": "editor.html",
+  "texto": "Peza borrada."
+ },
+ {
+  "id": "309581f4",
+  "de": "editor.html",
+  "texto": "{0} pezas borradas."
+ },
+ {
+  "id": "89d86e00",
+  "de": "editor.html",
+  "texto": "Oco pechado cunha peza."
+ },
+ {
+  "id": "94234003",
+  "de": "editor.html",
+  "texto": "Oco pechado con {0} pezas."
+ },
+ {
+  "id": "1e467424",
+  "de": "editor.html",
+  "texto": "Pendente: {0} %."
+ },
+ {
+  "id": "8db628ea",
+  "de": "editor.html",
+  "texto": "É excesiva: alonga a subida."
+ },
+ {
+  "id": "7f736f1f",
+  "de": "editor.html",
+  "texto": "Buscando a combinación…"
+ },
+ {
+  "id": "7567f8e7",
+  "de": "editor.html",
+  "texto": "Con seis pezas ou menos non se pode. Proba con vía flexible ou quita algunha peza."
+ },
+ {
+  "id": "0b4f3c87",
+  "de": "editor.html",
+  "texto": "Eses dous extremos xa se tocan."
+ },
+ {
+  "id": "c38abbd0",
+  "de": "editor.html",
+  "texto": "Para pechar o oco fan falta {0} mm de vía e a flexible mide {1} mm. Achega os extremos."
+ },
+ {
+  "id": "371e1d00",
+  "de": "editor.html",
+  "texto": "A flexible quedaría cun raio de {0} mm, demasiado pechado: o mínimo é de 180 mm."
+ },
+ {
+  "id": "eb89ca52",
+  "de": "editor.html",
+  "texto": "Oco pechado con {0} mm de flexible, raio mínimo {1}."
+ },
+ {
+  "id": "b4049092",
+  "de": "editor.html",
+  "texto": "moi amplo"
+ },
+ {
+  "id": "43dbd737",
+  "de": "editor.html",
+  "texto": "Fan falta dous extremos libres."
+ },
+ {
+  "id": "c4f9cd5a",
+  "de": "editor.html",
+  "texto": "Toca o primeiro extremo."
+ },
+ {
+  "id": "cd54a406",
+  "de": "editor.html",
+  "texto": "Toca o outro extremo."
+ },
+ {
+  "id": "c2ebe2ed",
+  "de": "editor.html",
+  "texto": "Nunha unión queda un oco de máis de 0,8 mm. A vía adoita ceder, pero compróbao."
+ },
+ {
+  "id": "6629536c",
+  "de": "editor.html",
+  "texto": "En {0} unións queda un oco de máis de 0,8 mm. A vía adoita ceder, pero compróbao."
+ },
+ {
+  "id": "2d666ddd",
+  "de": "editor.html",
+  "texto": "Hai vías de marcas distintas unidas: precisan unha peza de adaptación."
+ },
+ {
+  "id": "184208c0",
+  "de": "editor.html",
+  "texto": "Unha peza sae do taboleiro."
+ },
+ {
+  "id": "14fef31b",
+  "de": "editor.html",
+  "texto": "{0} pezas saen do taboleiro."
+ },
+ {
+  "id": "abda172c",
+  "de": "editor.html",
+  "texto": "Dúas vías crúzanse á mesma altura sen un cruzamento."
+ },
+ {
+  "id": "a96402b3",
+  "de": "editor.html",
+  "texto": "Hai {0} sitios onde dúas vías se cruzan á mesma altura sen un cruzamento."
+ },
+ {
+  "id": "054fb47b",
+  "de": "editor.html",
+  "texto": "Hai un paso por debaixo doutra vía con menos de 4,5 cm de altura: pode que non caiba o tren."
+ },
+ {
+  "id": "7bb82f02",
+  "de": "editor.html",
+  "texto": "Hai unha pendente do {0} %. En escala N convén non pasar do 3 ou 4 %."
+ },
+ {
+  "id": "39785e25",
+  "de": "editor.html",
+  "texto": "de vía"
+ },
+ {
+  "id": "4f3d1b67",
+  "de": "editor.html",
+  "texto": "desvío"
+ },
+ {
+  "id": "15e77a9c",
+  "de": "editor.html",
+  "texto": "extremo libre"
+ },
+ {
+  "id": "448512a0",
+  "de": "editor.html",
+  "texto": "extremos libres"
+ },
+ {
+  "id": "2db2e975",
+  "de": "editor.html",
+  "texto": "{0} mm en total"
+ },
+ {
+  "id": "0fc525ad",
+  "de": "editor.html",
+  "texto": "Aínda non hai pezas."
+ },
+ {
+  "id": "8cc9e032",
+  "de": "editor.html",
+  "texto": "{0} pezas escollidas"
+ },
+ {
+  "id": "5cf43a6c",
+  "de": "editor.html",
+  "texto": "Encaixada."
+ },
+ {
+  "id": "903d7425",
+  "de": "editor.html",
+  "texto": "Peza movida. Ao achegala a un extremo libre, encaixa soa."
+ },
+ {
+  "id": "114e1086",
+  "de": "editor.html",
+  "texto": "A seguinte peza irá na punta verde."
+ },
+ {
+  "id": "11451ea6",
+  "de": "editor.html",
+  "texto": "Peche cancelado."
+ },
+ {
+  "id": "b98e26f7",
+  "de": "editor.html",
+  "texto": "Arrástraa para movela."
+ },
+ {
+  "id": "fe23fbb6",
+  "de": "editor.html",
+  "texto": "Copia feita. Arrástraa ao seu sitio."
+ },
+ {
+  "id": "e8c7f680",
+  "de": "editor.html",
+  "texto": "Este sistema non ten curvas fixas: o óvalo faise con vía flexible."
+ },
+ {
+  "id": "e80a9914",
+  "de": "editor.html",
+  "texto": "Óvalo colocado. Borra unha peza e pon un desvío no seu lugar para seguir."
+ },
+ {
+  "id": "3787b708",
+  "de": "editor.html",
+  "texto": "Lista copiada."
+ },
+ {
+  "id": "658dff9c",
+  "de": "editor.html",
+  "texto": "Non se puido copiar."
+ },
+ {
+  "id": "68584d60",
+  "de": "editor.html",
+  "texto": "{0}.json"
+ },
+ {
+  "id": "4ce0fe0f",
+  "de": "editor.html",
+  "texto": "Ese ficheiro non é un debuxo de vías."
+ },
+ {
+  "id": "2fb96380",
+  "de": "editor.html",
+  "texto": "Aberto. Retiráronse {0} pezas que non están no catálogo."
+ },
+ {
+  "id": "a5f9b767",
+  "de": "editor.html",
+  "texto": "Aberto. Gárdao para que quede na placa."
+ },
+ {
+  "id": "705a5fc6",
+  "de": "editor.html",
+  "texto": "Circuíto {0}{1}"
+ },
+ {
+  "id": "b1609324",
+  "de": "editor.html",
+  "texto": "Ese debuxo non se pode abrir."
+ },
+ {
+  "id": "bd2c655b",
+  "de": "editor.html",
+  "texto": "Recuperouse o que estaba sen gardar."
+ },
+ {
+  "id": "255d6a22",
+  "de": "editor.html",
+  "texto": "O debuxo é demasiado grande para a placa. Descárgao como ficheiro."
+ },
+ {
+  "id": "d61b048b",
+  "de": "index.html",
+  "texto": "Gardando…"
+ },
+ {
+  "id": "26b255cf",
+  "de": "editor.html",
+  "texto": "Gardado na placa."
+ },
+ {
+  "id": "ed480b71",
+  "de": "editor.html",
+  "texto": "Escolle unha peza para empezar."
+ },
+ {
+  "id": "a1eaa54e",
+  "de": "editor.html",
+  "texto": "Preme outra vez para eliminar «{0}» da placa."
+ },
+ {
+  "id": "89f13136",
+  "de": "editor.html",
+  "texto": "Debuxo eliminado."
+ },
+ {
+  "id": "ff20da63",
+  "de": "editor.html",
+  "texto": "Escolle unha peza para empezar ou empeza cun óvalo."
+ },
+ {
   "id": "cc8c4b6d",
   "de": "demo.html",
   "texto": "Circulan"
@@ -3720,11 +4265,6 @@
   "texto": "Z21 negra"
  },
  {
-  "id": "d61b048b",
-  "de": "index.html",
-  "texto": "Gardando…"
- },
- {
   "id": "f8a51fb0",
   "de": "index.html",
   "texto": "Non se puido confirmar que se gardasen os axustes."
@@ -4648,6 +5188,401 @@
   "id": "63b7ec2a",
   "de": "circuitos.js",
   "texto": "Arriba, dereita, apartadoiro"
+ },
+ {
+  "id": "8b3e8cb7",
+  "de": "vias.js",
+  "texto": "Desvío curvo"
+ },
+ {
+  "id": "bb0a8c9f",
+  "de": "vias.js",
+  "texto": "Desvío en Y"
+ },
+ {
+  "id": "de825526",
+  "de": "vias.js",
+  "texto": "Cruzamento de unión dobre"
+ },
+ {
+  "id": "2337a45a",
+  "de": "vias.js",
+  "texto": "Cruzamento de unión simple"
+ },
+ {
+  "id": "cdcf6216",
+  "de": "vias.js",
+  "texto": "Fleischmann piccolo"
+ },
+ {
+  "id": "d9ebc002",
+  "de": "vias.js",
+  "texto": "Con balastro"
+ },
+ {
+  "id": "6351660c",
+  "de": "vias.js",
+  "texto": "Desenganchador eléctrico"
+ },
+ {
+  "id": "e731cb87",
+  "de": "vias.js",
+  "texto": "Desenganchador"
+ },
+ {
+  "id": "3cc5c47f",
+  "de": "vias.js",
+  "texto": "Vía de contacto"
+ },
+ {
+  "id": "37276dca",
+  "de": "vias.js",
+  "texto": "Vía de conexión"
+ },
+ {
+  "id": "46a58053",
+  "de": "vias.js",
+  "texto": "Desvío, corazón con corrente"
+ },
+ {
+  "id": "a6cf162d",
+  "de": "vias.js",
+  "texto": "Desvío triplo"
+ },
+ {
+  "id": "f87f1219",
+  "de": "vias.js",
+  "texto": "Kato Unitrack"
+ },
+ {
+  "id": "1c7e20bd",
+  "de": "vias.js",
+  "texto": "Vía única"
+ },
+ {
+  "id": "f0853e4a",
+  "de": "vias.js",
+  "texto": "Paso a nivel"
+ },
+ {
+  "id": "d4d54e39",
+  "de": "vias.js",
+  "texto": "Recta axustable 78–108 mm"
+ },
+ {
+  "id": "a6c0db89",
+  "de": "vias.js",
+  "texto": "Desvío n.º 4"
+ },
+ {
+  "id": "aed7cf27",
+  "de": "vias.js",
+  "texto": "S60L"
+ },
+ {
+  "id": "14e53765",
+  "de": "vias.js",
+  "texto": "Recta do desvío n.º 4 esquerdo"
+ },
+ {
+  "id": "3d4d2631",
+  "de": "vias.js",
+  "texto": "S60R"
+ },
+ {
+  "id": "4c93c94d",
+  "de": "vias.js",
+  "texto": "Recta do desvío n.º 4 dereito"
+ },
+ {
+  "id": "44a35c14",
+  "de": "vias.js",
+  "texto": "Desvío n.º 6"
+ },
+ {
+  "id": "e0a7237a",
+  "de": "vias.js",
+  "texto": "Desvío compacto R 150"
+ },
+ {
+  "id": "073c7b3b",
+  "de": "vias.js",
+  "texto": "Dobre diagonal"
+ },
+ {
+  "id": "f1aaee78",
+  "de": "vias.js",
+  "texto": "Diagonal sinxela"
+ },
+ {
+  "id": "9b342f78",
+  "de": "vias.js",
+  "texto": "Peco Setrack"
+ },
+ {
+  "id": "c574a85f",
+  "de": "vias.js",
+  "texto": "Código 80"
+ },
+ {
+  "id": "636af9ba",
+  "de": "vias.js",
+  "texto": "ST-11"
+ },
+ {
+  "id": "8850ba83",
+  "de": "vias.js",
+  "texto": "ST-1"
+ },
+ {
+  "id": "8267384f",
+  "de": "vias.js",
+  "texto": "ST-2"
+ },
+ {
+  "id": "4f36a1da",
+  "de": "vias.js",
+  "texto": "ST-43"
+ },
+ {
+  "id": "cdd1cd05",
+  "de": "vias.js",
+  "texto": "ST-12"
+ },
+ {
+  "id": "e4827d4d",
+  "de": "vias.js",
+  "texto": "ST-3"
+ },
+ {
+  "id": "3505d4fe",
+  "de": "vias.js",
+  "texto": "ST-4"
+ },
+ {
+  "id": "7ab69034",
+  "de": "vias.js",
+  "texto": "ST-15"
+ },
+ {
+  "id": "1bbeaee3",
+  "de": "vias.js",
+  "texto": "ST-14"
+ },
+ {
+  "id": "be2e9799",
+  "de": "vias.js",
+  "texto": "ST-47"
+ },
+ {
+  "id": "3e0119b6",
+  "de": "vias.js",
+  "texto": "ST-17"
+ },
+ {
+  "id": "25c1412e",
+  "de": "vias.js",
+  "texto": "ST-16"
+ },
+ {
+  "id": "9befdbfe",
+  "de": "vias.js",
+  "texto": "ST-19"
+ },
+ {
+  "id": "05a50e8f",
+  "de": "vias.js",
+  "texto": "ST-18"
+ },
+ {
+  "id": "a6530e97",
+  "de": "vias.js",
+  "texto": "ST-6"
+ },
+ {
+  "id": "0498bbd7",
+  "de": "vias.js",
+  "texto": "ST-5"
+ },
+ {
+  "id": "98eb66bf",
+  "de": "vias.js",
+  "texto": "ST-45"
+ },
+ {
+  "id": "53345c23",
+  "de": "vias.js",
+  "texto": "ST-44"
+ },
+ {
+  "id": "3047d431",
+  "de": "vias.js",
+  "texto": "ST-51"
+ },
+ {
+  "id": "8282d6f8",
+  "de": "vias.js",
+  "texto": "ST-50"
+ },
+ {
+  "id": "acef4ed7",
+  "de": "vias.js",
+  "texto": "ST-7"
+ },
+ {
+  "id": "218f74ba",
+  "de": "vias.js",
+  "texto": "SL-300"
+ },
+ {
+  "id": "4843d56c",
+  "de": "vias.js",
+  "texto": "Peco Streamline 55"
+ },
+ {
+  "id": "f2288777",
+  "de": "vias.js",
+  "texto": "Código 55, «finescale»"
+ },
+ {
+  "id": "7569a766",
+  "de": "vias.js",
+  "texto": "SL-300F"
+ },
+ {
+  "id": "c7470db0",
+  "de": "vias.js",
+  "texto": "SL-E392F"
+ },
+ {
+  "id": "793d81aa",
+  "de": "vias.js",
+  "texto": "SL-E391F"
+ },
+ {
+  "id": "5dbc9d5d",
+  "de": "vias.js",
+  "texto": "Desvío curto"
+ },
+ {
+  "id": "3ebd6616",
+  "de": "vias.js",
+  "texto": "SL-E396F"
+ },
+ {
+  "id": "57b3a984",
+  "de": "vias.js",
+  "texto": "SL-E395F"
+ },
+ {
+  "id": "76ec6337",
+  "de": "vias.js",
+  "texto": "Desvío mediano"
+ },
+ {
+  "id": "0393c96c",
+  "de": "vias.js",
+  "texto": "SL-E389F"
+ },
+ {
+  "id": "c04d060b",
+  "de": "vias.js",
+  "texto": "SL-E388F"
+ },
+ {
+  "id": "59e197a6",
+  "de": "vias.js",
+  "texto": "Desvío longo"
+ },
+ {
+  "id": "e8abe07d",
+  "de": "vias.js",
+  "texto": "SL-E397F"
+ },
+ {
+  "id": "92e153cc",
+  "de": "vias.js",
+  "texto": "SL-E387F"
+ },
+ {
+  "id": "80da9c6f",
+  "de": "vias.js",
+  "texto": "SL-E386F"
+ },
+ {
+  "id": "e761d07d",
+  "de": "vias.js",
+  "texto": "SL-E399F"
+ },
+ {
+  "id": "82779e62",
+  "de": "vias.js",
+  "texto": "SL-E394F"
+ },
+ {
+  "id": "29374968",
+  "de": "vias.js",
+  "texto": "SL-E393F"
+ },
+ {
+  "id": "eca3dc1d",
+  "de": "vias.js",
+  "texto": "SL-E380F"
+ },
+ {
+  "id": "b0cc4472",
+  "de": "vias.js",
+  "texto": "SL-E390F"
+ },
+ {
+  "id": "3cb52d9a",
+  "de": "vias.js",
+  "texto": "SL-E383F"
+ },
+ {
+  "id": "e44282e3",
+  "de": "vias.js",
+  "texto": "Peco Streamline 80"
+ },
+ {
+  "id": "208fe063",
+  "de": "vias.js",
+  "texto": "SL-396"
+ },
+ {
+  "id": "69cfdf82",
+  "de": "vias.js",
+  "texto": "SL-395"
+ },
+ {
+  "id": "cf473b23",
+  "de": "vias.js",
+  "texto": "SL-389"
+ },
+ {
+  "id": "d3ec62ab",
+  "de": "vias.js",
+  "texto": "SL-388"
+ },
+ {
+  "id": "8e8aaa53",
+  "de": "vias.js",
+  "texto": "SL-397"
+ },
+ {
+  "id": "4ed7fba7",
+  "de": "vias.js",
+  "texto": "SL-387"
+ },
+ {
+  "id": "7ba4b124",
+  "de": "vias.js",
+  "texto": "SL-386"
+ },
+ {
+  "id": "9c483a8d",
+  "de": "vias.js",
+  "texto": "SL-394"
  },
  {
   "id": "e8df1e91",

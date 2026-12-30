@@ -95,6 +95,11 @@
   "texto": "Tracks"
  },
  {
+  "id": "c7e9fb2e",
+  "de": "mandos.html",
+  "texto": "Editor"
+ },
+ {
   "id": "e52c854d",
   "de": "mandos.html",
   "texto": "Demo"
@@ -2735,6 +2740,546 @@
   "texto": "Layout imported. Check it and press «Save»."
  },
  {
+  "id": "9e14b57a",
+  "de": "editor.html",
+  "texto": "Track plan"
+ },
+ {
+  "id": "49969d40",
+  "de": "editor.html",
+  "texto": "Pieces"
+ },
+ {
+  "id": "2923b444",
+  "de": "editor.html",
+  "texto": "Track system"
+ },
+ {
+  "id": "c8af58ba",
+  "de": "editor.html",
+  "texto": "Curve direction"
+ },
+ {
+  "id": "486f7ff0",
+  "de": "editor.html",
+  "texto": "Show all"
+ },
+ {
+  "id": "d183adf6",
+  "de": "editor.html",
+  "texto": "Selected piece"
+ },
+ {
+  "id": "2badc145",
+  "de": "editor.html",
+  "texto": "Parts list"
+ },
+ {
+  "id": "00404742",
+  "de": "editor.html",
+  "texto": "Track plan and baseboard"
+ },
+ {
+  "id": "3c1d00b3",
+  "de": "editor.html",
+  "texto": "Baseboard width in cm"
+ },
+ {
+  "id": "77810aff",
+  "de": "editor.html",
+  "texto": "Baseboard depth in cm"
+ },
+ {
+  "id": "4c97ff41",
+  "de": "editor.html",
+  "texto": "Tren · Editor"
+ },
+ {
+  "id": "a959909c",
+  "de": "editor.html",
+  "texto": "New"
+ },
+ {
+  "id": "81f3af24",
+  "de": "editor.html",
+  "texto": "Redo"
+ },
+ {
+  "id": "7a3d734a",
+  "de": "editor.html",
+  "texto": "↰ Left"
+ },
+ {
+  "id": "6f6a7828",
+  "de": "editor.html",
+  "texto": "Right ↱"
+ },
+ {
+  "id": "415b4afe",
+  "de": "editor.html",
+  "texto": "Close gap with pieces"
+ },
+ {
+  "id": "d3880914",
+  "de": "editor.html",
+  "texto": "Close gap with flexitrack"
+ },
+ {
+  "id": "382921ec",
+  "de": "editor.html",
+  "texto": "Part numbers"
+ },
+ {
+  "id": "947a0aa2",
+  "de": "editor.html",
+  "texto": "Gradient for new pieces (%)"
+ },
+ {
+  "id": "6308d99b",
+  "de": "editor.html",
+  "texto": "Rotate"
+ },
+ {
+  "id": "4b692a8b",
+  "de": "editor.html",
+  "texto": "Flip"
+ },
+ {
+  "id": "00de5e43",
+  "de": "editor.html",
+  "texto": "Select connected pieces"
+ },
+ {
+  "id": "c30e1ec1",
+  "de": "editor.html",
+  "texto": "Remove from diagram"
+ },
+ {
+  "id": "f2531272",
+  "de": "editor.html",
+  "texto": "Height (cm)"
+ },
+ {
+  "id": "10811b19",
+  "de": "editor.html",
+  "texto": "Gradient (%)"
+ },
+ {
+  "id": "54d92621",
+  "de": "editor.html",
+  "texto": "Length (mm)"
+ },
+ {
+  "id": "af4557b9",
+  "de": "editor.html",
+  "texto": "Angle (°)"
+ },
+ {
+  "id": "123407fa",
+  "de": "editor.html",
+  "texto": "Part number"
+ },
+ {
+  "id": "54f2e531",
+  "de": "editor.html",
+  "texto": "Copy list"
+ },
+ {
+  "id": "6d7683d2",
+  "de": "editor.html",
+  "texto": "Print"
+ },
+ {
+  "id": "e9ae053f",
+  "de": "editor.html",
+  "texto": "Baseboard (cm)"
+ },
+ {
+  "id": "59b74d17",
+  "de": "editor.html",
+  "texto": "Centre on baseboard"
+ },
+ {
+  "id": "f0c94dea",
+  "de": "editor.html",
+  "texto": "Start with an oval"
+ },
+ {
+  "id": "f6414eda",
+  "de": "editor.html",
+  "texto": "Download file"
+ },
+ {
+  "id": "45c91715",
+  "de": "editor.html",
+  "texto": "Open file"
+ },
+ {
+  "id": "8ea0cfea",
+  "de": "editor.html",
+  "texto": "Delete track plan"
+ },
+ {
+  "id": "c07da6ce",
+  "de": "editor.html",
+  "texto": "Straight {0}"
+ },
+ {
+  "id": "79595574",
+  "de": "editor.html",
+  "texto": "Curve R {0}, {1}"
+ },
+ {
+  "id": "3b9c4b12",
+  "de": "editor.html",
+  "texto": "Buffer stop {0}"
+ },
+ {
+  "id": "bb4b63fd",
+  "de": "editor.html",
+  "texto": "Flexitrack, up to {0}"
+ },
+ {
+  "id": "416293fd",
+  "de": "editor.html",
+  "texto": "Crossing"
+ },
+ {
+  "id": "428130a6",
+  "de": "editor.html",
+  "texto": "Point"
+ },
+ {
+  "id": "8f639c1d",
+  "de": "editor.html",
+  "texto": "Straights"
+ },
+ {
+  "id": "f610b6d3",
+  "de": "editor.html",
+  "texto": "Curves"
+ },
+ {
+  "id": "8bb749a0",
+  "de": "editor.html",
+  "texto": "Flexitrack"
+ },
+ {
+  "id": "7bc4360b",
+  "de": "editor.html",
+  "texto": "Crossings and crossovers"
+ },
+ {
+  "id": "6dd63667",
+  "de": "editor.html",
+  "texto": "Turntable and buffer stops"
+ },
+ {
+  "id": "a980a868",
+  "de": "editor.html",
+  "texto": "data-sel=\"1\""
+ },
+ {
+  "id": "078fc179",
+  "de": "editor.html",
+  "texto": "There's no room for any more pieces in this track plan."
+ },
+ {
+  "id": "4de7f8c0",
+  "de": "editor.html",
+  "texto": "Circuit complete! No loose ends left."
+ },
+ {
+  "id": "7e3b612f",
+  "de": "editor.html",
+  "texto": "{0} placed. The next piece goes at the green end."
+ },
+ {
+  "id": "6719b2fe",
+  "de": "editor.html",
+  "texto": "This track has no more free ends. Tap a red end to continue from there."
+ },
+ {
+  "id": "56470c39",
+  "de": "editor.html",
+  "texto": "Piece deleted."
+ },
+ {
+  "id": "309581f4",
+  "de": "editor.html",
+  "texto": "{0} pieces deleted."
+ },
+ {
+  "id": "89d86e00",
+  "de": "editor.html",
+  "texto": "Gap closed with one piece."
+ },
+ {
+  "id": "94234003",
+  "de": "editor.html",
+  "texto": "Gap closed with {0} pieces."
+ },
+ {
+  "id": "1e467424",
+  "de": "editor.html",
+  "texto": "Gradient: {0} %."
+ },
+ {
+  "id": "8db628ea",
+  "de": "editor.html",
+  "texto": "Too steep: make the climb longer."
+ },
+ {
+  "id": "7f736f1f",
+  "de": "editor.html",
+  "texto": "Looking for a combination…"
+ },
+ {
+  "id": "7567f8e7",
+  "de": "editor.html",
+  "texto": "The gap can't be closed with six pieces or fewer. Try flexitrack or remove a piece."
+ },
+ {
+  "id": "0b4f3c87",
+  "de": "editor.html",
+  "texto": "Those two ends are already touching."
+ },
+ {
+  "id": "c38abbd0",
+  "de": "editor.html",
+  "texto": "The gap needs {0} mm of track and the flexitrack is {1} mm long. Move the ends closer together."
+ },
+ {
+  "id": "371e1d00",
+  "de": "editor.html",
+  "texto": "The flexitrack would have a radius of {0} mm, which is too tight: the minimum is 180 mm."
+ },
+ {
+  "id": "eb89ca52",
+  "de": "editor.html",
+  "texto": "Gap closed with {0} mm of flexitrack, minimum radius {1}."
+ },
+ {
+  "id": "b4049092",
+  "de": "editor.html",
+  "texto": "very wide"
+ },
+ {
+  "id": "43dbd737",
+  "de": "editor.html",
+  "texto": "You need two free ends."
+ },
+ {
+  "id": "c4f9cd5a",
+  "de": "editor.html",
+  "texto": "Tap the first end."
+ },
+ {
+  "id": "cd54a406",
+  "de": "editor.html",
+  "texto": "Tap the other end."
+ },
+ {
+  "id": "c2ebe2ed",
+  "de": "editor.html",
+  "texto": "One joint has a gap of more than 0.8 mm. The track usually has some give, but check it."
+ },
+ {
+  "id": "6629536c",
+  "de": "editor.html",
+  "texto": "{0} joints have gaps of more than 0.8 mm. The track usually has some give, but check them."
+ },
+ {
+  "id": "2d666ddd",
+  "de": "editor.html",
+  "texto": "Tracks from different manufacturers are joined together and need an adaptor piece."
+ },
+ {
+  "id": "184208c0",
+  "de": "editor.html",
+  "texto": "One piece extends beyond the baseboard."
+ },
+ {
+  "id": "14fef31b",
+  "de": "editor.html",
+  "texto": "{0} pieces extend beyond the baseboard."
+ },
+ {
+  "id": "abda172c",
+  "de": "editor.html",
+  "texto": "Two tracks cross at the same height without a crossing."
+ },
+ {
+  "id": "a96402b3",
+  "de": "editor.html",
+  "texto": "There are {0} places where two tracks cross at the same height without a crossing."
+ },
+ {
+  "id": "054fb47b",
+  "de": "editor.html",
+  "texto": "There is less than 4.5 cm of clearance under another track. The train may not fit."
+ },
+ {
+  "id": "7bb82f02",
+  "de": "editor.html",
+  "texto": "There is a gradient of {0} %. In N gauge, it's best to keep gradients below 3 or 4 %."
+ },
+ {
+  "id": "39785e25",
+  "de": "editor.html",
+  "texto": "of track"
+ },
+ {
+  "id": "4f3d1b67",
+  "de": "editor.html",
+  "texto": "turnout"
+ },
+ {
+  "id": "15e77a9c",
+  "de": "editor.html",
+  "texto": "free end"
+ },
+ {
+  "id": "448512a0",
+  "de": "editor.html",
+  "texto": "free ends"
+ },
+ {
+  "id": "2db2e975",
+  "de": "editor.html",
+  "texto": "{0} mm in total"
+ },
+ {
+  "id": "0fc525ad",
+  "de": "editor.html",
+  "texto": "No pieces yet."
+ },
+ {
+  "id": "8cc9e032",
+  "de": "editor.html",
+  "texto": "{0} pieces selected"
+ },
+ {
+  "id": "5cf43a6c",
+  "de": "editor.html",
+  "texto": "Snapped into place."
+ },
+ {
+  "id": "903d7425",
+  "de": "editor.html",
+  "texto": "Piece moved. It snaps into place when you bring it near a free end."
+ },
+ {
+  "id": "114e1086",
+  "de": "editor.html",
+  "texto": "The next piece will go on the green end."
+ },
+ {
+  "id": "11451ea6",
+  "de": "editor.html",
+  "texto": "Gap closure cancelled."
+ },
+ {
+  "id": "b98e26f7",
+  "de": "editor.html",
+  "texto": "Drag it to move it."
+ },
+ {
+  "id": "fe23fbb6",
+  "de": "editor.html",
+  "texto": "Copy made. Drag it into place."
+ },
+ {
+  "id": "e8c7f680",
+  "de": "editor.html",
+  "texto": "This system has no fixed-radius curves. Use flexible track to make the oval."
+ },
+ {
+  "id": "e80a9914",
+  "de": "editor.html",
+  "texto": "Oval added. Delete a piece and replace it with a turnout to continue."
+ },
+ {
+  "id": "3787b708",
+  "de": "editor.html",
+  "texto": "List copied."
+ },
+ {
+  "id": "658dff9c",
+  "de": "editor.html",
+  "texto": "Couldn't copy."
+ },
+ {
+  "id": "68584d60",
+  "de": "editor.html",
+  "texto": "{0}.json"
+ },
+ {
+  "id": "4ce0fe0f",
+  "de": "editor.html",
+  "texto": "That file isn't a track plan."
+ },
+ {
+  "id": "2fb96380",
+  "de": "editor.html",
+  "texto": "Opened. {0} pieces were removed because they aren't in the catalogue."
+ },
+ {
+  "id": "a5f9b767",
+  "de": "editor.html",
+  "texto": "Opened. Save it to keep it on the board."
+ },
+ {
+  "id": "705a5fc6",
+  "de": "editor.html",
+  "texto": "Layout {0}{1}"
+ },
+ {
+  "id": "b1609324",
+  "de": "editor.html",
+  "texto": "Can't open that track plan."
+ },
+ {
+  "id": "bd2c655b",
+  "de": "editor.html",
+  "texto": "Unsaved changes recovered."
+ },
+ {
+  "id": "255d6a22",
+  "de": "editor.html",
+  "texto": "The track plan is too large for the board. Download it as a file."
+ },
+ {
+  "id": "d61b048b",
+  "de": "index.html",
+  "texto": "Saving…"
+ },
+ {
+  "id": "26b255cf",
+  "de": "editor.html",
+  "texto": "Saved to the board."
+ },
+ {
+  "id": "ed480b71",
+  "de": "editor.html",
+  "texto": "Choose a piece to get started."
+ },
+ {
+  "id": "a1eaa54e",
+  "de": "editor.html",
+  "texto": "Press again to delete «{0}» from the board."
+ },
+ {
+  "id": "89f13136",
+  "de": "editor.html",
+  "texto": "Track plan deleted."
+ },
+ {
+  "id": "ff20da63",
+  "de": "editor.html",
+  "texto": "Choose a piece to get started, or start with an oval."
+ },
+ {
   "id": "cc8c4b6d",
   "de": "demo.html",
   "texto": "Running"
@@ -3720,11 +4265,6 @@
   "texto": "Black Z21"
  },
  {
-  "id": "d61b048b",
-  "de": "index.html",
-  "texto": "Saving…"
- },
- {
   "id": "f8a51fb0",
   "de": "index.html",
   "texto": "Could not confirm that the settings were saved."
@@ -4648,6 +5188,401 @@
   "id": "63b7ec2a",
   "de": "circuitos.js",
   "texto": "Top right, siding"
+ },
+ {
+  "id": "8b3e8cb7",
+  "de": "vias.js",
+  "texto": "Curved turnout"
+ },
+ {
+  "id": "bb0a8c9f",
+  "de": "vias.js",
+  "texto": "Y turnout"
+ },
+ {
+  "id": "de825526",
+  "de": "vias.js",
+  "texto": "Double slip"
+ },
+ {
+  "id": "2337a45a",
+  "de": "vias.js",
+  "texto": "Single slip"
+ },
+ {
+  "id": "cdcf6216",
+  "de": "vias.js",
+  "texto": "Fleischmann piccolo"
+ },
+ {
+  "id": "d9ebc002",
+  "de": "vias.js",
+  "texto": "With ballast"
+ },
+ {
+  "id": "6351660c",
+  "de": "vias.js",
+  "texto": "Electric uncoupler"
+ },
+ {
+  "id": "e731cb87",
+  "de": "vias.js",
+  "texto": "Uncoupler"
+ },
+ {
+  "id": "3cc5c47f",
+  "de": "vias.js",
+  "texto": "Contact track"
+ },
+ {
+  "id": "37276dca",
+  "de": "vias.js",
+  "texto": "Power feed track"
+ },
+ {
+  "id": "46a58053",
+  "de": "vias.js",
+  "texto": "Live frog turnout"
+ },
+ {
+  "id": "a6cf162d",
+  "de": "vias.js",
+  "texto": "Three-way turnout"
+ },
+ {
+  "id": "f87f1219",
+  "de": "vias.js",
+  "texto": "Kato Unitrack"
+ },
+ {
+  "id": "1c7e20bd",
+  "de": "vias.js",
+  "texto": "Single track"
+ },
+ {
+  "id": "f0853e4a",
+  "de": "vias.js",
+  "texto": "Level crossing"
+ },
+ {
+  "id": "d4d54e39",
+  "de": "vias.js",
+  "texto": "Adjustable straight 78–108 mm"
+ },
+ {
+  "id": "a6c0db89",
+  "de": "vias.js",
+  "texto": "No. 4 turnout"
+ },
+ {
+  "id": "aed7cf27",
+  "de": "vias.js",
+  "texto": "S60L"
+ },
+ {
+  "id": "14e53765",
+  "de": "vias.js",
+  "texto": "Straight for No. 4 left-hand turnout"
+ },
+ {
+  "id": "3d4d2631",
+  "de": "vias.js",
+  "texto": "S60R"
+ },
+ {
+  "id": "4c93c94d",
+  "de": "vias.js",
+  "texto": "Straight for No. 4 right-hand turnout"
+ },
+ {
+  "id": "44a35c14",
+  "de": "vias.js",
+  "texto": "No. 6 turnout"
+ },
+ {
+  "id": "e0a7237a",
+  "de": "vias.js",
+  "texto": "Compact R 150 turnout"
+ },
+ {
+  "id": "073c7b3b",
+  "de": "vias.js",
+  "texto": "Double crossover"
+ },
+ {
+  "id": "f1aaee78",
+  "de": "vias.js",
+  "texto": "Single crossover"
+ },
+ {
+  "id": "9b342f78",
+  "de": "vias.js",
+  "texto": "Peco Setrack"
+ },
+ {
+  "id": "c574a85f",
+  "de": "vias.js",
+  "texto": "Code 80"
+ },
+ {
+  "id": "636af9ba",
+  "de": "vias.js",
+  "texto": "ST-11"
+ },
+ {
+  "id": "8850ba83",
+  "de": "vias.js",
+  "texto": "ST-1"
+ },
+ {
+  "id": "8267384f",
+  "de": "vias.js",
+  "texto": "ST-2"
+ },
+ {
+  "id": "4f36a1da",
+  "de": "vias.js",
+  "texto": "ST-43"
+ },
+ {
+  "id": "cdd1cd05",
+  "de": "vias.js",
+  "texto": "ST-12"
+ },
+ {
+  "id": "e4827d4d",
+  "de": "vias.js",
+  "texto": "ST-3"
+ },
+ {
+  "id": "3505d4fe",
+  "de": "vias.js",
+  "texto": "ST-4"
+ },
+ {
+  "id": "7ab69034",
+  "de": "vias.js",
+  "texto": "ST-15"
+ },
+ {
+  "id": "1bbeaee3",
+  "de": "vias.js",
+  "texto": "ST-14"
+ },
+ {
+  "id": "be2e9799",
+  "de": "vias.js",
+  "texto": "ST-47"
+ },
+ {
+  "id": "3e0119b6",
+  "de": "vias.js",
+  "texto": "ST-17"
+ },
+ {
+  "id": "25c1412e",
+  "de": "vias.js",
+  "texto": "ST-16"
+ },
+ {
+  "id": "9befdbfe",
+  "de": "vias.js",
+  "texto": "ST-19"
+ },
+ {
+  "id": "05a50e8f",
+  "de": "vias.js",
+  "texto": "ST-18"
+ },
+ {
+  "id": "a6530e97",
+  "de": "vias.js",
+  "texto": "ST-6"
+ },
+ {
+  "id": "0498bbd7",
+  "de": "vias.js",
+  "texto": "ST-5"
+ },
+ {
+  "id": "98eb66bf",
+  "de": "vias.js",
+  "texto": "ST-45"
+ },
+ {
+  "id": "53345c23",
+  "de": "vias.js",
+  "texto": "ST-44"
+ },
+ {
+  "id": "3047d431",
+  "de": "vias.js",
+  "texto": "ST-51"
+ },
+ {
+  "id": "8282d6f8",
+  "de": "vias.js",
+  "texto": "ST-50"
+ },
+ {
+  "id": "acef4ed7",
+  "de": "vias.js",
+  "texto": "ST-7"
+ },
+ {
+  "id": "218f74ba",
+  "de": "vias.js",
+  "texto": "SL-300"
+ },
+ {
+  "id": "4843d56c",
+  "de": "vias.js",
+  "texto": "Peco Streamline 55"
+ },
+ {
+  "id": "f2288777",
+  "de": "vias.js",
+  "texto": "Code 55, ‘finescale’"
+ },
+ {
+  "id": "7569a766",
+  "de": "vias.js",
+  "texto": "SL-300F"
+ },
+ {
+  "id": "c7470db0",
+  "de": "vias.js",
+  "texto": "SL-E392F"
+ },
+ {
+  "id": "793d81aa",
+  "de": "vias.js",
+  "texto": "SL-E391F"
+ },
+ {
+  "id": "5dbc9d5d",
+  "de": "vias.js",
+  "texto": "Small radius turnout"
+ },
+ {
+  "id": "3ebd6616",
+  "de": "vias.js",
+  "texto": "SL-E396F"
+ },
+ {
+  "id": "57b3a984",
+  "de": "vias.js",
+  "texto": "SL-E395F"
+ },
+ {
+  "id": "76ec6337",
+  "de": "vias.js",
+  "texto": "Medium radius turnout"
+ },
+ {
+  "id": "0393c96c",
+  "de": "vias.js",
+  "texto": "SL-E389F"
+ },
+ {
+  "id": "c04d060b",
+  "de": "vias.js",
+  "texto": "SL-E388F"
+ },
+ {
+  "id": "59e197a6",
+  "de": "vias.js",
+  "texto": "Large radius turnout"
+ },
+ {
+  "id": "e8abe07d",
+  "de": "vias.js",
+  "texto": "SL-E397F"
+ },
+ {
+  "id": "92e153cc",
+  "de": "vias.js",
+  "texto": "SL-E387F"
+ },
+ {
+  "id": "80da9c6f",
+  "de": "vias.js",
+  "texto": "SL-E386F"
+ },
+ {
+  "id": "e761d07d",
+  "de": "vias.js",
+  "texto": "SL-E399F"
+ },
+ {
+  "id": "82779e62",
+  "de": "vias.js",
+  "texto": "SL-E394F"
+ },
+ {
+  "id": "29374968",
+  "de": "vias.js",
+  "texto": "SL-E393F"
+ },
+ {
+  "id": "eca3dc1d",
+  "de": "vias.js",
+  "texto": "SL-E380F"
+ },
+ {
+  "id": "b0cc4472",
+  "de": "vias.js",
+  "texto": "SL-E390F"
+ },
+ {
+  "id": "3cb52d9a",
+  "de": "vias.js",
+  "texto": "SL-E383F"
+ },
+ {
+  "id": "e44282e3",
+  "de": "vias.js",
+  "texto": "Peco Streamline 80"
+ },
+ {
+  "id": "208fe063",
+  "de": "vias.js",
+  "texto": "SL-396"
+ },
+ {
+  "id": "69cfdf82",
+  "de": "vias.js",
+  "texto": "SL-395"
+ },
+ {
+  "id": "cf473b23",
+  "de": "vias.js",
+  "texto": "SL-389"
+ },
+ {
+  "id": "d3ec62ab",
+  "de": "vias.js",
+  "texto": "SL-388"
+ },
+ {
+  "id": "8e8aaa53",
+  "de": "vias.js",
+  "texto": "SL-397"
+ },
+ {
+  "id": "4ed7fba7",
+  "de": "vias.js",
+  "texto": "SL-387"
+ },
+ {
+  "id": "7ba4b124",
+  "de": "vias.js",
+  "texto": "SL-386"
+ },
+ {
+  "id": "9c483a8d",
+  "de": "vias.js",
+  "texto": "SL-394"
  },
  {
   "id": "e8df1e91",

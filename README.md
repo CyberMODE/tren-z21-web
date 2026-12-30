@@ -16,6 +16,7 @@ Unha placa ESP32 con conexión á rede que permite controlar unha maqueta de tre
 - **Desvíos e rutas.** Os desvíos móvense ao tocalos no plano e unha ruta coloca dunha soa vez todos os desvíos dun percorrido. Admite desvíos triplos e varios motores co mesmo enderezo.
 - **Detectores de vía.** Amosa que tramos están ocupados e, con RailCom, que locomotora hai en cada un. Le detectores por CAN e por R-BUS e permite asignarlles un número.
 - **Plano da maqueta.** Cantóns, cortes de carril, tomas de corrente e enderezos dos desvíos.
+- **Editor de circuítos.** Debuxa maquetas de escala N con pezas de Fleischmann piccolo (con balastro), Kato Unitrack e Peco (Setrack e Streamline). As pezas encaixan soas, pecha ocos con vía fixa ou flexible, leva alturas e pendentes, e saca a lista de pezas (`/editor`).
 - **Programas.** Simulador de percorridos con sinais e placa xiratoria. Polo momento non move trens de verdade.
 - **Demo.** Ata 4 trens circulan sós, por quendas ou á vez.
 - **Decodificadores.** Le CV e axusta o volume das locomotoras con son.

@@ -1,3 +1,3 @@
 // Lo escribe actualizacion.py en cada paquete.
-#define TREN_VERSION "0.9.2"
-#define TREN_FECHA "2026-12-26 22:13"
+#define TREN_VERSION "0.10.0"
+#define TREN_FECHA "2026-12-30 05:36"

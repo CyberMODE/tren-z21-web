@@ -62,7 +62,7 @@ function guion(codigo, de) {
   };
   mira(acorn.parse(codigo, {ecmaVersion: "latest", sourceType: "script", allowReturnOutsideFunction: true, allowAwaitOutsideFunction: true}));
 }
-for (const f of ["mandos.html", "trenes.html", "tracks.html", "demo.html", "tele.html", "index.html", "circuitos.js", "programas.js", "volumen.js", "pie.js"]) {
+for (const f of ["mandos.html", "trenes.html", "tracks.html", "editor.html", "demo.html", "tele.html", "index.html", "circuitos.js", "vias.js", "programas.js", "volumen.js", "pie.js"]) {
   const t = fs.readFileSync(path.join(raiz, "web", f), "utf8");
   if (f.endsWith(".js")) { guion(t, f); continue; }
   html(t.replace(/<head>/, "<head>"), f);

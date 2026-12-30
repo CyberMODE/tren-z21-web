@@ -16,6 +16,7 @@ This is a project by [A Industriosa](https://aindustriosa.org), a non-profit ass
 - **Desvíos y rutas (Turnouts and routes).** Tap a turnout on the track plan to change it, or set a route to switch all the turnouts along it in one go. Supports three-way turnouts and multiple turnout motors sharing the same address.
 - **Detectores de vía (Occupancy detectors).** Shows which sections of track are occupied and, with RailCom, which locomotive is there. Reads detectors via CAN and R-BUS and lets you assign them numbers.
 - **Plano de la maqueta (Track plan).** Blocks, rail gaps, power feeds and turnout addresses.
+- **Track plan editor.** Draw N scale layouts with Fleischmann piccolo (ballasted), Kato Unitrack and Peco (Setrack and Streamline) pieces. Pieces snap together, gaps close with sectional or flexible track, heights and gradients are supported, and you get a parts list (`/editor`).
 - **Programas (Programmes).** Simulates train movements, including signals and a turntable. It cannot run real trains yet.
 - **Demo.** Up to 4 trains run automatically, either in turn or at the same time.
 - **Decodificadores (Decoders).** Reads CVs and adjusts the volume on sound-equipped locomotives.

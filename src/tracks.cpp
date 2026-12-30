@@ -5,19 +5,30 @@
 namespace tracks {
 namespace {
 
-constexpr char carpeta[] = "/tracks";
+const char* carpetaDe(Clase clase) {
+    return clase == Clase::dibujo ? "/dibujos" : "/tracks";
+}
+
+size_t maximoDe(Clase clase) {
+    return clase == Clase::dibujo ? maximoDibujo : maximoTexto;
+}
+
 bool lista_ = false;
 
-String ruta(const String& id) {
-    return String(carpeta) + "/" + id + ".json";
+String ruta(const String& id, Clase clase) {
+    return String(carpetaDe(clase)) + "/" + id + ".json";
 }
 
 } // namespace
 
 void iniciar() {
     // La primera vez da formato a la partición, que hasta ahora no se usaba.
-    lista_ = LittleFS.begin(true) &&
-             (LittleFS.exists(carpeta) || LittleFS.mkdir(carpeta));
+    lista_ = LittleFS.begin(true);
+
+    for (const Clase clase : {Clase::circuito, Clase::dibujo}) {
+        const char* carpeta = carpetaDe(clase);
+        lista_ = lista_ && (LittleFS.exists(carpeta) || LittleFS.mkdir(carpeta));
+    }
 }
 
 bool idValido(const String& id) {
@@ -36,7 +47,7 @@ bool idValido(const String& id) {
     return true;
 }
 
-Resultado listar(JsonArray lista) {
+Resultado listar(JsonArray lista, Clase clase) {
     if (!lista_) {
         return Resultado::sinMemoria;
     }
@@ -44,7 +55,7 @@ Resultado listar(JsonArray lista) {
     JsonDocument filtro;
     filtro["nombre"] = true;
     filtro["base"] = true;
-    File directorio = LittleFS.open(carpeta);
+    File directorio = LittleFS.open(carpetaDe(clase));
 
     for (File archivo = directorio.openNextFile(); archivo;
          archivo = directorio.openNextFile()) {
@@ -72,18 +83,18 @@ Resultado listar(JsonArray lista) {
     return Resultado::ok;
 }
 
-Resultado leer(const String& id, String& texto) {
+Resultado leer(const String& id, String& texto, Clase clase) {
     if (!lista_) {
         return Resultado::sinMemoria;
     }
 
-    if (!LittleFS.exists(ruta(id))) {
+    if (!LittleFS.exists(ruta(id, clase))) {
         return Resultado::noExiste;
     }
 
-    File archivo = LittleFS.open(ruta(id), "r");
+    File archivo = LittleFS.open(ruta(id, clase), "r");
 
-    if (!archivo || archivo.size() > maximoTexto) {
+    if (!archivo || archivo.size() > maximoDe(clase)) {
         return Resultado::fallo;
     }
 
@@ -92,16 +103,16 @@ Resultado leer(const String& id, String& texto) {
     return texto.length() == bytes ? Resultado::ok : Resultado::fallo;
 }
 
-Resultado guardar(const String& id, const String& texto) {
+Resultado guardar(const String& id, const String& texto, Clase clase) {
     if (!lista_) {
         return Resultado::sinMemoria;
     }
 
-    const String destino = ruta(id);
+    const String destino = ruta(id, clase);
 
     if (!LittleFS.exists(destino)) {
         size_t cuantos = 0;
-        File directorio = LittleFS.open(carpeta);
+        File directorio = LittleFS.open(carpetaDe(clase));
 
         for (File archivo = directorio.openNextFile(); archivo;
              archivo = directorio.openNextFile()) {
@@ -117,13 +128,13 @@ Resultado guardar(const String& id, const String& texto) {
         String anterior;
 
         // La memoria se desgasta al escribir: solo si ha cambiado.
-        if (leer(id, anterior) == Resultado::ok && anterior == texto) {
+        if (leer(id, anterior, clase) == Resultado::ok && anterior == texto) {
             return Resultado::ok;
         }
     }
 
     // Primero en otro archivo: si se va la corriente, queda el de antes.
-    const String temporal = String(carpeta) + "/nuevo.tmp";
+    const String temporal = String(carpetaDe(clase)) + "/nuevo.tmp";
     File archivo = LittleFS.open(temporal, "w");
 
     if (!archivo) {
@@ -141,16 +152,16 @@ Resultado guardar(const String& id, const String& texto) {
     return Resultado::ok;
 }
 
-Resultado borrar(const String& id) {
+Resultado borrar(const String& id, Clase clase) {
     if (!lista_) {
         return Resultado::sinMemoria;
     }
 
-    if (!LittleFS.exists(ruta(id))) {
+    if (!LittleFS.exists(ruta(id, clase))) {
         return Resultado::noExiste;
     }
 
-    return LittleFS.remove(ruta(id)) ? Resultado::ok : Resultado::fallo;
+    return LittleFS.remove(ruta(id, clase)) ? Resultado::ok : Resultado::fallo;
 }
 
 } // namespace tracks

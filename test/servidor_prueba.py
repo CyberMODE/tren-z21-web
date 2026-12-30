@@ -118,6 +118,7 @@ def mandos(ruta, d):
     return 200, {'ok': True}
 
 
+DIBUJOS = {}
 TRACKS = {}   # circuitos guardados, como en la memoria de la placa
 DEMO = {'activa': False, 'fin': '', 'desde': 0.0, 'plan': None, 'acaba': 0.0, 'pagina': 0.0}
 
@@ -234,11 +235,16 @@ class Placa(BaseHTTPRequestHandler):
         if self.path.startswith('/api/tracks?id='):
             t = TRACKS.get(self.path.split('id=')[1])
             return self.responde(200, t) if t else self.responde(404, {'error': 'Ese circuito no está guardado en la placa.'})
+        if self.path.startswith('/api/disenos?id='):
+            t = DIBUJOS.get(self.path.split('id=')[1])
+            return self.responde(200, t) if t else self.responde(404, {'error': 'Ese circuito no está guardado en la placa.'})
+        if self.path == '/api/disenos':
+            return self.responde(200, {'tracks': [{'id': t['id'], 'nombre': t['nombre'], 'base': None} for t in DIBUJOS.values()]})
         if self.path == '/api/tracks':
             return self.responde(200, {'tracks': [{k: t[k] for k in ('id', 'nombre', 'base')} for t in TRACKS.values()]})
         if self.path == '/api/demo':
             return self.responde(200, demo())
-        if self.path in ('/mandos', '/trenes', '/tracks', '/demo', '/tele'):
+        if self.path in ('/mandos', '/trenes', '/tracks', '/editor', '/demo', '/tele'):
             return self.responde(200, (WEB / (self.path[1:] + '.html')).read_bytes(), 'text/html')
         self.path = self.path.split('?')[0] if self.path.startswith('/fotos/') else self.path
         if self.path.startswith('/fotos/') and pathlib.Path(self.path).stem in FOTOS:
@@ -264,7 +270,7 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'image/svg+xml' if self.path.endswith('svg') else 'image/png')
         if self.path in ('/estilo.css', '/letra-titulos.woff2', '/letra-texto.woff2'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/css' if self.path.endswith('css') else 'font/woff2')
-        if self.path in ('/pie.js', '/idioma.js', '/textos-gl.js', '/textos-en.js', '/volumen.js', '/circuitos.js', '/programas.js'):
+        if self.path in ('/pie.js', '/idioma.js', '/textos-gl.js', '/textos-en.js', '/volumen.js', '/circuitos.js', '/vias.js', '/trazado.js', '/programas.js'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/javascript')
         if self.path == '/tren.webmanifest':
             return self.responde(200, (WEB / 'tren.webmanifest').read_bytes(), 'application/manifest+json')
@@ -286,6 +292,14 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, {'ok': True})
         if self.path == '/api/fotos/borrar':
             return self.responde(200, {'ok': True}) if FOTOS.pop(json.loads(crudo)['nombre'], None) else self.responde(404, {'error': 'Esa foto no está en la microSD.'})
+        if self.path == '/api/disenos':
+            d = json.loads(crudo)
+            if len(crudo) > 65536 or not isinstance(d.get('piezas'), list) or not isinstance(d.get('sistemas'), list) or not d.get('nombre'):
+                return self.responde(400, {'error': 'Al circuito le faltan datos.'})
+            DIBUJOS[d['id']] = d
+            return self.responde(200, {'ok': True})
+        if self.path == '/api/disenos/borrar':
+            return self.responde(200, {'ok': True}) if DIBUJOS.pop(json.loads(crudo)['id'], None) else self.responde(404, {'error': 'Ese circuito no está guardado en la placa.'})
         if self.path == '/api/programa':
             REGISTRO[-1]['cuerpo'] = len(crudo)
             if crudo[288:296] != b'TREN-FW1' or tipo != 'application/octet-stream' or self.headers.get('X-Tren') != '1':

@@ -68,3 +68,9 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 
 - `GET /tele` (página sin clave; los datos la piden): solo lee `/api/trenes` y `/api/mandos/latido` con un `cliente` propio, así que no conduce ni mantiene en marcha los trenes de otro.
 - `GET /idioma.js`, `/textos-gl.js`, `/textos-en.js`, `/tren.webmanifest`: sin clave.
+
+## Editor de circuitos
+
+- `GET /editor`, `/vias.js` (catálogo) y `/trazado.js` (geometría).
+- `GET /api/disenos` → `{"tracks":[{"id","nombre"}]}`; con `?id=`, el dibujo. `PUT /api/disenos` (cybermode), hasta 64 KB y 20 dibujos. `POST /api/disenos/borrar` con `{"id"}`.
+- Dibujo: `{"v":1,"id","nombre","ancho","alto","sistemas":[…],"piezas":[[sistema,referencia,x,y,ángulo,espejo,altura,pendiente %,(salida de la flexible: x,y,ángulo)]]}`, en milímetros y grados.

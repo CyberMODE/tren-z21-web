@@ -1,9 +1,10 @@
 {
- "version": "0.9.2",
- "fecha": "2026-12-26 22:13",
- "archivo": "tren-0.9.2.zip",
+ "version": "0.10.0",
+ "fecha": "2026-12-30 05:36",
+ "archivo": "tren-0.10.0.zip",
  "novedades": [
-  "Números de los desvíos mejor colocados",
-  "La vía puesta destaca más, en verde vivo"
+  "Editor de circuitos en escala N: Fleischmann piccolo, Kato Unitrack y Peco, con piezas que encajan solas",
+  "Cierra huecos con piezas fijas o vía flexible, lleva alturas y pendientes, y avisa de cruces y pasos bajos",
+  "Lista de piezas para copiar o imprimir, y dibujos guardados en la placa"
  ]
 }
