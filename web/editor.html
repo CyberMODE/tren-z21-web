@@ -35,13 +35,25 @@ label.dato{display:inline-flex;align-items:center;gap:7px;font-size:.88rem}
 .cuenta{display:flex;flex-wrap:wrap;gap:2px 28px;margin:4px 0 8px}.cuenta b{font-size:1.5rem;line-height:1.2;margin-right:6px;font-variant-numeric:tabular-nums}
 .aviso{background:var(--warning-bg);color:var(--warning);padding:8px 12px;margin:8px 0}
 table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}td:first-child,th:first-child{width:4.5em;font-variant-numeric:tabular-nums;font-weight:700}td:nth-child(2){font-family:var(--cifras);white-space:nowrap}
+.props{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-top:10px;align-items:start}
+.prop{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--soft);display:flex;flex-direction:column;gap:6px}.prop svg{width:100%;height:130px;display:block;background:var(--tabla);border-radius:6px}.prop h3{margin:0;font-size:.95rem}.prop p{margin:0;font-size:.87rem}.prop .fila{margin:4px 0 0}.prop ul{list-style:none;margin:6px 0 0;padding:0;font-size:.85rem;line-height:1.3}.prop li{display:grid;grid-template-columns:2.6em 1fr auto;gap:0 8px;padding:5px 0;border-top:1px solid var(--line)}.prop li>b{font-variant-numeric:tabular-nums}.prop summary{cursor:pointer;font-size:.9rem;min-height:32px;display:list-item;padding-top:5px}.prop button{padding:0 11px;font-size:.9rem;flex:1 1 auto}
+.falta{color:var(--warning);font-weight:700}
+#mias h3{font-size:.82rem;margin:12px 0 5px;color:var(--muted);letter-spacing:0}#mias .rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:4px 14px}
+#mias label{display:flex;align-items:center;gap:8px;font-size:.87rem;line-height:1.25}#mias label>span{flex:1}#mias input{width:66px}#mias input.hay{border-color:var(--green);font-weight:700}
 [hidden]{display:none!important}
 @media(max-width:799px){.taller{grid-template-columns:minmax(0,1fr)}#mesa{height:52vh}#cajon{height:auto;padding:8px}#piezas{display:flex;gap:6px;overflow:auto hidden;padding-bottom:6px}#piezas h2{display:none}#piezas div{display:flex;gap:6px;flex:none}#piezas button{grid-template-columns:1fr;gap:2px;width:112px;flex:none;align-content:start;font-size:.78rem}#piezas svg{width:100%}}
-@media print{body{background:#fff}header,#pie,.fila,#cajon,.lupa,#dice,#ficha,main~*{display:none!important}.taller{display:block}#mesa{height:auto;aspect-ratio:16/9;border:0}}
+@media print{body{background:#fff}header,#pie,.fila,#cajon,.lupa,#dice,#ficha,#propone,main~*{display:none!important}.taller{display:block}#mesa{height:auto;aspect-ratio:16/9;border:0}}
 </style><link rel="stylesheet" href="/estilo.css"></head><body>
 <header><div class="wrap top"><a class="marca" href="/mandos" aria-label="Tren. Ir a los mandos"><img src="/icono.svg" alt="" width="44" height="44"></a><h1>Editor</h1><nav class="pages" aria-label="Páginas"><a href="/mandos">Mandos</a><a href="/trenes">Listado</a><a href="/tracks">Tracks</a><a href="/editor" aria-current="page">Editor</a><a href="/demo">Demo</a><a href="/">Ajustes</a></nav></div></header>
 <main class="wrap">
-<div class="fila"><select id="cual" aria-label="Dibujo"></select><button id="guardar" class="principal" type="button">Guardar</button><button id="nuevo" type="button">Nuevo</button><span class="junto"><button id="atras" type="button">Deshacer</button><button id="rehace" type="button">Rehacer</button></span><span id="estado" class="muted"></span></div>
+<div class="fila"><select id="cual" aria-label="Dibujo"></select><button id="guardar" class="principal" type="button">Guardar</button><button id="nuevo" type="button">Nuevo</button><button id="abrep" type="button" aria-expanded="false" aria-controls="propone">Proponer circuitos</button><span class="junto"><button id="atras" type="button">Deshacer</button><button id="rehace" type="button">Rehacer</button></span><span id="estado" class="muted"></span></div>
+<section class="card" id="propone" hidden aria-label="Proponer circuitos"><h2>Proponer circuitos</h2>
+<div class="fila"><select id="psis" aria-label="Sistema de vía"></select><label class="dato">Tablero (cm)<input id="pancho" type="number" min="20" max="1000" aria-label="Ancho del tablero en cm"></label><label class="dato">×<input id="palto" type="number" min="20" max="1000" aria-label="Fondo del tablero en cm"></label>
+<span class="junto" role="group" aria-label="Plantas"><button data-plantas="1" type="button">Una planta</button><button data-plantas="2" type="button">Dos plantas</button></span>
+<span class="junto" role="group" aria-label="Con qué piezas"><button data-compra="0" type="button">Solo mis vías</button><button data-compra="1" type="button">Comprando lo que falte</button></span></div>
+<div class="fila"><button id="busca" class="principal" type="button">Proponer</button><button id="abrem" type="button" aria-expanded="false" aria-controls="mias">Mis vías</button><span id="ptengo" class="muted"></span></div>
+<div id="mias" hidden><p class="muted" style="margin:0">Pon cuántas tienes de cada una. Se guardan solas.</p><div id="mlista"></div><div class="fila" style="margin-top:10px"><button id="msuma" type="button">Añadir las de este dibujo</button><button id="mvacia" type="button">Poner todo a cero</button></div></div>
+<p id="pdice" role="status" hidden></p><div class="props" id="props"></div></section>
 <div class="taller">
 <section id="cajon" aria-label="Piezas"><select id="sis" aria-label="Sistema de vía"></select>
 <div class="fila" style="margin:8px 0 0"><span class="junto" role="group" aria-label="Hacia dónde gira la curva"><button data-gira="i" type="button">↰ Izquierda</button><button data-gira="d" type="button">Derecha ↱</button></span></div>
@@ -54,7 +66,7 @@ table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left
 <div class="fila"><label class="dato">Altura (cm)<input id="fz" type="number" step="0.5" min="-50" max="200"></label><label class="dato" id="lpend">Pendiente (%)<input id="fp" type="number" step="0.5" min="-6" max="6"></label><label class="dato" id="llargo">Largo (mm)<input id="fl" type="number" min="30" max="914"></label><label class="dato" id="lgiro">Giro (°)<input id="fg" type="number" min="-180" max="180"></label></div></section>
 </div></div>
 <div id="avisos"></div>
-<section class="card" aria-label="Lista de piezas"><h2>Lista de piezas</h2><div class="cuenta" id="cuenta"></div><table><thead><tr><th>Piezas</th><th>Referencia</th><th>Qué es</th></tr></thead><tbody id="lista"></tbody></table><div class="fila" style="margin-top:10px"><button id="copia" type="button">Copiar la lista</button><button id="imprime" type="button">Imprimir</button></div></section>
+<section class="card" aria-label="Lista de piezas"><h2>Lista de piezas</h2><div class="cuenta" id="cuenta"></div><table><thead><tr><th>Piezas</th><th>Referencia</th><th>Qué es</th><th data-inv>Tienes</th><th data-inv>Faltan</th></tr></thead><tbody id="lista"></tbody></table><div class="fila" style="margin-top:10px"><button id="copia" type="button">Copiar la lista</button><button id="copiaf" type="button" data-inv>Copiar lo que falta</button><button id="imprime" type="button">Imprimir</button></div></section>
 <section class="card" aria-label="Dibujo y tablero"><h2>Dibujo y tablero</h2>
 <div class="fila"><label class="dato" style="flex:1 1 240px">Nombre<input id="nom" type="text" maxlength="40" autocomplete="off"></label><label class="dato">Tablero (cm)<input id="ancho" type="number" min="20" max="1000" aria-label="Ancho del tablero en cm"></label><label class="dato">×<input id="alto" type="number" min="20" max="1000" aria-label="Fondo del tablero en cm"></label><button id="centra" type="button">Centrar en el tablero</button></div>
 <div class="fila"><button id="ovalo" type="button">Empezar con un óvalo</button><button id="baja" type="button">Descargar archivo</button><button id="abre" type="button">Abrir archivo</button><input id="archivo" type="file" accept=".json,application/json" hidden><button id="elimina" type="button">Eliminar dibujo</button></div></section>
@@ -68,7 +80,7 @@ const mem={lee(k){try{return JSON.parse(localStorage.getItem(k))}catch{return nu
 async function api(ruta,metodo='GET',cuerpo){
  let r;try{r=await fetch(ruta,{method:metodo,headers:{'X-Tren':'1',...(cuerpo?{'Content-Type':'application/json'}:{})},cache:'no-store',credentials:'same-origin',body:cuerpo?JSON.stringify(cuerpo):undefined,signal:AbortSignal.timeout(8000)})}catch{throw Error('La placa no contesta.')}
  if(metodo==='GET'&&r.status===404)return null;
- if(!r.ok){let m='';try{m=(await r.json()).error}catch{}throw Error(m||(r.status===401?'Debes identificarte otra vez: recarga la página.':'')||'La placa no ha podido hacerlo.')}
+ if(!r.ok){let m='';try{m=(await r.json()).error}catch{}throw Object.assign(Error(m||(r.status===401?'Debes identificarte otra vez: recarga la página.':'')||'La placa no ha podido hacerlo.'),{estado:r.status})}
  return r.json()}
 
 /* ---------- catálogo ---------- */
@@ -85,6 +97,7 @@ function forme(p){const k=[p.s,p.r,p.e?1:0,p.fin||''].join('|');let f=formas.get
 
 /* ---------- estado ---------- */
 // Pieza: s sistema, r referencia, x y a (pose de su entrada), e espejo, z altura (mm) en la entrada, pe pendiente en %, fin (solo la flexible).
+let MIAS={};
 let D={id:'',nombre:'',ancho:1200,alto:600,piezas:[]},guardado='',lista=[],pila=[],pilaR=[];
 let sel=new Set(),activa=null,modo=null,mano='d',refs=false,U={uniones:[],libres:[]},vista=null,sis=VIAS[0].id;
 const pose=p=>[p.x,p.y,p.a],ponPose=(p,q)=>{p.x=red(q[0],3);p.y=red(q[1],3);p.a=red(q[2],4)};
@@ -107,7 +120,7 @@ function desempaca(o){const n=(x,m)=>Number.isFinite(x)&&Math.abs(x)<=m;
  const t=(x,d)=>n(x,1e4)&&x>=200?x:d;
  return{D:{id:/^[a-z0-9-]{1,24}$/.test(o.id)?o.id:'',nombre:String(o.nombre||'Dibujo').slice(0,40),ancho:t(o.ancho,1200),alto:t(o.alto,600),piezas:ps},fuera}}
 const texto=()=>JSON.stringify(empaca()),sucio=()=>texto()!==guardado;
-function marca(){const s=sucio(),hay=D.piezas.length>0;mem.pon(BORRADOR+D.id,s?empaca():null);$('guardar').disabled=!s;$('estado').textContent=s?'Sin guardar':guardado?'Guardado en la placa':'';$('atras').disabled=!pila.length;$('rehace').disabled=!pilaR.length;
+function marca(){const s=sucio(),hay=D.piezas.length>0;mem.pon(BORRADOR+D.id,s?empaca():null);if(s&&D.piezas.length)mem.pon('tren.editor.ultimo',D.id);$('guardar').disabled=!s;$('estado').textContent=s?'Sin guardar':guardado?'Guardado en la placa':'';$('atras').disabled=!pila.length;$('rehace').disabled=!pilaR.length;
  for(const b of['centra','baja','copia','imprime'])$(b).disabled=!hay;$('ovalo').disabled=hay}
 function apunta(t=JSON.stringify(D)){pila.push(t);if(pila.length>80)pila.shift();pilaR=[]}
 function cambio(f){const t=JSON.stringify(D);f();if(JSON.stringify(D)!==t)apunta(t);pinta()}
@@ -199,9 +212,11 @@ function cuentas(){const m=new Map();let L=0;for(const p of D.piezas){const k=p.
  // De la flexible se cuentan los tramos enteros que hay que comprar: los trozos se aprovechan de mayor a menor.
  const l=[...m.values()].map(x=>{const q=spec(x.p);if(q.t==='f'){const huecos=[];for(const g of D.piezas.filter(p=>p.s===x.p.s&&p.r===x.p.r).map(largo).sort((a,b)=>b-a)){const i=huecos.findIndex(h=>h>=g);if(i<0)huecos.push(q.max-g);else huecos[i]-=g}x.n=huecos.length}return x});
  const orden=x=>VIAS.findIndex(s=>s.id===x.p.s)*1000+SIS[x.p.s].piezas.indexOf(spec(x.p));return{l:l.sort((a,b)=>orden(a)-orden(b)),L}}
-function pintaLista(){const{l,L}=cuentas(),n=l.reduce((s,x)=>s+x.n,0),d=D.piezas.filter(p=>spec(p).t==='d').length,varios=new Set(l.map(x=>x.p.s)).size>1;
+const tengo=x=>MIAS[x.p.s]?.[x.p.r]||0,faltan=x=>Math.max(0,x.n-tengo(x)),hayMias=()=>Object.values(MIAS).some(o=>Object.keys(o).length);
+function pintaLista(){const{l,L}=cuentas(),n=l.reduce((s,x)=>s+x.n,0),d=D.piezas.filter(p=>spec(p).t==='d').length,varios=new Set(l.map(x=>x.p.s)).size>1,inv=hayMias();
  const lib=U.libres.filter(([i])=>spec(D.piezas[i]).t!=='p').length;$('cuenta').innerHTML=[[num(n),n===1?'pieza':'piezas'],[num(L/1000,2)+' m','de vía'],[num(d),d===1?'desvío':'desvíos'],[num(lib),lib===1?'extremo libre':'extremos libres']].map(([a,b])=>`<span><b>${a}</b><span>${b}</span></span>`).join('');
- $('lista').innerHTML=l.map(x=>{const q=spec(x.p);return`<tr><td>${x.n}</td><td translate="no">${esc(q.r)}</td><td><span>${esc(nombre(q))}</span>${q.t==='f'?` <span class="muted">${num(x.mm)} mm en total</span>`:''}${varios?` <span class="muted" translate="no">${esc(SIS[x.p.s].nombre)}</span>`:''}</td></tr>`}).join('')||'<tr><td colspan="3" class="muted">Todavía no hay piezas.</td></tr>'}
+ $('lista').innerHTML=l.map(x=>{const q=spec(x.p);return`<tr><td>${x.n}</td><td translate="no">${esc(q.r)}</td><td><span>${esc(nombre(q))}</span>${q.t==='f'?` <span class="muted">${num(x.mm)} mm en total</span>`:''}${varios?` <span class="muted" translate="no">${esc(SIS[x.p.s].nombre)}</span>`:''}</td>${inv?`<td>${tengo(x)}</td><td${faltan(x)?' class="falta"':''}>${faltan(x)||'—'}</td>`:''}</tr>`}).join('')||`<tr><td colspan="${inv?5:3}" class="muted">Todavía no hay piezas.</td></tr>`;
+ for(const e of document.querySelectorAll('[data-inv]'))e.hidden=!inv;$('copiaf').disabled=!l.some(faltan)}
 
 /* ---------- pintar ---------- */
 function pinta(){calcula();if(activa&&!libre(activa))activa=null;pintaPlano();ficha();pintaLista();revisa();marca();
@@ -252,7 +267,7 @@ addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))retu
 /* ---------- botones ---------- */
 $('piezas').onclick=e=>{const b=e.target.closest('[data-r]');if(b)anade(b.dataset.r)};
 $('sis').innerHTML=VIAS.map(s=>`<option value="${s.id}">${esc(s.nombre)} · ${esc(s.nota)}</option>`).join('');
-$('sis').onchange=e=>{sis=e.target.value;mem.pon('tren.editor.sistema',sis);pintaCajon()};
+$('sis').onchange=e=>ponSistema(e.target.value);
 for(const b of document.querySelectorAll('[data-gira]'))b.onclick=()=>{mano=b.dataset.gira;pintaCajon()};
 $('mas').onclick=()=>acerca(.75);$('menos').onclick=()=>acerca(1.33);$('todo').onclick=()=>{encuadra();puntas()};
 $('atras').onclick=()=>vuelve(pila,pilaR);$('rehace').onclick=()=>vuelve(pilaR,pila);
@@ -274,30 +289,100 @@ $('centra').onclick=()=>{cambio(()=>{let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const p o
 // Óvalo: la curva de 45° con el menor radio de 190 mm o más, y rectas para llenar el tablero.
 $('ovalo').onclick=()=>{const S=SIS[sis],c=S.piezas.filter(p=>p.t==='c'&&p.A===45&&p.R>=190).sort((a,b)=>a.R-b.R)[0],r=S.piezas.filter(p=>p.t==='r'&&!p.n).sort((a,b)=>b.L-a.L)[0];if(!c||!r)return di('Este sistema no tiene curvas fijas: el óvalo se hace con flexible.',true);
  cambio(()=>{const n=Math.max(1,Math.floor((D.ancho-2*c.R-60)/r.L));D.alto=Math.max(D.alto,2*c.R+60);D.ancho=Math.max(D.ancho,2*c.R+n*r.L+60);let q=[(D.ancho-n*r.L)/2,D.alto/2-c.R,0];for(let m=0;m<2;m++)for(const x of[...Array(n).fill(r),...Array(4).fill(c)]){const p={s:sis,r:x.r,x:0,y:0,a:0,e:false,z:0,pe:0};ponPose(p,q);D.piezas.push(p);q=componer(q,forme(p).puertos[1])}});encuadra();puntas();di('Óvalo puesto. Borra una pieza y pon un desvío en su lugar para seguir.')};
-$('copia').onclick=async()=>{const t=cuentas().l.map(x=>[x.n,x.p.r,nombre(spec(x.p)),SIS[x.p.s].nombre].join('\t')).join('\n');
- let bien=false;try{await navigator.clipboard.writeText(t);bien=true}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();bien=document.execCommand('copy');a.remove()}di(bien?'Lista copiada.':'No se ha podido copiar.',!bien)};
+const copia=async l=>{const t=l.map(([n,s,r])=>[n,r,Idioma.traduce(nombre(SIS[s].por[r])),SIS[s].nombre].join('\t')).join('\n');
+ let bien=false;try{await navigator.clipboard.writeText(t);bien=true}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();bien=document.execCommand('copy');a.remove()}return bien};
+const diCopia=b=>di(b?'Lista copiada.':'No se ha podido copiar.',!b);
+$('copia').onclick=async()=>diCopia(await copia(cuentas().l.map(x=>[x.n,x.p.s,x.p.r])));$('copiaf').onclick=async()=>diCopia(await copia(cuentas().l.filter(faltan).map(x=>[faltan(x),x.p.s,x.p.r])));
 $('imprime').onclick=()=>{encuadra();puntas();print()};
 $('baja').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([texto()],{type:'application/json'}));a.download=(D.nombre.normalize('NFD').replace(/[^\w -]/g,'').trim()||'circuito')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 $('abre').onclick=()=>$('archivo').click();
 $('archivo').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let o=null;try{if(f.size<1e6)o=desempaca(JSON.parse(await f.text()))}catch{}if(!o)return di('Ese archivo no es un dibujo de vías.',true);
  o.D.id=nuevoId();pon(o.D,'');di(o.fuera?`Abierto. ${o.fuera} piezas no están en el catálogo y se han quitado.`:'Abierto. Guárdalo para que quede en la placa.')};
 
+/* ---------- mis vías ---------- */
+// {sistema:{referencia:cuántas}}. En la placa van como un dibujo más, sin piezas; en este aparato, siempre.
+const IDMIAS='mis-vias',sinMias=l=>l.filter(x=>x.id!==IDMIAS);
+function limpiaMias(o){const m={};for(const s of VIAS){const l=o&&typeof o==='object'&&o[s.id]||{},q={};for(const p of s.piezas){const n=Object.hasOwn(l,p.r)?Math.floor(l[p.r]):0;if(n>0)q[p.r]=Math.min(999,n)}if(Object.keys(q).length)m[s.id]=q}return m}
+// Cada aparato apunta solo lo que cambia y lo pone encima de lo que haya en la placa: así no pisa lo que se metió desde otro.
+// Quien no administra no puede guardar en la placa: lo suyo se queda en su aparato («propia»).
+let espera=0,subiendo=null,CAMBIOS={};const PROPIA='tren.vias.propia';
+function conCambios(m,c){const o=structuredClone(m);for(const s in c)for(const r in c[s]){o[s]??={};if(c[s][r])o[s][r]=c[s][r];else delete o[s][r]}return limpiaMias(o)}
+const apuntaCambios=()=>mem.pon('tren.vias.cambios',Object.keys(CAMBIOS).length?CAMBIOS:null);
+function ponMias(m){MIAS=m;mem.pon('tren.vias',m);pintaTengo();pintaLista();
+ if($('mlista').contains(document.activeElement))for(const e of $('mlista').querySelectorAll('[data-m]')){if(e===document.activeElement)continue;const n=m[sis]?.[e.dataset.m]||0;e.value=n||'';e.classList.toggle('hay',n>0)}else pintaMias()}
+function subeMias(){return subiendo??=(async()=>{const van=structuredClone(CAMBIOS);if(!Object.keys(van).length)return;
+  try{const m=conCambios(limpiaMias((await api('/api/disenos?id='+IDMIAS))?.vias),van);await api('/api/disenos','PUT',{v:1,id:IDMIAS,nombre:'Mis vías',piezas:[],sistemas:[],vias:m});
+   for(const s in van){for(const r in van[s])if(CAMBIOS[s]?.[r]===van[s][r])delete CAMBIOS[s][r];if(CAMBIOS[s]&&!Object.keys(CAMBIOS[s]).length)delete CAMBIOS[s]}
+   mem.pon(PROPIA,null);apuntaCambios();const n=conCambios(m,CAMBIOS);if(JSON.stringify(n)!==JSON.stringify(MIAS)){caduca();ponMias(n)}}
+  catch(e){if(e.estado===401||e.estado===403){CAMBIOS={};apuntaCambios();mem.pon(PROPIA,1)}pintaTengo('Guardadas solo en este aparato.')}})().finally(()=>{subiendo=null;if(Object.keys(CAMBIOS).length&&!mem.lee(PROPIA)&&!$('ptengo').dataset.solo)programa()})}
+const programa=()=>{clearTimeout(espera);espera=setTimeout(subeMias,1500)};
+function cambiaMias(s,c){CAMBIOS[s]={...CAMBIOS[s],...c};apuntaCambios();MIAS=conCambios(MIAS,{[s]:c});mem.pon('tren.vias',MIAS);caduca();pintaTengo();pintaLista();programa()}
+async function traeMias(){CAMBIOS=mem.lee('tren.vias.cambios')||{};if(mem.lee(PROPIA))return pintaTengo('Guardadas solo en este aparato.');const r=await api('/api/disenos?id='+IDMIAS);if(r)ponMias(conCambios(limpiaMias(r.vias),CAMBIOS));if(Object.keys(CAMBIOS).length)subeMias()}
+function pintaTengo(t){const n=Object.values(MIAS[sis]||{}).reduce((a,b)=>a+b,0);$('ptengo').textContent=n?(n===1?'Tienes 1 pieza de este sistema.':`Tienes ${n} piezas de este sistema.`):'No has puesto ninguna pieza de este sistema.';$('ptengo').dataset.solo=t?1:'';if(t)$('ptengo').textContent=t}
+function pintaMias(){$('mlista').innerHTML=GRUPOS.map(([t,k])=>{const l=SIS[sis].piezas.filter(q=>k.includes(q.t));return l.length?`<h3>${t}</h3><div class="rej">${l.map(q=>{const n=MIAS[sis]?.[q.r]||0;return`<label><input type="number" inputmode="numeric" min="0" max="999" placeholder="0" data-m="${esc(q.r)}" value="${n||''}"${n?' class="hay"':''}><span><b translate="no">${esc(q.r)}</b> <span>${esc(nombre(q))}</span></span></label>`}).join('')}</div>`:''}).join('')}
+$('mlista').oninput=e=>{const r=e.target.dataset.m;if(!r)return;const n=Math.max(0,Math.min(999,Math.floor(+e.target.value)||0));e.target.classList.toggle('hay',n>0);cambiaMias(sis,{[r]:n})};
+$('msuma').onclick=()=>{const l=cuentas().l.filter(x=>x.p.s===sis);if(!l.length)return pintaTengo('Este dibujo no tiene piezas de este sistema.');cambiaMias(sis,Object.fromEntries(l.map(x=>[x.p.r,Math.min(999,tengo(x)+x.n)])));pintaMias()};
+let seguroM=0;$('mvacia').onclick=()=>{if(Date.now()-seguroM>5000){seguroM=Date.now();return pintaTengo('Pulsa otra vez para ponerlo todo a cero.')}seguroM=0;cambiaMias(sis,Object.fromEntries(SIS[sis].piezas.map(p=>[p.r,0])));pintaMias()};
+
+/* ---------- proponer circuitos ---------- */
+const TIPOS={ovalo:'Óvalo',sinuoso:'Anillo con curvas a los dos lados',apartadero:'Anillo con apartadero',muerta:'Anillo con vías muertas',doble:'Doble óvalo con paso entre vías',ocho:'Ocho con cruce',linea:'Vía sin cerrar',puente:'Pasa por encima de sí mismo',pisos:'Dos pisos con rampa'};
+const titulo=p=>p.tipo==='ovalo'&&!p.piezas.some(q=>SIS[p.s].por[q.r].t==='r')?'Círculo':TIPOS[p.tipo];
+let intacta='',plantas=1,comprar=false,semilla=0,obrero=null,PROP=[],YA=[];
+function pintaPropone(){$('psis').value=sis;for(const b of document.querySelectorAll('[data-plantas]'))b.setAttribute('aria-pressed',+b.dataset.plantas===plantas);for(const b of document.querySelectorAll('[data-compra]'))b.setAttribute('aria-pressed',!!+b.dataset.compra===comprar);pintaTengo();pintaMias()}
+function diP(t,mal){$('pdice').hidden=!t;$('pdice').textContent=t;$('pdice').className=mal?'aviso':''}
+// Al cambiar lo que se pide, lo propuesto antes ya no vale.
+function caduca(){obrero?.terminate();obrero=null;$('busca').disabled=false;semilla=0;YA=[];PROP=[];$('props').innerHTML='';$('busca').textContent='Proponer';diP('')}
+function motivo(f){if(f?.motivo==='curvas')return f.n===1?`Falta una curva ${f.r} para poder cerrar el circuito.`:`Faltan ${f.n} curvas ${f.r} para poder cerrar el circuito.`;
+ if(f?.motivo==='espacio')return`No cabe. Con esas piezas hace falta un tablero de ${num(Math.ceil(f.ancho/10))} × ${num(Math.ceil(f.alto/10))} cm.`;
+ if(f?.motivo==='vistas')return'No salen más circuitos distintos con esto. Cambia el tablero o las piezas para ver otros.';
+ if(f?.motivo==='giros')return'Con esas curvas no se puede pasar por encima de la propia vía: hace falta al menos una vuelta y media de curvas.';
+ if(f?.motivo==='piezas')return'Con esas piezas no hay vía bastante para subir y volver a bajar. Prueba comprando lo que falte o en una planta.';
+ if(!SIS[sis].piezas.some(p=>p.t==='c'))return'Este sistema no tiene curvas fijas: se traza con vía flexible. Dibújalo a mano y ciérralo con flexible.';
+ return f?.motivo==='vacio'&&!comprar?'Pon primero qué piezas tienes en «Mis vías», o elige «Comprando lo que falte».':'No ha salido ningún circuito. Prueba con otro tablero u otras piezas.'}
+function lamina(p){const w=SIS[p.s].ancho,A=p.ancho,B=p.alto,ps=p.piezas.map(q=>({...q,s:p.s})).sort((a,b)=>a.z-b.z);
+ return`<svg viewBox="-15 -15 ${A+30} ${B+30}" aria-hidden="true"><rect width="${A}" height="${B}" fill="var(--surface)" stroke="var(--bronce)" stroke-width="${A/150}"/>${ps.map(q=>{const d=forme(q).rutas.map(camino).join(''),g=Math.max(w,A/75);return`<g transform="translate(${red(q.x)} ${red(q.y)}) rotate(${red(q.a,3)})"><path d="${d}" fill="none" stroke="var(--surface)" stroke-width="${g*1.5}"/><path d="${d}" fill="none" stroke="${q.z>5||q.pe?'var(--bronce)':'var(--desv)'}" stroke-width="${g*.62}"/></g>`}).join('')}</svg>`}
+const materiales=p=>{const c={};for(const q of p.piezas)c[q.r]=(c[q.r]||0)+1;return SIS[p.s].piezas.filter(q=>c[q.r]).map(q=>{const t=MIAS[p.s]?.[q.r]||0;return{q,n:c[q.r],t,f:Math.max(0,c[q.r]-t)}})};
+function pintaProps(){$('props').innerHTML=PROP.map((p,i)=>{const m=materiales(p),f=m.reduce((s,x)=>s+x.f,0),cu=Math.max(0,...p.piezas.map(q=>Math.abs(q.pe)));
+ return`<article class="prop">${lamina(p)}<h3>${titulo(p)}</h3><p>${[p.piezas.length+' piezas',num(p.largo/1000,2)+' m',p.desvios&&(p.desvios===1?'1 desvío':p.desvios+' desvíos')].filter(Boolean).map(t=>`<span>${t}</span>`).join(' · ')}</p>${p.altura>1?`<p class="muted">Sube a ${num(p.altura/10,1)} cm, con pendiente de hasta el ${num(cu,1)} %.</p>`:''}
+ <p class="${f?'falta':'muted'}">${f?(f===1?'Hay que comprar 1 pieza.':`Hay que comprar ${f} piezas.`):'Lo tienes todo.'}</p>
+ <details><summary>Lista de materiales</summary><ul>${m.map(x=>`<li><b>${x.n} ×</b><span><b translate="no">${esc(x.q.r)}</b> <span>${esc(nombre(x.q))}</span></span><span class="${x.f?'falta':'muted'}">${x.f?(x.f===1?'falta 1':'faltan '+x.f):'tienes'}</span></li>`).join('')}</ul></details>
+ <div class="fila"><button type="button" class="principal" data-usa="${i}">Abrir</button><button type="button" data-copia="${i}">Copiar la lista</button></div></article>`}).join('')}
+function buscar(){if(obrero)return;const A=lee($('pancho'),20,1000),B=lee($('palto'),20,1000);if(!A||!B)return diP('Pon el ancho y el fondo del tablero.',true);$('pancho').value=A;$('palto').value=B;semilla++;const ped={sis,inv:MIAS[sis]||{},ancho:red(A*10,1),alto:red(B*10,1),plantas,comprar,semilla,vistas:YA};$('busca').disabled=true;diP('Buscando circuitos…');
+ const fin=r=>{obrero?.terminate();obrero=null;$('busca').disabled=false;if(!r.propuestas.length&&YA.length)return diP(motivo({motivo:'vistas'}));YA.push(...r.propuestas.map(p=>p.firma));PROP=(r.propuestas||[]).map(p=>({...p,s:ped.sis,ancho:ped.ancho,alto:ped.alto,piezas:p.piezas.map(q=>({...q,z:q.z||0,pe:q.pe||0}))}));pintaProps();$('busca').textContent=PROP.length?'Proponer otros':'Proponer';
+  diP(PROP.length?(PROP.every(p=>p.tipo==='linea')&&r.falta?motivo(r.falta):PROP.length===1?'Ha salido un circuito. Al abrirlo, pasa a un dibujo nuevo.':`Han salido ${PROP.length} circuitos. Al abrir uno, pasa a un dibujo nuevo.`):motivo(r.falta),!PROP.length)};
+ try{obrero=new Worker('/obrero.js');obrero.onmessage=e=>fin(e.data);obrero.onerror=()=>fin({propuestas:[],falta:{motivo:'error'}});obrero.postMessage(ped)}catch{fin({propuestas:[],falta:{motivo:'error'}})}}
+$('props').onclick=async e=>{const u=e.target.closest('[data-usa]'),c=e.target.closest('[data-copia]');
+ if(c)return diP(await copia(materiales(PROP[+c.dataset.copia]).map(x=>[x.n,PROP[+c.dataset.copia].s,x.q.r]))?'Lista copiada.':'No se ha podido copiar.');
+ if(!u)return;const p=PROP[+u.dataset.usa],d=blanco();d.nombre=Idioma.traduce(titulo(p)).slice(0,40);d.ancho=p.ancho;d.alto=p.alto;d.piezas=p.piezas.map(q=>({s:p.s,r:q.r,x:red(q.x,3),y:red(q.y,3),a:red(q.a,4),e:!!q.e,z:red(q.z,2),pe:red(q.pe,3)}));
+ // Una propuesta que no se ha tocado no se guarda como borrador: se vuelve a abrir desde su tarjeta.
+ if(texto()===intacta)mem.pon(BORRADOR+D.id,null);else marca();pon(d,'');intacta=texto();di('Propuesta abierta en un dibujo nuevo. Cámbiala como quieras y guárdala.');$('mesa').scrollIntoView({block:'center'})};
+$('abrep').onclick=()=>{const v=$('propone').hidden;$('propone').hidden=!v;$('abrep').setAttribute('aria-expanded',v);$('abrep').setAttribute('aria-pressed',v);if(v){if(!PROP.length){$('pancho').value=D.ancho/10;$('palto').value=D.alto/10}pintaPropone()}};
+for(const k of['pancho','palto'])$(k).onchange=caduca;
+$('abrem').onclick=()=>{const v=$('mias').hidden;$('mias').hidden=!v;$('abrem').setAttribute('aria-expanded',v);$('abrem').setAttribute('aria-pressed',v)};
+$('psis').innerHTML=$('sis').innerHTML;$('psis').onchange=e=>ponSistema(e.target.value);
+function ponSistema(v){sis=v;mem.pon('tren.editor.sistema',sis);pintaCajon();caduca();pintaPropone()}
+for(const b of document.querySelectorAll('[data-plantas]'))b.onclick=()=>{plantas=+b.dataset.plantas;caduca();pintaPropone()};
+for(const b of document.querySelectorAll('[data-compra]'))b.onclick=()=>{comprar=!!+b.dataset.compra;caduca();pintaPropone()};
+$('busca').onclick=buscar;
+
 /* ---------- guardar ---------- */
 const nuevoId=()=>'v'+Date.now().toString(36);
 function pon(d,g){D=d;guardado=g;pila=[];pilaR=[];sel.clear();activa=null;modo=null;encuadra();pinta();elige()}
 const blanco=()=>({id:nuevoId(),nombre:'Circuito '+(lista.length+1),ancho:1200,alto:600,piezas:[]});
-function elige(){$('cual').innerHTML=[...(lista.some(l=>l.id===D.id)?[]:[{id:D.id,nombre:D.nombre}]),...lista].map(l=>`<option value="${esc(l.id)}" translate="no">${esc(l.id===D.id?D.nombre:l.nombre)}</option>`).join('');$('cual').value=D.id;$('elimina').disabled=!lista.some(l=>l.id===D.id)}
+// Dibujos con piezas que solo están en este aparato, el último primero.
+function sueltos(){const l=[];try{for(const k of Object.keys(localStorage).filter(k=>k.startsWith(BORRADOR)).sort().reverse()){const o=mem.lee(k),id=k.slice(BORRADOR.length);if(id&&id!==D.id&&Array.isArray(o?.piezas)&&o.piezas.length&&!lista.some(x=>x.id===id))l.push({id,nombre:String(o.nombre||'Dibujo').slice(0,40),solo:1})}}catch{}return l}
+function elige(){$('cual').innerHTML=[...(lista.some(l=>l.id===D.id)?[]:[{id:D.id,nombre:D.nombre}]),...lista,...sueltos()].map(l=>`<option value="${esc(l.id)}"${l.solo?'':' translate="no"'}>${esc(l.id===D.id?D.nombre:l.nombre)}${l.solo?' · Sin guardar':''}</option>`).join('');$('cual').value=D.id}
 async function carga(id){const b=mem.lee(BORRADOR+id),r=await api('/api/disenos?id='+id),g=r&&desempaca(r),o=b&&desempaca(b);if(!g&&!o)throw Error('Ese dibujo no se puede abrir.');
  let t='';if(g){D=g.D;t=texto()}pon((o||g).D,t);mem.pon('tren.editor.ultimo',id);di(o?'Se ha recuperado lo que estaba sin guardar.':'')}
 const intenta=f=>async()=>{try{await f()}catch(e){di(e.message,true)}};
-$('guardar').onclick=intenta(async()=>{D.nombre=D.nombre.trim()||'Circuito';const t=empaca();if(new Blob([JSON.stringify(t)]).size>65000)throw Error('El dibujo es demasiado grande para la placa. Descárgalo como archivo.');di('Guardando…');await api('/api/disenos','PUT',t);guardado=JSON.stringify(t);lista=(await api('/api/disenos')).tracks;mem.pon('tren.editor.ultimo',D.id);marca();elige();di('Guardado en la placa.')});
+$('guardar').onclick=intenta(async()=>{D.nombre=D.nombre.trim()||'Circuito';const t=empaca();if(new Blob([JSON.stringify(t)]).size>65000)throw Error('El dibujo es demasiado grande para la placa. Descárgalo como archivo.');di('Guardando…');await api('/api/disenos','PUT',t);guardado=JSON.stringify(t);lista=sinMias((await api('/api/disenos')).tracks);mem.pon('tren.editor.ultimo',D.id);marca();elige();di('Guardado en la placa.')});
 $('cual').onchange=intenta(()=>carga($('cual').value));
 $('nuevo').onclick=()=>{pon(blanco(),'');di('Elige una pieza para empezar.')};
-let seguro=0;$('elimina').onclick=intenta(async()=>{if(Date.now()-seguro>5000){seguro=Date.now();return di(`Pulsa otra vez para eliminar «${D.nombre}» de la placa.`,true)}seguro=0;await api('/api/disenos/borrar','POST',{id:D.id});mem.pon(BORRADOR+D.id,null);lista=lista.filter(l=>l.id!==D.id);if(lista.length)await carga(lista[0].id);else pon(blanco(),'');di('Dibujo eliminado.')});
+let seguro=0;$('elimina').onclick=intenta(async()=>{if(!D.piezas.length&&!lista.some(l=>l.id===D.id))return di('Este dibujo ya está vacío.');if(Date.now()-seguro>5000){seguro=Date.now();return di(`Pulsa otra vez para eliminar «${D.nombre}».`,true)}seguro=0;if(lista.some(l=>l.id===D.id))await api('/api/disenos/borrar','POST',{id:D.id});mem.pon(BORRADOR+D.id,null);lista=lista.filter(l=>l.id!==D.id);const q=lista[0]||sueltos()[0];if(q)await carga(q.id);else pon(blanco(),'');di('Dibujo eliminado.')});
 addEventListener('beforeunload',()=>{if(D.piezas.length)marca()});
 
-(async()=>{sis=SIS[mem.lee('tren.editor.sistema')]?mem.lee('tren.editor.sistema'):sis;pintaCajon();let mal='';try{lista=(await api('/api/disenos'))?.tracks||[]}catch(e){mal=e.message}
- const u=mem.lee('tren.editor.ultimo');try{if(!mal&&lista.length)return await carga(lista.some(l=>l.id===u)?u:lista[0].id)}catch(e){mal=e.message}
+(async()=>{sis=SIS[mem.lee('tren.editor.sistema')]?mem.lee('tren.editor.sistema'):sis;MIAS=limpiaMias(mem.lee('tren.vias'));pintaCajon();pintaPropone();let mal='';try{lista=sinMias((await api('/api/disenos'))?.tracks||[]);await traeMias()}catch(e){mal=e.message}
+ const u=mem.lee('tren.editor.ultimo');try{if(!mal&&u&&mem.lee(BORRADOR+u)?.piezas?.length&&!lista.some(l=>l.id===u))return await carga(u);if(!mal&&lista.length)return await carga(lista.some(l=>l.id===u)?u:lista[0].id)}catch(e){mal=e.message}
  let b=null;try{const k=Object.keys(localStorage).filter(k=>k.startsWith(BORRADOR)).sort().pop();b=k&&desempaca(mem.lee(k))}catch{}
  pon(b&&b.D.piezas.length?b.D:blanco(),'');di(mal||(b&&b.D.piezas.length?'Se ha recuperado lo que estaba sin guardar.':'Elige una pieza para empezar, o empieza con un óvalo.'),!!mal)})();
 </script><script src="/pie.js"></script></body></html>

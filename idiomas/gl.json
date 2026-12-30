@@ -2745,14 +2745,39 @@
   "texto": "Debuxo"
  },
  {
-  "id": "49969d40",
+  "id": "976290c1",
   "de": "editor.html",
-  "texto": "Pezas"
+  "texto": "Propoñer circuítos"
  },
  {
   "id": "2923b444",
   "de": "editor.html",
   "texto": "Sistema de vía"
+ },
+ {
+  "id": "3c1d00b3",
+  "de": "editor.html",
+  "texto": "Ancho do taboleiro en cm"
+ },
+ {
+  "id": "77810aff",
+  "de": "editor.html",
+  "texto": "Fondo do taboleiro en cm"
+ },
+ {
+  "id": "b63f0151",
+  "de": "editor.html",
+  "texto": "Plantas"
+ },
+ {
+  "id": "1c369a92",
+  "de": "editor.html",
+  "texto": "Con que pezas"
+ },
+ {
+  "id": "49969d40",
+  "de": "editor.html",
+  "texto": "Pezas"
  },
  {
   "id": "c8af58ba",
@@ -2780,16 +2805,6 @@
   "texto": "Debuxo e taboleiro"
  },
  {
-  "id": "3c1d00b3",
-  "de": "editor.html",
-  "texto": "Ancho do taboleiro en cm"
- },
- {
-  "id": "77810aff",
-  "de": "editor.html",
-  "texto": "Fondo do taboleiro en cm"
- },
- {
   "id": "4c97ff41",
   "de": "editor.html",
   "texto": "Tren · Editor"
@@ -2803,6 +2818,56 @@
   "id": "81f3af24",
   "de": "editor.html",
   "texto": "Refacer"
+ },
+ {
+  "id": "e9ae053f",
+  "de": "editor.html",
+  "texto": "Taboleiro (cm)"
+ },
+ {
+  "id": "6677a788",
+  "de": "editor.html",
+  "texto": "Unha planta"
+ },
+ {
+  "id": "e67c6711",
+  "de": "editor.html",
+  "texto": "Dúas plantas"
+ },
+ {
+  "id": "3981fdb3",
+  "de": "editor.html",
+  "texto": "Só as miñas vías"
+ },
+ {
+  "id": "ec1eddd1",
+  "de": "editor.html",
+  "texto": "Mercando o que falte"
+ },
+ {
+  "id": "6c7e60e3",
+  "de": "editor.html",
+  "texto": "Propoñer"
+ },
+ {
+  "id": "f6c07c01",
+  "de": "editor.html",
+  "texto": "As miñas vías"
+ },
+ {
+  "id": "5fc6bd86",
+  "de": "editor.html",
+  "texto": "Pon cantas tes de cada unha. Gárdanse soas."
+ },
+ {
+  "id": "5c9fdca2",
+  "de": "editor.html",
+  "texto": "Engadir as deste debuxo"
+ },
+ {
+  "id": "1aaf00aa",
+  "de": "editor.html",
+  "texto": "Poñer todo a cero"
  },
  {
   "id": "7a3d734a",
@@ -2880,19 +2945,29 @@
   "texto": "Referencia"
  },
  {
+  "id": "a04bd630",
+  "de": "editor.html",
+  "texto": "Tes"
+ },
+ {
+  "id": "36a820c1",
+  "de": "editor.html",
+  "texto": "Faltan"
+ },
+ {
   "id": "54f2e531",
   "de": "editor.html",
   "texto": "Copiar a lista"
  },
  {
+  "id": "af02ddef",
+  "de": "editor.html",
+  "texto": "Copiar o que falta"
+ },
+ {
   "id": "6d7683d2",
   "de": "editor.html",
   "texto": "Imprimir"
- },
- {
-  "id": "e9ae053f",
-  "de": "editor.html",
-  "texto": "Taboleiro (cm)"
  },
  {
   "id": "59b74d17",
@@ -3230,9 +3305,224 @@
   "texto": "Aberto. Gárdao para que quede na placa."
  },
  {
+  "id": "533be2e0",
+  "de": "editor.html",
+  "texto": "Gardadas só neste dispositivo."
+ },
+ {
+  "id": "d4b283a8",
+  "de": "editor.html",
+  "texto": "Tes 1 peza deste sistema."
+ },
+ {
+  "id": "c493748c",
+  "de": "editor.html",
+  "texto": "Tes {0} pezas deste sistema."
+ },
+ {
+  "id": "9f5947dd",
+  "de": "editor.html",
+  "texto": "Non puxeches ningunha peza deste sistema."
+ },
+ {
+  "id": "9ce64352",
+  "de": "editor.html",
+  "texto": "Este debuxo non ten pezas deste sistema."
+ },
+ {
+  "id": "f8d515e9",
+  "de": "editor.html",
+  "texto": "Preme outra vez para poñelo todo a cero."
+ },
+ {
+  "id": "5b353c47",
+  "de": "editor.html",
+  "texto": "Óvalo"
+ },
+ {
+  "id": "bfd1757a",
+  "de": "editor.html",
+  "texto": "Anel con curvas aos dous lados"
+ },
+ {
+  "id": "a527f87a",
+  "de": "editor.html",
+  "texto": "Anel con vía de apartado"
+ },
+ {
+  "id": "6c938897",
+  "de": "editor.html",
+  "texto": "Anel con vías mortas"
+ },
+ {
+  "id": "a271bf12",
+  "de": "editor.html",
+  "texto": "Dobre óvalo con paso entre vías"
+ },
+ {
+  "id": "b020cef8",
+  "de": "editor.html",
+  "texto": "Oito con cruzamento"
+ },
+ {
+  "id": "5b95eccf",
+  "de": "editor.html",
+  "texto": "Vía sen pechar"
+ },
+ {
+  "id": "892cb281",
+  "de": "editor.html",
+  "texto": "Pasa por riba de si mesmo"
+ },
+ {
+  "id": "c952ad5f",
+  "de": "editor.html",
+  "texto": "Dous pisos con rampla"
+ },
+ {
+  "id": "3053b7fa",
+  "de": "editor.html",
+  "texto": "Círculo"
+ },
+ {
+  "id": "4288b1bf",
+  "de": "editor.html",
+  "texto": "Falta unha curva {0} para poder pechar o circuíto."
+ },
+ {
+  "id": "14135134",
+  "de": "editor.html",
+  "texto": "Faltan {0} curvas {1} para poder pechar o circuíto."
+ },
+ {
+  "id": "ca8613b8",
+  "de": "editor.html",
+  "texto": "Non cabe. Con esas pezas fai falta un taboleiro de {0} × {1} cm."
+ },
+ {
+  "id": "2aea859d",
+  "de": "editor.html",
+  "texto": "Con isto non saen máis circuítos distintos. Cambia o taboleiro ou as pezas para ver outros."
+ },
+ {
+  "id": "07e0ac4e",
+  "de": "editor.html",
+  "texto": "Con esas curvas non se pode pasar por riba da propia vía: fai falta polo menos unha volta e media de curvas."
+ },
+ {
+  "id": "17f8d3e8",
+  "de": "editor.html",
+  "texto": "Con esas pezas non hai vía abonda para subir e volver baixar. Proba mercando o que falte ou nunha soa planta."
+ },
+ {
+  "id": "4eb52e9c",
+  "de": "editor.html",
+  "texto": "Este sistema non ten curvas fixas: trázase con vía flexible. Debúxao á man e péchao con vía flexible."
+ },
+ {
+  "id": "0f41e5fa",
+  "de": "editor.html",
+  "texto": "Indica primeiro que pezas tes en «As miñas vías» ou escolle «Mercando o que falte»."
+ },
+ {
+  "id": "dbf77c4e",
+  "de": "editor.html",
+  "texto": "Non saíu ningún circuíto. Proba con outro taboleiro ou con outras pezas."
+ },
+ {
+  "id": "299e399a",
+  "de": "editor.html",
+  "texto": "Lista de materiais"
+ },
+ {
+  "id": "bf763df7",
+  "de": "editor.html",
+  "texto": "Abrir"
+ },
+ {
+  "id": "e9e0c0d6",
+  "de": "editor.html",
+  "texto": "{0} pezas"
+ },
+ {
+  "id": "44a3b1a2",
+  "de": "editor.html",
+  "texto": "1 desvío"
+ },
+ {
+  "id": "903c1394",
+  "de": "editor.html",
+  "texto": "{0} desvíos"
+ },
+ {
+  "id": "7b3886b8",
+  "de": "editor.html",
+  "texto": "Sobe a {0} cm, cunha pendente de ata o {1} %."
+ },
+ {
+  "id": "606f5ec1",
+  "de": "editor.html",
+  "texto": "Hai que mercar 1 peza."
+ },
+ {
+  "id": "5ffb9501",
+  "de": "editor.html",
+  "texto": "Hai que mercar {0} pezas."
+ },
+ {
+  "id": "14ee91f6",
+  "de": "editor.html",
+  "texto": "Téñelo todo."
+ },
+ {
+  "id": "d71bc36c",
+  "de": "editor.html",
+  "texto": "falta 1"
+ },
+ {
+  "id": "65c1b9cc",
+  "de": "editor.html",
+  "texto": "faltan {0}"
+ },
+ {
+  "id": "87d2ecd3",
+  "de": "editor.html",
+  "texto": "Pon o ancho e o fondo do taboleiro."
+ },
+ {
+  "id": "d8df3abf",
+  "de": "editor.html",
+  "texto": "Buscando circuítos…"
+ },
+ {
+  "id": "93d0d192",
+  "de": "editor.html",
+  "texto": "Propoñer outros"
+ },
+ {
+  "id": "c7ef11b7",
+  "de": "editor.html",
+  "texto": "Saíu un circuíto. Ao abrilo, pasa a un debuxo novo."
+ },
+ {
+  "id": "9baa7801",
+  "de": "editor.html",
+  "texto": "Saíron {0} circuítos. Ao abrir un, pasa a un debuxo novo."
+ },
+ {
+  "id": "f67f1c88",
+  "de": "editor.html",
+  "texto": "Proposta aberta nun debuxo novo. Cámbiaa como queiras e gárdaa."
+ },
+ {
   "id": "705a5fc6",
   "de": "editor.html",
   "texto": "Circuíto {0}{1}"
+ },
+ {
+  "id": "d1fa0da0",
+  "de": "editor.html",
+  "texto": "· Sen gardar"
  },
  {
   "id": "b1609324",
@@ -3265,9 +3555,14 @@
   "texto": "Escolle unha peza para empezar."
  },
  {
-  "id": "a1eaa54e",
+  "id": "cfdaf7b8",
   "de": "editor.html",
-  "texto": "Preme outra vez para eliminar «{0}» da placa."
+  "texto": "Este debuxo xa está baleiro."
+ },
+ {
+  "id": "7d6d3ffd",
+  "de": "editor.html",
+  "texto": "Preme outra vez para eliminar «{0}»."
  },
  {
   "id": "89f13136",
@@ -7348,5 +7643,30 @@
   "id": "3fe7505d",
   "de": "sueltos.json",
   "texto": "{0} distintos do PDF"
+ },
+ {
+  "id": "61cc6a59",
+  "de": "sueltos.json",
+  "texto": "esquerda"
+ },
+ {
+  "id": "50b42d71",
+  "de": "sueltos.json",
+  "texto": "dereita"
+ },
+ {
+  "id": "9b858a74",
+  "de": "sueltos.json",
+  "texto": "peza"
+ },
+ {
+  "id": "79cd889d",
+  "de": "sueltos.json",
+  "texto": "pezas"
+ },
+ {
+  "id": "1145553f",
+  "de": "sueltos.json",
+  "texto": "tes"
  }
 ]

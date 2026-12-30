@@ -1,10 +1,11 @@
 {
- "version": "0.10.0",
- "fecha": "2026-12-30 05:36",
- "archivo": "tren-0.10.0.zip",
+ "version": "0.11.0",
+ "fecha": "2026-12-30 06:10",
+ "archivo": "tren-0.11.0.zip",
  "novedades": [
-  "Editor de circuitos en escala N: Fleischmann piccolo, Kato Unitrack y Peco, con piezas que encajan solas",
-  "Cierra huecos con piezas fijas o vía flexible, lleva alturas y pendientes, y avisa de cruces y pasos bajos",
-  "Lista de piezas para copiar o imprimir, y dibujos guardados en la placa"
+  "El editor propone circuitos con las vías que tienes y el tamaño de tu tablero, en una o dos plantas",
+  "También los diseña comprando lo que falte, con su lista de materiales",
+  "«Mis vías»: apunta cuántas piezas tienes y cada dibujo te dice cuáles faltan",
+  "Los dibujos sin guardar se quedan en la lista del editor"
  ]
 }

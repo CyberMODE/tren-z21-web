@@ -17,6 +17,7 @@ Es un proyecto de [A Industriosa](https://aindustriosa.org), asociación sin án
 - **Detectores de vía.** Muestra qué tramos están ocupados y, con RailCom, qué locomotora hay. Lee detectores por CAN y por R-BUS, y permite ponerles su número.
 - **Plano de la maqueta.** Cantones, cortes de carril, tomas de corriente y direcciones de los desvíos.
 - **Editor de circuitos.** Dibuja maquetas de escala N con piezas de Fleischmann piccolo (con balasto), Kato Unitrack y Peco (Setrack y Streamline). Las piezas encajan solas, cierra huecos con vía fija o flexible, lleva alturas y pendientes, y saca la lista de piezas (`/editor`).
+- **Proponer circuitos.** Apuntas las vías que tienes y el tamaño del tablero, y te propone circuitos que encajan, en una o dos plantas. También los diseña comprando lo que falte, con la lista de materiales.
 - **Programas.** Simulador de recorridos con señales y placa giratoria. De momento no mueve trenes de verdad.
 - **Demo.** Hasta 4 trenes circulan solos, por turnos o a la vez.
 - **Decodificadores.** Lee CV y ajusta el volumen de las locomotoras con sonido.

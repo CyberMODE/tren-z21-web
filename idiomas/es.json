@@ -2745,14 +2745,39 @@
   "texto": "Dibujo"
  },
  {
-  "id": "49969d40",
+  "id": "976290c1",
   "de": "editor.html",
-  "texto": "Piezas"
+  "texto": "Proponer circuitos"
  },
  {
   "id": "2923b444",
   "de": "editor.html",
   "texto": "Sistema de vía"
+ },
+ {
+  "id": "3c1d00b3",
+  "de": "editor.html",
+  "texto": "Ancho del tablero en cm"
+ },
+ {
+  "id": "77810aff",
+  "de": "editor.html",
+  "texto": "Fondo del tablero en cm"
+ },
+ {
+  "id": "b63f0151",
+  "de": "editor.html",
+  "texto": "Plantas"
+ },
+ {
+  "id": "1c369a92",
+  "de": "editor.html",
+  "texto": "Con qué piezas"
+ },
+ {
+  "id": "49969d40",
+  "de": "editor.html",
+  "texto": "Piezas"
  },
  {
   "id": "c8af58ba",
@@ -2780,16 +2805,6 @@
   "texto": "Dibujo y tablero"
  },
  {
-  "id": "3c1d00b3",
-  "de": "editor.html",
-  "texto": "Ancho del tablero en cm"
- },
- {
-  "id": "77810aff",
-  "de": "editor.html",
-  "texto": "Fondo del tablero en cm"
- },
- {
   "id": "4c97ff41",
   "de": "editor.html",
   "texto": "Tren · Editor"
@@ -2803,6 +2818,56 @@
   "id": "81f3af24",
   "de": "editor.html",
   "texto": "Rehacer"
+ },
+ {
+  "id": "e9ae053f",
+  "de": "editor.html",
+  "texto": "Tablero (cm)"
+ },
+ {
+  "id": "6677a788",
+  "de": "editor.html",
+  "texto": "Una planta"
+ },
+ {
+  "id": "e67c6711",
+  "de": "editor.html",
+  "texto": "Dos plantas"
+ },
+ {
+  "id": "3981fdb3",
+  "de": "editor.html",
+  "texto": "Solo mis vías"
+ },
+ {
+  "id": "ec1eddd1",
+  "de": "editor.html",
+  "texto": "Comprando lo que falte"
+ },
+ {
+  "id": "6c7e60e3",
+  "de": "editor.html",
+  "texto": "Proponer"
+ },
+ {
+  "id": "f6c07c01",
+  "de": "editor.html",
+  "texto": "Mis vías"
+ },
+ {
+  "id": "5fc6bd86",
+  "de": "editor.html",
+  "texto": "Pon cuántas tienes de cada una. Se guardan solas."
+ },
+ {
+  "id": "5c9fdca2",
+  "de": "editor.html",
+  "texto": "Añadir las de este dibujo"
+ },
+ {
+  "id": "1aaf00aa",
+  "de": "editor.html",
+  "texto": "Poner todo a cero"
  },
  {
   "id": "7a3d734a",
@@ -2880,19 +2945,29 @@
   "texto": "Referencia"
  },
  {
+  "id": "a04bd630",
+  "de": "editor.html",
+  "texto": "Tienes"
+ },
+ {
+  "id": "36a820c1",
+  "de": "editor.html",
+  "texto": "Faltan"
+ },
+ {
   "id": "54f2e531",
   "de": "editor.html",
   "texto": "Copiar la lista"
  },
  {
+  "id": "af02ddef",
+  "de": "editor.html",
+  "texto": "Copiar lo que falta"
+ },
+ {
   "id": "6d7683d2",
   "de": "editor.html",
   "texto": "Imprimir"
- },
- {
-  "id": "e9ae053f",
-  "de": "editor.html",
-  "texto": "Tablero (cm)"
  },
  {
   "id": "59b74d17",
@@ -3230,9 +3305,224 @@
   "texto": "Abierto. Guárdalo para que quede en la placa."
  },
  {
+  "id": "533be2e0",
+  "de": "editor.html",
+  "texto": "Guardadas solo en este aparato."
+ },
+ {
+  "id": "d4b283a8",
+  "de": "editor.html",
+  "texto": "Tienes 1 pieza de este sistema."
+ },
+ {
+  "id": "c493748c",
+  "de": "editor.html",
+  "texto": "Tienes {0} piezas de este sistema."
+ },
+ {
+  "id": "9f5947dd",
+  "de": "editor.html",
+  "texto": "No has puesto ninguna pieza de este sistema."
+ },
+ {
+  "id": "9ce64352",
+  "de": "editor.html",
+  "texto": "Este dibujo no tiene piezas de este sistema."
+ },
+ {
+  "id": "f8d515e9",
+  "de": "editor.html",
+  "texto": "Pulsa otra vez para ponerlo todo a cero."
+ },
+ {
+  "id": "5b353c47",
+  "de": "editor.html",
+  "texto": "Óvalo"
+ },
+ {
+  "id": "bfd1757a",
+  "de": "editor.html",
+  "texto": "Anillo con curvas a los dos lados"
+ },
+ {
+  "id": "a527f87a",
+  "de": "editor.html",
+  "texto": "Anillo con apartadero"
+ },
+ {
+  "id": "6c938897",
+  "de": "editor.html",
+  "texto": "Anillo con vías muertas"
+ },
+ {
+  "id": "a271bf12",
+  "de": "editor.html",
+  "texto": "Doble óvalo con paso entre vías"
+ },
+ {
+  "id": "b020cef8",
+  "de": "editor.html",
+  "texto": "Ocho con cruce"
+ },
+ {
+  "id": "5b95eccf",
+  "de": "editor.html",
+  "texto": "Vía sin cerrar"
+ },
+ {
+  "id": "892cb281",
+  "de": "editor.html",
+  "texto": "Pasa por encima de sí mismo"
+ },
+ {
+  "id": "c952ad5f",
+  "de": "editor.html",
+  "texto": "Dos pisos con rampa"
+ },
+ {
+  "id": "3053b7fa",
+  "de": "editor.html",
+  "texto": "Círculo"
+ },
+ {
+  "id": "4288b1bf",
+  "de": "editor.html",
+  "texto": "Falta una curva {0} para poder cerrar el circuito."
+ },
+ {
+  "id": "14135134",
+  "de": "editor.html",
+  "texto": "Faltan {0} curvas {1} para poder cerrar el circuito."
+ },
+ {
+  "id": "ca8613b8",
+  "de": "editor.html",
+  "texto": "No cabe. Con esas piezas hace falta un tablero de {0} × {1} cm."
+ },
+ {
+  "id": "2aea859d",
+  "de": "editor.html",
+  "texto": "No salen más circuitos distintos con esto. Cambia el tablero o las piezas para ver otros."
+ },
+ {
+  "id": "07e0ac4e",
+  "de": "editor.html",
+  "texto": "Con esas curvas no se puede pasar por encima de la propia vía: hace falta al menos una vuelta y media de curvas."
+ },
+ {
+  "id": "17f8d3e8",
+  "de": "editor.html",
+  "texto": "Con esas piezas no hay vía bastante para subir y volver a bajar. Prueba comprando lo que falte o en una planta."
+ },
+ {
+  "id": "4eb52e9c",
+  "de": "editor.html",
+  "texto": "Este sistema no tiene curvas fijas: se traza con vía flexible. Dibújalo a mano y ciérralo con flexible."
+ },
+ {
+  "id": "0f41e5fa",
+  "de": "editor.html",
+  "texto": "Pon primero qué piezas tienes en «Mis vías», o elige «Comprando lo que falte»."
+ },
+ {
+  "id": "dbf77c4e",
+  "de": "editor.html",
+  "texto": "No ha salido ningún circuito. Prueba con otro tablero u otras piezas."
+ },
+ {
+  "id": "299e399a",
+  "de": "editor.html",
+  "texto": "Lista de materiales"
+ },
+ {
+  "id": "bf763df7",
+  "de": "editor.html",
+  "texto": "Abrir"
+ },
+ {
+  "id": "e9e0c0d6",
+  "de": "editor.html",
+  "texto": "{0} piezas"
+ },
+ {
+  "id": "44a3b1a2",
+  "de": "editor.html",
+  "texto": "1 desvío"
+ },
+ {
+  "id": "903c1394",
+  "de": "editor.html",
+  "texto": "{0} desvíos"
+ },
+ {
+  "id": "7b3886b8",
+  "de": "editor.html",
+  "texto": "Sube a {0} cm, con pendiente de hasta el {1} %."
+ },
+ {
+  "id": "606f5ec1",
+  "de": "editor.html",
+  "texto": "Hay que comprar 1 pieza."
+ },
+ {
+  "id": "5ffb9501",
+  "de": "editor.html",
+  "texto": "Hay que comprar {0} piezas."
+ },
+ {
+  "id": "14ee91f6",
+  "de": "editor.html",
+  "texto": "Lo tienes todo."
+ },
+ {
+  "id": "d71bc36c",
+  "de": "editor.html",
+  "texto": "falta 1"
+ },
+ {
+  "id": "65c1b9cc",
+  "de": "editor.html",
+  "texto": "faltan {0}"
+ },
+ {
+  "id": "87d2ecd3",
+  "de": "editor.html",
+  "texto": "Pon el ancho y el fondo del tablero."
+ },
+ {
+  "id": "d8df3abf",
+  "de": "editor.html",
+  "texto": "Buscando circuitos…"
+ },
+ {
+  "id": "93d0d192",
+  "de": "editor.html",
+  "texto": "Proponer otros"
+ },
+ {
+  "id": "c7ef11b7",
+  "de": "editor.html",
+  "texto": "Ha salido un circuito. Al abrirlo, pasa a un dibujo nuevo."
+ },
+ {
+  "id": "9baa7801",
+  "de": "editor.html",
+  "texto": "Han salido {0} circuitos. Al abrir uno, pasa a un dibujo nuevo."
+ },
+ {
+  "id": "f67f1c88",
+  "de": "editor.html",
+  "texto": "Propuesta abierta en un dibujo nuevo. Cámbiala como quieras y guárdala."
+ },
+ {
   "id": "705a5fc6",
   "de": "editor.html",
   "texto": "Circuito {0}{1}"
+ },
+ {
+  "id": "d1fa0da0",
+  "de": "editor.html",
+  "texto": "· Sin guardar"
  },
  {
   "id": "b1609324",
@@ -3265,9 +3555,14 @@
   "texto": "Elige una pieza para empezar."
  },
  {
-  "id": "a1eaa54e",
+  "id": "cfdaf7b8",
   "de": "editor.html",
-  "texto": "Pulsa otra vez para eliminar «{0}» de la placa."
+  "texto": "Este dibujo ya está vacío."
+ },
+ {
+  "id": "7d6d3ffd",
+  "de": "editor.html",
+  "texto": "Pulsa otra vez para eliminar «{0}»."
  },
  {
   "id": "89f13136",
@@ -7348,5 +7643,30 @@
   "id": "3fe7505d",
   "de": "sueltos.json",
   "texto": "{0} distintos del PDF"
+ },
+ {
+  "id": "61cc6a59",
+  "de": "sueltos.json",
+  "texto": "izquierda"
+ },
+ {
+  "id": "50b42d71",
+  "de": "sueltos.json",
+  "texto": "derecha"
+ },
+ {
+  "id": "9b858a74",
+  "de": "sueltos.json",
+  "texto": "pieza"
+ },
+ {
+  "id": "79cd889d",
+  "de": "sueltos.json",
+  "texto": "piezas"
+ },
+ {
+  "id": "1145553f",
+  "de": "sueltos.json",
+  "texto": "tienes"
  }
 ]

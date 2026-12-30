@@ -74,3 +74,6 @@ Todas son POST con `X-Tren: 1` y `Content-Type: application/json`. `cliente`: 8 
 - `GET /editor`, `/vias.js` (catálogo) y `/trazado.js` (geometría).
 - `GET /api/disenos` → `{"tracks":[{"id","nombre"}]}`; con `?id=`, el dibujo. `PUT /api/disenos` (cybermode), hasta 64 KB y 20 dibujos. `POST /api/disenos/borrar` con `{"id"}`.
 - Dibujo: `{"v":1,"id","nombre","ancho","alto","sistemas":[…],"piezas":[[sistema,referencia,x,y,ángulo,espejo,altura,pendiente %,(salida de la flexible: x,y,ángulo)]]}`, en milímetros y grados.
+
+- «Mis vías» se guarda como un dibujo más, con `id` `mis-vias`, `piezas` y `sistemas` vacíos y `vias: {sistema: {referencia: cantidad}}`. La página lo quita de la lista de dibujos.
+- `/proponer.js` (una planta), `/niveles.js` (dos alturas) y `/obrero.js` (los ejecuta en segundo plano en el navegador): la placa solo los sirve.

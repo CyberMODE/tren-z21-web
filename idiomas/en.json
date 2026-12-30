@@ -2745,14 +2745,39 @@
   "texto": "Track plan"
  },
  {
-  "id": "49969d40",
+  "id": "976290c1",
   "de": "editor.html",
-  "texto": "Pieces"
+  "texto": "Suggest layouts"
  },
  {
   "id": "2923b444",
   "de": "editor.html",
   "texto": "Track system"
+ },
+ {
+  "id": "3c1d00b3",
+  "de": "editor.html",
+  "texto": "Baseboard width in cm"
+ },
+ {
+  "id": "77810aff",
+  "de": "editor.html",
+  "texto": "Baseboard depth in cm"
+ },
+ {
+  "id": "b63f0151",
+  "de": "editor.html",
+  "texto": "Levels"
+ },
+ {
+  "id": "1c369a92",
+  "de": "editor.html",
+  "texto": "Track pieces to use"
+ },
+ {
+  "id": "49969d40",
+  "de": "editor.html",
+  "texto": "Pieces"
  },
  {
   "id": "c8af58ba",
@@ -2780,16 +2805,6 @@
   "texto": "Track plan and baseboard"
  },
  {
-  "id": "3c1d00b3",
-  "de": "editor.html",
-  "texto": "Baseboard width in cm"
- },
- {
-  "id": "77810aff",
-  "de": "editor.html",
-  "texto": "Baseboard depth in cm"
- },
- {
   "id": "4c97ff41",
   "de": "editor.html",
   "texto": "Tren · Editor"
@@ -2803,6 +2818,56 @@
   "id": "81f3af24",
   "de": "editor.html",
   "texto": "Redo"
+ },
+ {
+  "id": "e9ae053f",
+  "de": "editor.html",
+  "texto": "Baseboard (cm)"
+ },
+ {
+  "id": "6677a788",
+  "de": "editor.html",
+  "texto": "One level"
+ },
+ {
+  "id": "e67c6711",
+  "de": "editor.html",
+  "texto": "Two levels"
+ },
+ {
+  "id": "3981fdb3",
+  "de": "editor.html",
+  "texto": "My track only"
+ },
+ {
+  "id": "ec1eddd1",
+  "de": "editor.html",
+  "texto": "Buy any missing pieces"
+ },
+ {
+  "id": "6c7e60e3",
+  "de": "editor.html",
+  "texto": "Suggest"
+ },
+ {
+  "id": "f6c07c01",
+  "de": "editor.html",
+  "texto": "My track"
+ },
+ {
+  "id": "5fc6bd86",
+  "de": "editor.html",
+  "texto": "Enter how many of each piece you have. Quantities are saved automatically."
+ },
+ {
+  "id": "5c9fdca2",
+  "de": "editor.html",
+  "texto": "Add pieces from this plan"
+ },
+ {
+  "id": "1aaf00aa",
+  "de": "editor.html",
+  "texto": "Reset all to zero"
  },
  {
   "id": "7a3d734a",
@@ -2880,19 +2945,29 @@
   "texto": "Part number"
  },
  {
+  "id": "a04bd630",
+  "de": "editor.html",
+  "texto": "You have"
+ },
+ {
+  "id": "36a820c1",
+  "de": "editor.html",
+  "texto": "Shortfall"
+ },
+ {
   "id": "54f2e531",
   "de": "editor.html",
   "texto": "Copy list"
  },
  {
+  "id": "af02ddef",
+  "de": "editor.html",
+  "texto": "Copy missing pieces"
+ },
+ {
   "id": "6d7683d2",
   "de": "editor.html",
   "texto": "Print"
- },
- {
-  "id": "e9ae053f",
-  "de": "editor.html",
-  "texto": "Baseboard (cm)"
  },
  {
   "id": "59b74d17",
@@ -3230,9 +3305,224 @@
   "texto": "Opened. Save it to keep it on the board."
  },
  {
+  "id": "533be2e0",
+  "de": "editor.html",
+  "texto": "Saved on this device only."
+ },
+ {
+  "id": "d4b283a8",
+  "de": "editor.html",
+  "texto": "You have 1 piece from this track system."
+ },
+ {
+  "id": "c493748c",
+  "de": "editor.html",
+  "texto": "You have {0} pieces from this track system."
+ },
+ {
+  "id": "9f5947dd",
+  "de": "editor.html",
+  "texto": "You haven't entered any pieces from this track system."
+ },
+ {
+  "id": "9ce64352",
+  "de": "editor.html",
+  "texto": "This plan has no pieces from this track system."
+ },
+ {
+  "id": "f8d515e9",
+  "de": "editor.html",
+  "texto": "Press again to reset everything to zero."
+ },
+ {
+  "id": "5b353c47",
+  "de": "editor.html",
+  "texto": "Oval"
+ },
+ {
+  "id": "bfd1757a",
+  "de": "editor.html",
+  "texto": "Circuit with curves on both sides"
+ },
+ {
+  "id": "a527f87a",
+  "de": "editor.html",
+  "texto": "Circuit with a passing loop"
+ },
+ {
+  "id": "6c938897",
+  "de": "editor.html",
+  "texto": "Circuit with sidings"
+ },
+ {
+  "id": "a271bf12",
+  "de": "editor.html",
+  "texto": "Double oval with a crossover"
+ },
+ {
+  "id": "b020cef8",
+  "de": "editor.html",
+  "texto": "Figure of eight with a crossing"
+ },
+ {
+  "id": "5b95eccf",
+  "de": "editor.html",
+  "texto": "End-to-end track"
+ },
+ {
+  "id": "892cb281",
+  "de": "editor.html",
+  "texto": "Crosses over itself"
+ },
+ {
+  "id": "c952ad5f",
+  "de": "editor.html",
+  "texto": "Two levels with an incline"
+ },
+ {
+  "id": "3053b7fa",
+  "de": "editor.html",
+  "texto": "Circle"
+ },
+ {
+  "id": "4288b1bf",
+  "de": "editor.html",
+  "texto": "You need one more {0} curve to complete the circuit."
+ },
+ {
+  "id": "14135134",
+  "de": "editor.html",
+  "texto": "You need {0} more {1} curves to complete the circuit."
+ },
+ {
+  "id": "ca8613b8",
+  "de": "editor.html",
+  "texto": "It won't fit. With those pieces you need a {0} × {1} cm baseboard."
+ },
+ {
+  "id": "2aea859d",
+  "de": "editor.html",
+  "texto": "No more layouts are possible with this setup. Change the baseboard or track pieces to see others."
+ },
+ {
+  "id": "07e0ac4e",
+  "de": "editor.html",
+  "texto": "There aren't enough curves for the track to cross over itself: you need at least one and a half turns of curved track."
+ },
+ {
+  "id": "17f8d3e8",
+  "de": "editor.html",
+  "texto": "Those pieces don't give you enough track to climb and come back down. Try buying the missing pieces or using one level."
+ },
+ {
+  "id": "4eb52e9c",
+  "de": "editor.html",
+  "texto": "This system has no fixed-radius curves. It uses flexible track. Draw the layout by hand and use flexible track to complete the circuit."
+ },
+ {
+  "id": "0f41e5fa",
+  "de": "editor.html",
+  "texto": "First enter the pieces you have under ‘My track’, or choose ‘Buy any missing pieces’."
+ },
+ {
+  "id": "dbf77c4e",
+  "de": "editor.html",
+  "texto": "No layouts found. Try a different baseboard or different track pieces."
+ },
+ {
+  "id": "299e399a",
+  "de": "editor.html",
+  "texto": "Parts list"
+ },
+ {
+  "id": "bf763df7",
+  "de": "editor.html",
+  "texto": "Open"
+ },
+ {
+  "id": "e9e0c0d6",
+  "de": "editor.html",
+  "texto": "{0} pieces"
+ },
+ {
+  "id": "44a3b1a2",
+  "de": "editor.html",
+  "texto": "1 turnout"
+ },
+ {
+  "id": "903c1394",
+  "de": "editor.html",
+  "texto": "{0} turnouts"
+ },
+ {
+  "id": "7b3886b8",
+  "de": "editor.html",
+  "texto": "Climbs to {0} cm, with a maximum gradient of {1} %."
+ },
+ {
+  "id": "606f5ec1",
+  "de": "editor.html",
+  "texto": "You need to buy 1 piece."
+ },
+ {
+  "id": "5ffb9501",
+  "de": "editor.html",
+  "texto": "You need to buy {0} pieces."
+ },
+ {
+  "id": "14ee91f6",
+  "de": "editor.html",
+  "texto": "You have everything you need."
+ },
+ {
+  "id": "d71bc36c",
+  "de": "editor.html",
+  "texto": "1 missing"
+ },
+ {
+  "id": "65c1b9cc",
+  "de": "editor.html",
+  "texto": "{0} missing"
+ },
+ {
+  "id": "87d2ecd3",
+  "de": "editor.html",
+  "texto": "Enter the width and depth of the baseboard."
+ },
+ {
+  "id": "d8df3abf",
+  "de": "editor.html",
+  "texto": "Looking for layouts…"
+ },
+ {
+  "id": "93d0d192",
+  "de": "editor.html",
+  "texto": "Suggest others"
+ },
+ {
+  "id": "c7ef11b7",
+  "de": "editor.html",
+  "texto": "One layout found. It opens in a new plan."
+ },
+ {
+  "id": "9baa7801",
+  "de": "editor.html",
+  "texto": "{0} layouts found. Each opens in a new plan."
+ },
+ {
+  "id": "f67f1c88",
+  "de": "editor.html",
+  "texto": "Suggested layout opened in a new plan. Make any changes you like and save it."
+ },
+ {
   "id": "705a5fc6",
   "de": "editor.html",
   "texto": "Layout {0}{1}"
+ },
+ {
+  "id": "d1fa0da0",
+  "de": "editor.html",
+  "texto": "· Unsaved"
  },
  {
   "id": "b1609324",
@@ -3265,9 +3555,14 @@
   "texto": "Choose a piece to get started."
  },
  {
-  "id": "a1eaa54e",
+  "id": "cfdaf7b8",
   "de": "editor.html",
-  "texto": "Press again to delete «{0}» from the board."
+  "texto": "This drawing is already empty."
+ },
+ {
+  "id": "7d6d3ffd",
+  "de": "editor.html",
+  "texto": "Press again to delete «{0}»."
  },
  {
   "id": "89f13136",
@@ -7348,5 +7643,30 @@
   "id": "3fe7505d",
   "de": "sueltos.json",
   "texto": "{0} differ from the PDF"
+ },
+ {
+  "id": "61cc6a59",
+  "de": "sueltos.json",
+  "texto": "left"
+ },
+ {
+  "id": "50b42d71",
+  "de": "sueltos.json",
+  "texto": "right"
+ },
+ {
+  "id": "9b858a74",
+  "de": "sueltos.json",
+  "texto": "piece"
+ },
+ {
+  "id": "79cd889d",
+  "de": "sueltos.json",
+  "texto": "pieces"
+ },
+ {
+  "id": "1145553f",
+  "de": "sueltos.json",
+  "texto": "you have"
  }
 ]
