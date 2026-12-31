@@ -2795,6 +2795,16 @@
   "texto": "Cara a onde xira a curva"
  },
  {
+  "id": "c28c1648",
+  "de": "editor.html",
+  "texto": "O circuíto en 3D"
+ },
+ {
+  "id": "0c76e314",
+  "de": "editor.html",
+  "texto": "Cámara"
+ },
+ {
   "id": "486f7ff0",
   "de": "editor.html",
   "texto": "Ver todo"
@@ -2838,6 +2848,11 @@
   "id": "a959909c",
   "de": "editor.html",
   "texto": "Novo"
+ },
+ {
+  "id": "5d275dc4",
+  "de": "editor.html",
+  "texto": "Ver en 3D"
  },
  {
   "id": "81f3af24",
@@ -2903,6 +2918,11 @@
   "id": "6f6a7828",
   "de": "editor.html",
   "texto": "Dereita ↱"
+ },
+ {
+  "id": "420912f0",
+  "de": "editor.html",
+  "texto": "Desde arriba"
  },
  {
   "id": "cffc68da",
@@ -3663,6 +3683,56 @@
   "id": "5e981b72",
   "de": "editor.html",
   "texto": "Toca a vía onde queres o tren."
+ },
+ {
+  "id": "ab795b55",
+  "de": "editor.html",
+  "texto": "(prefers-color-scheme:dark)"
+ },
+ {
+  "id": "561aa455",
+  "de": "editor.html",
+  "texto": "Cámara libre"
+ },
+ {
+  "id": "7c1a374d",
+  "de": "editor.html",
+  "texto": "Seguir o tren {0}{1}"
+ },
+ {
+  "id": "4daf1ada",
+  "de": "editor.html",
+  "texto": "Cabina do tren {0}{1}"
+ },
+ {
+  "id": "e753a292",
+  "de": "editor.html",
+  "texto": "Preparando o 3D…"
+ },
+ {
+  "id": "e653cd8f",
+  "de": "editor.html",
+  "texto": "Pechouse o 3D: a este aparello fáltalle memoria. Volve abrilo."
+ },
+ {
+  "id": "756d6498",
+  "de": "editor.html",
+  "texto": "Este navegador non pode amosar o 3D."
+ },
+ {
+  "id": "f1e85588",
+  "de": "editor.html",
+  "texto": "Arrastra para xirar e separa os dedos para achegarte. Con dous dedos ou co botón dereito, móvelo."
+ },
+ {
+  "id": "20f57c70",
+  "de": "editor.html",
+  "texto": "Aínda non hai vías neste debuxo."
+ },
+ {
+  "id": "e3027115",
+  "de": "editor.html",
+  "texto": "Non se puido abrir o 3D. Recarga a páxina e téntao de novo."
  },
  {
   "id": "705a5fc6",

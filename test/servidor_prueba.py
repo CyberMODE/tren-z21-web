@@ -270,7 +270,7 @@ class Placa(BaseHTTPRequestHandler):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'image/svg+xml' if self.path.endswith('svg') else 'image/png')
         if self.path in ('/estilo.css', '/letra-titulos.woff2', '/letra-texto.woff2'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/css' if self.path.endswith('css') else 'font/woff2')
-        if self.path in ('/pie.js', '/idioma.js', '/textos-gl.js', '/textos-en.js', '/volumen.js', '/circuitos.js', '/vias.js', '/trazado.js', '/proponer.js', '/niveles.js', '/obrero.js', '/circula.js', '/programas.js'):
+        if self.path in ('/pie.js', '/idioma.js', '/textos-gl.js', '/textos-en.js', '/volumen.js', '/circuitos.js', '/vias.js', '/trazado.js', '/proponer.js', '/niveles.js', '/obrero.js', '/circula.js', '/malla.js', '/vista3d.js', '/tres-188.js', '/programas.js'):
             return self.responde(200, (WEB / self.path[1:]).read_bytes(), 'text/javascript')
         if self.path == '/tren.webmanifest':
             return self.responde(200, (WEB / 'tren.webmanifest').read_bytes(), 'application/manifest+json')

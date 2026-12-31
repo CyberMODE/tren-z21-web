@@ -47,6 +47,12 @@ extern const uint8_t nivelesJs[] asm("_binary_web_gz_niveles_js_gz_start");
 extern const uint8_t nivelesJsFin[] asm("_binary_web_gz_niveles_js_gz_end");
 extern const uint8_t circulaJs[] asm("_binary_web_gz_circula_js_gz_start");
 extern const uint8_t circulaJsFin[] asm("_binary_web_gz_circula_js_gz_end");
+extern const uint8_t mallaJs[] asm("_binary_web_gz_malla_js_gz_start");
+extern const uint8_t mallaJsFin[] asm("_binary_web_gz_malla_js_gz_end");
+extern const uint8_t vista3dJs[] asm("_binary_web_gz_vista3d_js_gz_start");
+extern const uint8_t vista3dJsFin[] asm("_binary_web_gz_vista3d_js_gz_end");
+extern const uint8_t tresJs[] asm("_binary_web_gz_tres_188_js_gz_start");
+extern const uint8_t tresJsFin[] asm("_binary_web_gz_tres_188_js_gz_end");
 extern const uint8_t obreroJs[] asm("_binary_web_gz_obrero_js_gz_start");
 extern const uint8_t obreroJsFin[] asm("_binary_web_gz_obrero_js_gz_end");
 extern const uint8_t programasJs[] asm("_binary_web_gz_programas_js_gz_start");
@@ -495,6 +501,14 @@ void enviarLetra(const uint8_t* inicio, const uint8_t* fin) {
     web.sendHeader("Cache-Control", "public, max-age=31536000, immutable");
     web.sendHeader("X-Content-Type-Options", "nosniff");
     web.send_P(200, "font/woff2", reinterpret_cast<const char*>(inicio), static_cast<size_t>(fin - inicio));
+}
+
+// La biblioteca 3D es grande y no cambia: un año guardada. Lleva su versión en el nombre.
+void enviarBiblioteca(const uint8_t* inicio, const uint8_t* fin) {
+    web.sendHeader("Cache-Control", "public, max-age=31536000, immutable");
+    web.sendHeader("X-Content-Type-Options", "nosniff");
+    web.sendHeader("Content-Encoding", "gzip");
+    web.send_P(200, "text/javascript; charset=utf-8", reinterpret_cast<const char*>(inicio), static_cast<size_t>(fin - inicio));
 }
 
 void servirPagina(const uint8_t* inicio, const uint8_t* fin) {
@@ -1827,6 +1841,9 @@ void iniciar() {
     web.on("/proponer.js", HTTP_GET, [] { enviarGuion(proponerJs, proponerJsFin); });
     web.on("/niveles.js", HTTP_GET, [] { enviarGuion(nivelesJs, nivelesJsFin); });
     web.on("/circula.js", HTTP_GET, [] { enviarGuion(circulaJs, circulaJsFin); });
+    web.on("/malla.js", HTTP_GET, [] { enviarGuion(mallaJs, mallaJsFin); });
+    web.on("/vista3d.js", HTTP_GET, [] { enviarGuion(vista3dJs, vista3dJsFin); });
+    web.on("/tres-188.js", HTTP_GET, [] { enviarBiblioteca(tresJs, tresJsFin); });
     web.on("/obrero.js", HTTP_GET, [] { enviarGuion(obreroJs, obreroJsFin); });
     web.on("/api/trenes", HTTP_GET, trenesJson);
     web.on("/api/tracks", HTTP_GET, verTracks);

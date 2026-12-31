@@ -2795,6 +2795,16 @@
   "texto": "Curve direction"
  },
  {
+  "id": "c28c1648",
+  "de": "editor.html",
+  "texto": "The layout in 3D"
+ },
+ {
+  "id": "0c76e314",
+  "de": "editor.html",
+  "texto": "Camera"
+ },
+ {
   "id": "486f7ff0",
   "de": "editor.html",
   "texto": "Show all"
@@ -2838,6 +2848,11 @@
   "id": "a959909c",
   "de": "editor.html",
   "texto": "New"
+ },
+ {
+  "id": "5d275dc4",
+  "de": "editor.html",
+  "texto": "View in 3D"
  },
  {
   "id": "81f3af24",
@@ -2903,6 +2918,11 @@
   "id": "6f6a7828",
   "de": "editor.html",
   "texto": "Right ↱"
+ },
+ {
+  "id": "420912f0",
+  "de": "editor.html",
+  "texto": "From above"
  },
  {
   "id": "cffc68da",
@@ -3663,6 +3683,56 @@
   "id": "5e981b72",
   "de": "editor.html",
   "texto": "Tap the track where you want to place the train."
+ },
+ {
+  "id": "ab795b55",
+  "de": "editor.html",
+  "texto": "(prefers-color-scheme:dark)"
+ },
+ {
+  "id": "561aa455",
+  "de": "editor.html",
+  "texto": "Free camera"
+ },
+ {
+  "id": "7c1a374d",
+  "de": "editor.html",
+  "texto": "Follow train {0}{1}"
+ },
+ {
+  "id": "4daf1ada",
+  "de": "editor.html",
+  "texto": "Cab of train {0}{1}"
+ },
+ {
+  "id": "e753a292",
+  "de": "editor.html",
+  "texto": "Preparing the 3D view…"
+ },
+ {
+  "id": "e653cd8f",
+  "de": "editor.html",
+  "texto": "The 3D view closed because your device ran out of memory. Open it again."
+ },
+ {
+  "id": "756d6498",
+  "de": "editor.html",
+  "texto": "This browser can’t display the 3D view."
+ },
+ {
+  "id": "f1e85588",
+  "de": "editor.html",
+  "texto": "Drag to rotate and pinch to zoom. Drag with two fingers or the right mouse button to pan."
+ },
+ {
+  "id": "20f57c70",
+  "de": "editor.html",
+  "texto": "There’s no track on this plan yet."
+ },
+ {
+  "id": "e3027115",
+  "de": "editor.html",
+  "texto": "Couldn’t open the 3D view. Reload the page and try again."
  },
  {
   "id": "705a5fc6",

@@ -514,6 +514,7 @@ function crea(piezas,uniones){
         y:(a[1]+b[1])/2,
         a:Math.atan2(a[1]-b[1],a[0]-b[0])/RAD,
         z:(a[2]+b[2])/2,
+        i:Math.atan2(a[2]-b[2],Math.hypot(a[0]-b[0],a[1]-b[1]))/RAD,
         largo
       };
     });

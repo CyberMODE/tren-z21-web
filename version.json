@@ -1,9 +1,10 @@
 {
- "version": "0.13.0",
- "fecha": "2026-12-30 17:03",
- "archivo": "tren-0.13.0.zip",
+ "version": "0.14.0",
+ "fecha": "2026-12-31 16:39",
+ "archivo": "tren-0.14.0.zip",
  "novedades": [
-  "Coches y vagones en el Listado, con su foto, su referencia y su largo",
-  "Prueba tus dibujos con las locomotoras y los vagones de la lista, en el orden que quieras"
+  "Ver en 3D: el dibujo del Editor en relieve, con sus alturas, pilares y placa giratoria",
+  "Los trenes circulan también en 3D: puedes seguirlos o ir en su cabina",
+  "Cada locomotora y cada vagón de la lista, con su forma y sus colores"
  ]
 }

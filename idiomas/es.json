@@ -2795,6 +2795,16 @@
   "texto": "Hacia dónde gira la curva"
  },
  {
+  "id": "c28c1648",
+  "de": "editor.html",
+  "texto": "El circuito en 3D"
+ },
+ {
+  "id": "0c76e314",
+  "de": "editor.html",
+  "texto": "Cámara"
+ },
+ {
   "id": "486f7ff0",
   "de": "editor.html",
   "texto": "Ver todo"
@@ -2838,6 +2848,11 @@
   "id": "a959909c",
   "de": "editor.html",
   "texto": "Nuevo"
+ },
+ {
+  "id": "5d275dc4",
+  "de": "editor.html",
+  "texto": "Ver en 3D"
  },
  {
   "id": "81f3af24",
@@ -2903,6 +2918,11 @@
   "id": "6f6a7828",
   "de": "editor.html",
   "texto": "Derecha ↱"
+ },
+ {
+  "id": "420912f0",
+  "de": "editor.html",
+  "texto": "Desde arriba"
  },
  {
   "id": "cffc68da",
@@ -3663,6 +3683,56 @@
   "id": "5e981b72",
   "de": "editor.html",
   "texto": "Toca la vía donde quieres el tren."
+ },
+ {
+  "id": "ab795b55",
+  "de": "editor.html",
+  "texto": "(prefers-color-scheme:dark)"
+ },
+ {
+  "id": "561aa455",
+  "de": "editor.html",
+  "texto": "Cámara libre"
+ },
+ {
+  "id": "7c1a374d",
+  "de": "editor.html",
+  "texto": "Seguir al tren {0}{1}"
+ },
+ {
+  "id": "4daf1ada",
+  "de": "editor.html",
+  "texto": "Cabina del tren {0}{1}"
+ },
+ {
+  "id": "e753a292",
+  "de": "editor.html",
+  "texto": "Preparando el 3D…"
+ },
+ {
+  "id": "e653cd8f",
+  "de": "editor.html",
+  "texto": "El 3D se ha cerrado: a este aparato le falta memoria. Vuelve a abrirlo."
+ },
+ {
+  "id": "756d6498",
+  "de": "editor.html",
+  "texto": "Este navegador no puede enseñar el 3D."
+ },
+ {
+  "id": "f1e85588",
+  "de": "editor.html",
+  "texto": "Arrastra para girar y pellizca para acercarte. Con dos dedos, o con el botón derecho, lo mueves."
+ },
+ {
+  "id": "20f57c70",
+  "de": "editor.html",
+  "texto": "Todavía no hay vías en este dibujo."
+ },
+ {
+  "id": "e3027115",
+  "de": "editor.html",
+  "texto": "No se ha podido abrir el 3D. Recarga la página y prueba otra vez."
  },
  {
   "id": "705a5fc6",
